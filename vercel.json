@@ -1,0 +1,16 @@
+{
+  "framework": "hugo",
+  "buildCommand": "hugo --gc --minify",
+  "outputDirectory": "public",
+  "installCommand": "echo 'no-op'",
+  "build": {
+    "env": {
+      "HUGO_VERSION": "0.161.1"
+    }
+  },
+  "git": {
+    "deploymentEnabled": {
+      "main": true
+    }
+  }
+}
