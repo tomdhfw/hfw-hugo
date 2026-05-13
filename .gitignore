@@ -1,0 +1,16 @@
+# Hugo build output and caches
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Migration work artifacts (scripts kept; intermediate files excluded)
+.migration/*.html
+.migration/*.content.html
+.migration/*.csv
+.migration/*.log
+.migration/__pycache__/
+__pycache__/
+
+# Editors / OS
+.DS_Store
+*.swp

@@ -1,0 +1,48 @@
+---
+title: "Decision Making"
+url: /2021-2-11-decision-making/
+date: 2021-02-11
+draft: false
+---
+
+# Decision Making
+
+<figure>
+<p><img src="https://images.squarespace-cdn.com/content/v1/55a0c7c1e4b0ab3ab0407073/1613073047028-ZAXBV6U74UQX86978IFV/Decision+making-100.jpg" data-elementtiming="system-image-block" onload="this.classList.add(&quot;loaded&quot;)" width="1920" height="500" /></p>
+</figure>
+
+One of the hard truths about traditional organizations is that decision making tends to be a mystery. There is rarely clarity or transparency around who makes which decisions or how they are made. Even in organizations where there is an internal “consultation practice” or regular brainstorming sessions to elicit opinions, the way decisions are made often remains obscure.
+
+In many organizations, the ultimate goal for decentralizing decision-making protocols is to delegate decisions. Most of us who have worked in traditional organizations as a manager will be familiar with the delegated authority form – you remember – the one that says how much money you are allowed to sign off for according to your band! Sometimes your job description will allude to decisions that you may be able to make, for example, the final decision on hiring a new staff member. Often as a manager, the decisions around how a particular KPI should be met or a sales target attained may be within the remit of you as a manager. For those that are doing the work however it’s very rare that the decision-making process is clear or anything other than autocratic, i.e. made by your manager. There is very little in the current paradigm that helps teams experiment in the space over the decision making, even if there is recognition of the potential value in decisions being made by those closest to or with the most context regarding the person or entity the decision affects or impacts.
+
+## Mapping out decisions
+
+When we lead together one of the most impactful first steps your team can take is to actually map how you currently make decisions and what decisions are made, and by who – starting to get a handle on where and how decisions are being made can be a very valuable exercise.  You might be surprised by how many, or how few, decisions are being made.
+
+In her book <a href="https://goinghorizontal.co/" rel="noopener" target="_blank">Going Horizontal</a>, Samantha Slade offers a quadrant model by which decisions that have a longer duration (or are harder to undo) and decisions that are riskier are decisions from which a wider range of opinion and a more formal process is preferable. On the other side of the spectrum, decisions that aren’t risky and don’t last a long time can sit with one or two people very easily and can be taken very quickly.
+
+## Consent based decision making
+
+Another misnomer about decision making in organizations that lead together is it everybody must absolutely agree on everything. The notion of sitting around in a circle until late hours of the night to wordsmith every single word in an agreement and to ensure everyone is 100% happy about it is not very efficient. There are many examples of this type of decision making practice leading to outcomes that arrive through exhaustion, convincing and that lead to paralysis. This is where a mindset of consent can be incredibly helpful. Not only does a consent-based decision-making protocol give anyone in the organization the opportunity to raise a proposal, but starts to build our mindset around accountability and ownership.
+
+In my company, <a href="https://www.greaterthan.works/" rel="noopener" target="_blank">Greaterthan</a>, most Decisions are conjoined with roles or working groups. However significant decisions that impact the entire ecosystem require the participation of many more people. A proposal may start as a germ of an idea and iterate over many months where ideas are gathered and discussed, context grows, and finally, after some time a proposal is raised when it’s ‘ripe’.  Our practice (borrowed from agile practice) is: “Is this good enough for now, safe enough to try,  or will this take organization or mission backwards” if the answer to the first two questions is yes and the third question is no, then the decision is made with the consent of the participants. Not every proposal needs several months to ripen –  sometimes decisions take mere minutes. Sometimes in meetings, a proposal comes out of the blue that is ripe and ready to go, and with enough practice of the mindset have consent and trust decisions can be made very quickly.
+
+## Unlear, uncover, discover
+
+As with all of the ideas in Lead Together there is so much to unlearn, uncover, discover, and practice around decision making that it can seem overwhelming. Decision-making techniques like the advice process work best when they are conjoined with healthy and robust roles whereby the decision-making accountabilities are clearly articulated  – but that shouldn’t prevent you from experimenting and starting to make a map of decisions in your organization, thinking about your personal decision practices, and practicing alternatives.
+
+Tagged <a href="/tag/decision-making/" rel="tag">decision making</a>, <a href="/tag/kpi/" rel="tag">kpi</a>, <a href="/tag/leadership/" rel="tag">leadership</a>, <a href="/tag/management/" rel="tag">management</a>
+
+## Leave a Reply <span class="small"><a href="/2021-2-11-decision-making/#respond" rel="nofollow">Cancel reply</a></span>
+
+Your email address will not be published. Required fields are marked \*
+
+Comment \*
+
+Name \*
+
+Email \*
+
+Website
+
+Save my name, email, and website in this browser for the next time I comment.

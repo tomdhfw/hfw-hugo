@@ -1,0 +1,57 @@
+baseURL = 'https://humanfirstworks.com/'
+languageCode = 'en-us'
+title = 'Human First Works'
+theme = 'PaperMod'
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[params]
+  env = 'production'
+  description = 'Human First Works — helping leaders build leaders and good workplaces.'
+  defaultTheme = 'auto'
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = false
+  ShowToc = true
+
+[params.homeInfoParams]
+  Title = 'Human First Works'
+  Content = 'To help leaders build leaders and good workplaces.'
+
+[[menu.main]]
+  identifier = 'who-we-are'
+  name = 'Who We Are'
+  url = '/our-mission/'
+  weight = 10
+
+[[menu.main]]
+  identifier = 'b-corp'
+  name = 'B-Corp'
+  url = '/certified-b-corp/'
+  weight = 20
+
+[[menu.main]]
+  identifier = 'clients'
+  name = 'Clients'
+  url = '/who-we-work-with/'
+  weight = 30
+
+[[menu.main]]
+  identifier = 'thoughts'
+  name = 'Thoughts'
+  url = '/blog/'
+  weight = 40
+
+[[menu.main]]
+  identifier = 'connect'
+  name = 'Connect'
+  url = '/contact-us/'
+  weight = 50
+
+[markup.goldmark.renderer]
+  unsafe = true
