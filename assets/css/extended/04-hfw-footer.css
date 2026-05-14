@@ -58,17 +58,14 @@
     border: none !important;
     line-height: 0;
 }
-.hfw-footer-logo-mask {
-    display: block;
+.hfw-footer-logo img {
     width: 200px;
-    height: 84px;
-    background-color: #FFFFFF;
-    -webkit-mask: url('/wp-content/uploads/2021/08/HFW-Logo-Stroke.png') no-repeat center / contain;
-            mask: url('/wp-content/uploads/2021/08/HFW-Logo-Stroke.png') no-repeat center / contain;
-    transition: background-color 120ms ease;
+    height: auto;
+    display: block;
+    transition: opacity 120ms ease;
 }
-.hfw-footer-logo:hover .hfw-footer-logo-mask {
-    background-color: var(--hfw-yellow);
+.hfw-footer-logo:hover img {
+    opacity: 0.75;
 }
 
 .hfw-footer-tagline {
