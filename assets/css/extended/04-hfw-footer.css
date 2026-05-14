@@ -1,10 +1,12 @@
-/* HFW footer — dark slate background, multi-column layout. */
+/* HFW footer — light background, original color logos.
+   Matches the prod layout: [logo + B-Corp] | Business | Office. */
 
 .hfw-footer {
-    background: var(--hfw-slate);
-    color: #FFFFFF;
+    background: #FFFFFF;
+    color: var(--hfw-slate);
     margin-top: 80px;
     padding: 64px 0 0;
+    border-top: 1px solid #EEEEEE;
 }
 
 .hfw-footer-inner {
@@ -12,30 +14,54 @@
     margin: 0 auto;
     padding: 0 24px 48px;
     display: grid;
-    grid-template-columns: 1.4fr 1fr 1fr;
-    gap: 48px;
+    grid-template-columns: minmax(280px, 1.6fr) 1fr 1fr;
+    gap: 56px;
+    align-items: flex-start;
 }
 
+.hfw-footer-col-brand {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.hfw-footer-logo img {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+.hfw-footer-bcorp img {
+    width: 110px;
+    height: auto;
+    display: block;
+}
+.hfw-footer-logo, .hfw-footer-bcorp {
+    border: none !important;
+    transition: opacity 120ms ease;
+}
+.hfw-footer-logo:hover,
+.hfw-footer-bcorp:hover { opacity: 0.75; }
+
 .hfw-footer-col h4 {
-    color: #FFFFFF !important;
     font-family: var(--hfw-heading-font);
     font-size: 18px;
     font-weight: 600;
+    color: var(--hfw-slate);
     margin: 0 0 16px;
     padding-bottom: 8px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    border-bottom: 1px solid #E5E7EE;
 }
 
 .hfw-footer-col p {
-    color: rgba(255, 255, 255, 0.85);
     font-family: var(--hfw-body-font);
     font-size: 14px;
     line-height: 1.7;
+    color: var(--hfw-slate);
     margin: 0 0 14px;
 }
-
 .hfw-footer-col a {
-    color: #FFFFFF !important;
+    color: var(--hfw-slate) !important;
     text-decoration: none;
     border-bottom: 1px solid transparent;
     transition: border-color 120ms ease;
@@ -44,78 +70,78 @@
     border-bottom-color: var(--hfw-yellow);
 }
 
-.hfw-footer-col strong {
-    color: rgba(255, 255, 255, 0.55);
+.hfw-footer-label {
+    color: var(--hfw-slate);
+    opacity: 0.7;
     font-weight: 500;
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-}
-
-.hfw-footer-logo {
-    display: inline-block;
-    margin-bottom: 16px;
-    border: none !important;
-    line-height: 0;
-}
-.hfw-footer-logo img {
-    width: 240px;
-    height: auto;
-    display: block;
-    transition: opacity 120ms ease;
-}
-.hfw-footer-logo:hover img {
-    opacity: 0.75;
-}
-
-.hfw-footer-tagline {
-    max-width: 320px;
-    color: rgba(255, 255, 255, 0.75) !important;
+    margin-bottom: 4px !important;
     font-size: 14px;
 }
 
-.hfw-bcorp {
-    display: inline-block;
-    margin-top: 16px;
-    border: none !important;
-}
-.hfw-bcorp img {
-    height: 90px;
-    width: auto;
-    filter: brightness(0) invert(1);
-    opacity: 0.92;
-    transition: opacity 120ms ease;
-}
-.hfw-bcorp:hover img {
-    opacity: 1;
-}
-
+/* Bottom strip */
 .hfw-footer-bar {
-    background: rgba(0, 0, 0, 0.22);
-    color: rgba(255, 255, 255, 0.65);
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 20px 24px;
+    border-top: 1px solid #E5E7EE;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    color: var(--hfw-slate);
     font-size: 13px;
-    padding: 16px 24px;
-    text-align: center;
 }
 .hfw-footer-bar a {
-    color: rgba(255, 255, 255, 0.85);
+    color: var(--hfw-slate);
     text-decoration: none;
+    border-bottom: 1px solid transparent;
 }
-.hfw-footer-bar a:hover { color: var(--hfw-yellow); }
+.hfw-footer-bar a:hover { border-bottom-color: var(--hfw-yellow); }
 .hfw-footer-sep {
     margin: 0 10px;
-    opacity: 0.4;
+    opacity: 0.45;
+}
+
+.hfw-footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.hfw-social {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--hfw-slate);
+    color: #FFFFFF !important;
+    transition: background 120ms ease;
+    border: none !important;
+}
+.hfw-social:hover {
+    background: var(--hfw-yellow);
+    border-color: transparent !important;
 }
 
 /* Mobile */
-@media (max-width: 760px) {
+@media (max-width: 800px) {
     .hfw-footer-inner {
         grid-template-columns: 1fr;
-        gap: 32px;
+        gap: 36px;
         padding: 0 24px 32px;
     }
+    .hfw-footer-col-brand {
+        justify-content: center;
+        text-align: center;
+    }
     .hfw-footer { padding-top: 48px; }
+    .hfw-footer-bar {
+        flex-direction: column;
+        text-align: center;
+    }
 }
 
-/* Hide PaperMod's default footer (it still gets called by some templates). */
+/* Hide PaperMod's default footer */
 footer.footer { display: none; }
