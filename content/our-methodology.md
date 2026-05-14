@@ -3,6 +3,7 @@ title: "Our Methodology"
 url: /our-methodology/
 date: 2021-06-20
 draft: false
+hero_image: /wp-content/uploads/2021/06/thestandingdesk-com-r-06nwNK3JM-unsplash.jpg
 ---
 
 # Our

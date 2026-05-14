@@ -3,6 +3,7 @@ title: "Resources: Keeping Great People"
 url: /attracting-hiring-and-keeping-great-people/
 date: 2022-02-18
 draft: false
+hero_image: /wp-content/uploads/2021/10/Values-3-1.png
 ---
 
 # Resources

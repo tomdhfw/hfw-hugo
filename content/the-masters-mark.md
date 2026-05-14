@@ -3,6 +3,7 @@ title: "The Master's Mark"
 url: /the-masters-mark/
 date: 2025-03-18
 draft: false
+hero_image: /wp-content/uploads/2025/03/08a553a5-0db5-4969-9dac-a74735e6188d.jpg
 ---
 
 [<img src="/wp-content/uploads/2025/03/48e5a8cb-ea33-4f22-833a-a4c312725866.png" width="400" height="162" />](http://Humanfirstworks.com/The-Masters-Mark/)

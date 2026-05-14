@@ -3,6 +3,7 @@ title: "RAISE"
 url: /raise/
 date: 2021-08-19
 draft: false
+hero_image: /wp-content/uploads/2021/10/Values-1-1.png
 ---
 
 # RAISE

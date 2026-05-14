@@ -3,6 +3,7 @@ title: "Books"
 url: /books/
 date: 2021-08-11
 draft: false
+hero_image: /wp-content/uploads/2021/08/Books-Page-Cover-Image.jpg
 ---
 
 # Books

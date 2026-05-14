@@ -3,6 +3,7 @@ title: "Vision & Mission"
 url: /vision-mission/
 date: 2024-02-24
 draft: false
+hero_image: /wp-content/uploads/2025/05/lake-7624330_1920.jpg
 ---
 
 # 

@@ -3,6 +3,7 @@ title: "What They Say"
 url: /what-they-say/
 date: 2021-07-01
 draft: false
+hero_image: /wp-content/uploads/2021/07/leon-bzqU01v-G54-unsplash.jpg
 ---
 
 # What They Say

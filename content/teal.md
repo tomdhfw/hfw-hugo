@@ -3,6 +3,7 @@ title: "Teal"
 url: /teal/
 date: 2024-11-14
 draft: false
+hero_image: /wp-content/uploads/2024/11/65df5a7454d0d4ec83708807_Employees-working-in-a-teal-organization-1.jpg
 ---
 
 # Intro to TEAL ​

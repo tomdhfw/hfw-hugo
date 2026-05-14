@@ -3,6 +3,7 @@ title: "Jeff Schwaber"
 url: /jeff-schwaber/
 date: 2021-11-04
 draft: false
+hero_image: /wp-content/uploads/2021/08/Co-Creating-Performance-Metrics-Blog.jpg
 ---
 
 ## Jeff Schwaber

@@ -3,6 +3,7 @@ title: "Who We Work With"
 url: /who-we-work-with/
 date: 2021-07-01
 draft: false
+hero_image: /wp-content/uploads/2021/07/gemma-chua-tran-jNVgCpQ0LhQ-unsplash.jpg
 ---
 
 # Who We Work With

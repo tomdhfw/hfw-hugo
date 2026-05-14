@@ -1,0 +1,69 @@
+{{- /* HFW page override: optional hero strip when front matter declares
+       hero_image. Falls back to PaperMod-style header when absent so this
+       layout works for blog posts and pages alike. */ -}}
+{{- define "main" }}
+
+{{- with .Params.hero_image }}
+<section class="hfw-page-hero" style="background-image: url('{{ . }}');">
+    <div class="hfw-page-hero-overlay"></div>
+    <div class="hfw-page-hero-inner">
+        {{- with $.Params.hero_eyebrow }}
+        <p class="hfw-page-hero-eyebrow">{{ . }}</p>
+        {{- end }}
+        <h1 class="hfw-page-hero-title">{{ $.Title }}</h1>
+        {{- with $.Description }}
+        <p class="hfw-page-hero-desc">{{ . }}</p>
+        {{- end }}
+    </div>
+</section>
+{{- end }}
+
+<article class="post-single">
+  {{- if not .Params.hero_image }}
+  <header class="post-header">
+    {{ partial "breadcrumbs.html" . }}
+    <h1 class="post-title entry-hint-parent">{{ .Title }}</h1>
+    {{- if .Description }}
+    <div class="post-description">{{ .Description }}</div>
+    {{- end }}
+    {{- if not (.Param "hideMeta") }}
+    <div class="post-meta">
+      {{- partial "post_meta.html" . -}}
+      {{- partial "translation_list.html" . -}}
+      {{- partial "edit_post.html" . -}}
+      {{- partial "post_canonical.html" . -}}
+    </div>
+    {{- end }}
+  </header>
+  {{- end }}
+
+  {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
+  {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
+  {{- if (.Param "ShowToc") }}
+  {{- partial "toc.html" . }}
+  {{- end }}
+
+  {{- if .Content }}
+  <div class="post-content md-content">
+    {{- if not (.Param "disableAnchoredHeadings") }}
+    {{- partial "anchored_headings.html" .Content -}}
+    {{- else }}{{ .Content }}{{ end }}
+  </div>
+  {{- end }}
+
+  {{- partial "extend_post_content.html" . }}
+
+  <footer class="post-footer">
+    {{- $tags := .Language.Params.Taxonomies.tag | default "tags" }}
+    <ul class="post-tags">
+      {{- range ($.GetTerms $tags) }}
+      <li><a href="{{ .Permalink }}">{{ .LinkTitle }}</a></li>
+      {{- end }}
+    </ul>
+    {{- if (.Param "ShowPostNavLinks") }}
+    {{- partial "post_nav_links.html" . }}
+    {{- end }}
+  </footer>
+</article>
+
+{{- end }}{{/* end main */}}

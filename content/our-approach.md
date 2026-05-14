@@ -3,6 +3,7 @@ title: "Our Approach"
 url: /our-approach/
 date: 2021-07-01
 draft: false
+hero_image: /wp-content/uploads/2021/07/Do-Good-Do-Right-Do-Well.jpg
 ---
 
 # Our Approach

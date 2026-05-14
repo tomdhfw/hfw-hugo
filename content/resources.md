@@ -3,6 +3,7 @@ title: "Resources: White Papers"
 url: /resources/
 date: 2021-05-31
 draft: false
+hero_image: /wp-content/uploads/2021/10/Values-3-1.png
 ---
 
 # Resources

@@ -3,6 +3,7 @@ title: "TCC"
 url: /tcc/
 date: 2023-12-22
 draft: false
+hero_image: /wp-content/uploads/2023/12/stairs-6133971_1920.jpg
 ---
 
 # TCC

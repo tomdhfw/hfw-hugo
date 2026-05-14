@@ -3,6 +3,7 @@ title: "What We Do"
 url: /what-we-do/
 date: 2021-06-20
 draft: false
+hero_image: /wp-content/uploads/2021/07/cowomen-01-1.png
 ---
 
 # What We Do

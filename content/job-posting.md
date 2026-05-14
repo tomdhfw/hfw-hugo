@@ -3,6 +3,7 @@ title: "Job Posting"
 url: /job-posting/
 date: 2024-11-10
 draft: false
+hero_image: /wp-content/uploads/2024/11/write-5170938_1920.jpg
 ---
 
 # Job Posting

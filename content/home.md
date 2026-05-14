@@ -3,6 +3,7 @@ title: "Home"
 url: /home/
 date: 2021-05-30
 draft: false
+hero_image: /wp-content/uploads/2022/09/Website-Images-01.png
 ---
 
 # Helping Leaders

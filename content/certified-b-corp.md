@@ -3,6 +3,7 @@ title: "Certified B Corporation"
 url: /certified-b-corp/
 date: 2023-08-25
 draft: false
+hero_image: /wp-content/uploads/2023/08/360_F_519235917_ERt9PX6omN3zeob74QYH7INs9CPO01RS.jpg
 ---
 
 # Certified B Corporation

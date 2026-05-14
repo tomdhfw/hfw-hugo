@@ -3,6 +3,7 @@ title: "Rebecca Young"
 url: /rebecca-young/
 date: 2022-02-18
 draft: false
+hero_image: /wp-content/uploads/2021/08/Co-Creating-Performance-Metrics-Blog.jpg
 ---
 
 ## Rebecca Young

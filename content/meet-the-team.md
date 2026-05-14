@@ -3,6 +3,7 @@ title: "Meet the Team"
 url: /meet-the-team/
 date: 2021-06-20
 draft: false
+hero_image: /wp-content/uploads/2021/06/m-accelerator-zJYMJIrQYTE-unsplash.jpg
 ---
 
 # Meet the Team

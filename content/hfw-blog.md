@@ -3,6 +3,7 @@ title: "Blog"
 url: /hfw-blog/
 date: 2021-10-27
 draft: false
+hero_image: /wp-content/uploads/2021/10/Values-10.png
 ---
 
 # Blog

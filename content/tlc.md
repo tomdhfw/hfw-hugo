@@ -3,6 +3,7 @@ title: "TLC"
 url: /tlc/
 date: 2023-07-21
 draft: false
+hero_image: /wp-content/uploads/2021/08/Chartering-a-Team-Blog.jpg
 ---
 
 # TLC

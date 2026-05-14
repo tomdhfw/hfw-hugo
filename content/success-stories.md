@@ -3,6 +3,7 @@ title: "Success Stories"
 url: /success-stories/
 date: 2021-07-01
 draft: false
+hero_image: /wp-content/uploads/2021/08/success-1.png
 ---
 
 # Success Stories

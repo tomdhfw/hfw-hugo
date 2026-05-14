@@ -1,0 +1,86 @@
+/* Per-page hero strip — rendered when a page has hero_image: in front matter.
+   See layouts/single.html. Matches prod's full-bleed image + dark overlay
+   + white title pattern. */
+
+.hfw-page-hero {
+    position: relative;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom: 64px;
+    /* Pull out of PaperMod's main-width container so we go edge-to-edge */
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+.hfw-page-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg,
+        rgba(62, 69, 91, 0.55) 0%,
+        rgba(62, 69, 91, 0.82) 100%);
+}
+
+.hfw-page-hero-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 880px;
+    padding: 72px 24px;
+    color: #FFFFFF;
+}
+
+.hfw-page-hero-eyebrow {
+    font-family: var(--hfw-body-font);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--hfw-yellow);
+    margin: 0 0 14px;
+}
+
+.hfw-page-hero-title {
+    font-family: var(--hfw-heading-font);
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 0;
+    color: #FFFFFF !important;
+    letter-spacing: -0.01em;
+}
+
+.hfw-page-hero-desc {
+    margin: 18px auto 0;
+    max-width: 640px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+/* When the hero is present, dial back any duplicate in-content first
+   heading. Most migrated pages start with `### Page Name` which is now
+   redundant with the hero. Make those subtler so the hero is the H1. */
+.hfw-page-hero + .post-single .post-content > h3:first-child {
+    font-size: 22px;
+    color: var(--hfw-yellow);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 28px;
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+    .hfw-page-hero { min-height: 280px; margin-bottom: 40px; }
+    .hfw-page-hero-inner { padding: 48px 20px; }
+}

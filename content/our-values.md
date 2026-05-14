@@ -3,6 +3,7 @@ title: "Values"
 url: /our-values/
 date: 2024-11-05
 draft: false
+hero_image: /wp-content/uploads/2024/11/people-2569234_1920.jpg
 ---
 
 # Values
