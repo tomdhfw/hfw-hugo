@@ -44,7 +44,7 @@ buildExpired = false
 [[menu.main]]
   identifier = 'thoughts'
   name = 'Thoughts'
-  url = '/blog/'
+  url = '/hfw-blog/'
   weight = 40
 
 [[menu.main]]

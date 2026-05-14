@@ -52,11 +52,20 @@
     text-transform: uppercase;
 }
 
-.hfw-footer-logo img {
-    height: 64px;
-    width: auto;
-    filter: brightness(0) invert(1);   /* render the HFW logo in white on dark */
+.hfw-footer-wordmark {
+    display: inline-block;
+    font-family: var(--hfw-heading-font);
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.05;
+    color: #FFFFFF !important;
+    text-decoration: none;
+    border: none !important;
     margin-bottom: 16px;
+    letter-spacing: -0.01em;
+}
+.hfw-footer-wordmark:hover {
+    color: var(--hfw-yellow) !important;
 }
 
 .hfw-footer-tagline {
