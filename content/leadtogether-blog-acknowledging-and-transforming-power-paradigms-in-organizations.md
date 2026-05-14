@@ -47,24 +47,6 @@ We are on a modern journey of discovering a new relationship to work and leaders
   
 We invite you to carve your own unique path for your company. Don’t force it. Notice and document. Reflect and iterate. As long as you work consciously and with intention, the right path for your team will emerge.
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/CONNECTWITHBRENTCTA.jpg" width="750" height="422" />](https://www.linkedin.com/in/brentloweconnects/)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

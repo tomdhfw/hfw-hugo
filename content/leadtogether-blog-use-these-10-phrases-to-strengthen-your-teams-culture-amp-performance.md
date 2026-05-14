@@ -75,24 +75,6 @@ Your team will fall short until a sense of belonging exists. Want to build belon
 
 Have you noticed a pattern throughout? Teams with high levels of belonging see themselves as humans on a learning journey. The actions they take –and phrases they utter– create safety. These are teams where everyone can give it their all. When missteps happen, it’s safe to say “I screwed up and I’ll do what’s needed to get things back on track.”
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

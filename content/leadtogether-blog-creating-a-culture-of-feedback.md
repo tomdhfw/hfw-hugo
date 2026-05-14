@@ -93,24 +93,6 @@ This approach automatically steers the feedback to be both useful and relevant a
 
 *Is there anything in here that could make for a small experiment? *
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

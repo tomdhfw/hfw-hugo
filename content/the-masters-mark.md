@@ -24,11 +24,7 @@ Super talented and creative people like you experience life as a never ending qu
 
 Already experiencing great success? Still finding your way? Completely stuck in the mud? I’m here to work with you to unlock the full potential of you and your business.
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
+<div class="hfw-grid hfw-grid-2">
 
 <div class="hfw-cell">
 

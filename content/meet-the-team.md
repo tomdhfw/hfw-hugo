@@ -61,19 +61,7 @@ Favorite Quote:
 
 </div>
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### [Experience](/travis-marsh/)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 - [Author of 3 books about creating engaging organizational structures that deliver results.](/travis-marsh/)
 - [Worked in roles including engineering, sales, operations, and support in fast scaling startups and fortune 500 tech companies.](/travis-marsh/)
@@ -101,19 +89,7 @@ Favorite Quote:
 
 </div>
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### [Experience](/rebecca-young)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 - [Co-Founded a company of 100 people servicing supply chains.](/rebecca-young)
 - [Held Co-Founder, COO, VP, and SVP roles in Banking, Tech, Communications, and BioTech.](/rebecca-young)
@@ -142,19 +118,7 @@ and leave a trail.”
 
 </div>
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### [Experience](/jeff-schwaber/)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 - [Co-founded, and built his software startup Veelo before selling it to Bigtincan, a software conglomerate.](/jeff-schwaber/)
 - [20 years of software development, management and executive experience.](/jeff-schwaber/)

@@ -8,19 +8,7 @@ hero_image: /wp-content/uploads/2021/07/gemma-chua-tran-jNVgCpQ0LhQ-unsplash.jpg
 
 # Who We Work With
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### Organizations struggling through scale points:
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 - 10 – 20 team members.
 - 50 – 70 team members.
@@ -31,19 +19,7 @@ We are inspired by the challenges courageous leaders face when building impactfu
 
 We can measure scale points in lots of ways — team size, revenue, the number of customers, the variety of offers, and any or all of these. We focus on companies and leaders that have made it past the initial hurdle of creating a business and are actively asking themselves: “what’s next for our organization?”
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### Our clients typically have one or more of the following:
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 <div class="hfw-grid hfw-grid-3">
 
@@ -80,11 +56,7 @@ We are inspired to support companies and people that choose to follow a business
 
 </div>
 
-<div class="hfw-grid hfw-grid-4">
-
-<div class="hfw-cell">
-
-</div>
+<div class="hfw-grid hfw-grid-2">
 
 <div class="hfw-cell">
 
@@ -107,25 +79,9 @@ There are predictable sizes in an organization's growth where previous communica
 
 </div>
 
-<div class="hfw-cell">
-
 </div>
-
-</div>
-
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
 
 ### [What we offer:](/what-we-do/)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 - **[Founder Coaching](/what-we-do/#founder-coaching)**
 - **[Business Assessment](/what-we-do/#business-assessment)**

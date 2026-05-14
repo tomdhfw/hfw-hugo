@@ -59,24 +59,6 @@ What impact will the next five hires have on your team’s success?
 
 How will they help your company be as vibrant and vital as it can be?
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

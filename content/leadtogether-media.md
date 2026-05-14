@@ -111,28 +111,6 @@ Podcasts with other teams and individuals, highlighting the thoughts of Lead Tog
 
 </div>
 
-<div class="hfw-grid hfw-grid-4">
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2024/03/image-asset-6.jpeg" width="500" height="500" />](https://www.listennotes.com/podcasts/distantjob-podcast/how-to-make-remote-teams-2qSvPNbnR4F/)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 #### Podcast from the book
 
 Listen to the podcasts relating to the chapters of our book where we highlight specific questions that we have heard often, sharing some stories and insights.
@@ -337,30 +315,10 @@ Listen to the podcasts relating to the chapters of our book where we highlight s
 
 </div>
 
-<div class="hfw-grid hfw-grid-4">
-
-<div class="hfw-cell">
-
 <figure>
 <a href="https://podcasters.spotify.com/pod/show/lead-together/episodes/Agreements-euvn8h"><img src="/wp-content/uploads/2024/03/AGREEMENTS.jpg" width="500" height="500" /></a>
 <figcaption>Agreements</figcaption>
 </figure>
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 <div class="hfw-grid hfw-grid-3">
 

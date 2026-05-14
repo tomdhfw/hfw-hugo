@@ -103,24 +103,6 @@ Create a first draft then have two colleagues iterate the document forward using
 
 For more support with the role definition process, [reach out](/LeadTogether). We’re here to help.
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

@@ -41,24 +41,6 @@ We’d all written our commitments on a post-it in Mural, and chose an icon for 
 
 Now, more than ever, it’s worth the effort to make intentional space for connection and ritual.  We have to be ever vigilant in creating opportunities for coherence in our physical separation, and rituals help. Focus on fun, playfulness, lighthearted connection, and amplifying joy when it emerges.
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

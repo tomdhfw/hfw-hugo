@@ -61,20 +61,6 @@ Here’s a list of resources that could help you on your journey:
 
 - [*Why Practice Holacracy?*](https://www.holacracy.org/explore/why-practice-holacracy) (On Holacracy.org).
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />](https://calendly.com/travis-marsh/)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

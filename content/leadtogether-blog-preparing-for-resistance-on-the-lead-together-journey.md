@@ -59,24 +59,6 @@ Like all of us, Edwin Jansen from the Ian Martin Group – a self-organizing com
 
 Sometimes the resistance is more than an individual is willing to face. If our team commits to leading together and members of the team continue trying to paddle upstream, the time will come to ask the hard questions. When organizational cultures change, these new ways-of-working might not be best for everyone and that’s OK. When a strong resister stays in the canoe, not only is the canoe slowed but it’s at risk of capsizing. “Is this the right place for you? Can you be happy and fulfilled here? Are you ready, willing and able to face the resistance that leading together is requiring of you?”
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

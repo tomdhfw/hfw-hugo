@@ -10,11 +10,7 @@ hero_image: /wp-content/uploads/2023/08/360_F_519235917_ERt9PX6omN3zeob74QYH7INs
 
 ## Human First Works is a Certified B Corporation. We're proud to be a company that is working to make the world a better place through social and environmental sustainability.
 
-<div class="hfw-grid hfw-grid-4">
-
-<div class="hfw-cell">
-
-</div>
+<div class="hfw-grid hfw-grid-2">
 
 <div class="hfw-cell">
 
@@ -30,15 +26,7 @@ Certified B corporations help make positive changes by working to reduce inequal
 
 <div class="hfw-cell">
 
-</div>
-
-<div class="hfw-cell">
-
 #### B Corp Beliefs
-
-</div>
-
-<div class="hfw-cell">
 
 </div>
 

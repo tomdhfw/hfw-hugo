@@ -123,19 +123,7 @@ If you’re curious about how we do professional development check out [HFW Feed
 
 </div>
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### Information
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 **Location:** Remote
 
@@ -143,19 +131,7 @@ If you’re curious about how we do professional development check out [HFW Feed
 
 **Pay:** \$4.00/hr. – \$0.25/hr raise every quarter assuming adequate performance (most people get every raise for at least the first 2 years)
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### Requirements
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 - Fluent written & spoken English skills.
 - Strong internet, reasonable electricity & a good computer. Quiet place for occasional meetings and calls.
@@ -166,56 +142,20 @@ If you’re curious about how we do professional development check out [HFW Feed
 - Great Attention to detail.
 - Willingness & ability to jump on the phone when needed.
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### Skills We’re Looking For
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 - Excellent research abilities, with a focus on in-depth analysis and synthesis of information
 - Proficient in data organization, ensuring efficient management and easy access to information  
   Demonstrated adaptability with a fast learning curve for new tools and processes
 - Experience in podcast and video production (preferred)
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### Strongly Preferred
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 - Availability with at least 4 hours overlap with PST (San Francisco) & working hours in CEST 3.5-4 days/week.
 - Support on Sundays for 3-4+ hours. You are welcome to choose another day off (Friday or any other day you like).
 - Demonstrated time management capabilities.
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### Expectations
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 - Keep track of tasks & time daily – Report how many hours you’ve worked, record in a spreadsheet, and link to related tasks.
 - Keep all tasks logged and up to date in Asana & communicate back when complete.
@@ -225,19 +165,7 @@ If you’re curious about how we do professional development check out [HFW Feed
 - Proactive – identifies gaps, gets ahead of things.
 - This is a full-time job but will be ramped up based on how quickly you learn our skills. Ideally, we’d like this role to transition from part-time to full-time within 1-2 months.
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### We hire from chronically or structurally underemployed & underrepresented populations
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 At Human First Works, we’re committed to hiring from chronically underrepresented and underemployed populations and those facing systemic challenges in obtaining good employment. We give preferential treatment to candidates who face systemic barriers to employment. In addition, we measure how many of our employees have overcome systemic barriers to employment. Chronically underemployed populations face systemic barriers to achieving and maintaining employment.
 
@@ -247,25 +175,9 @@ See also our [**Workforce Development Program**](/workforce-development-program
 
 If none of these barriers apply to you, please still apply! We love everyone :).
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### Onboarding Expectations
 
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
-<div class="hfw-grid hfw-grid-4">
-
-<div class="hfw-cell">
-
-</div>
+<div class="hfw-grid hfw-grid-2">
 
 <div class="hfw-cell">
 
@@ -291,17 +203,9 @@ If none of these barriers apply to you, please still apply! We love everyone :).
 
 </div>
 
-<div class="hfw-cell">
-
 </div>
 
-</div>
-
-<div class="hfw-grid hfw-grid-4">
-
-<div class="hfw-cell">
-
-</div>
+<div class="hfw-grid hfw-grid-2">
 
 <div class="hfw-cell">
 
@@ -328,25 +232,9 @@ If none of these barriers apply to you, please still apply! We love everyone :).
 
 </div>
 
-<div class="hfw-cell">
-
 </div>
-
-</div>
-
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
 
 ### Learn More About Us
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 Our website: [/](/)  
 Here’s our [bigger vision](https://www.humanfirstworks.com/Vision)  

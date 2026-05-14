@@ -26,10 +26,6 @@ hero_image: /wp-content/uploads/2021/06/thestandingdesk-com-r-06nwNK3JM-unsplash
 
 </div>
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ### Our Methodology
 
 Input - Ideas from us to you
@@ -52,14 +48,6 @@ We commit to:
 - Results-driven focus
 - Experiments that catch fire and enliven the organization
 - The space to be strategic and intentional
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 <div class="hfw-grid hfw-grid-2">
 

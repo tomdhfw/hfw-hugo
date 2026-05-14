@@ -13,15 +13,6 @@ hero_image: /wp-content/uploads/2022/09/Website-Images-01.png
 ## Coaching, Facilitating, Training, & Leadership Development
 
 [Get to Know Us](/what-we-do/)
-
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
 Our Work
 
 ### What We Do
@@ -29,49 +20,18 @@ Our Work
 We guide and support purpose-driven leaders so that their businesses thrive and meet the core objectives on which they were founded.
 
 [OUR WORK](/what-we-do/)
-
-</div>
-
-</div>
-
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 Our Clients
 
 ### Who We Help
 
 Purpose-driven leaders who are here to make an impact, are committed to operating and leading with integrity, and understand that a thriving business is made up of thriving people who know when to follow their gut and when to get support through the stretch.
 [OUR CLIENTS](/who-we-work-with/)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
 Our Success
 
 ### How We Help
 
 We pull from a wide range of established and emerging tools and practices that enable conscious companies to deliver high impact. By navigating social structures and confronting challenges, we focus on the people within the business. We like to think of it as doing good, to do well.
 [Our Success](/success-stories/)
-
-</div>
-
-</div>
-
 [See More Projects](#)
 
 <div class="hfw-grid hfw-grid-2">
@@ -132,21 +92,9 @@ As we learn, we can notice the changes happening to the underlying market and or
 
 </div>
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 ## Our Work
 
 We help purpose-driven leaders build better companies that can fully serve their bigger purpose. We use a combination of proven off-the-shelf methodologies married with just the right amount of customization, so it fits your organization. We believe in the power of leaders to create the right conditions for human flourishing and the power of teams to deliver unprecedented results.
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 <div class="hfw-grid hfw-grid-3">
 

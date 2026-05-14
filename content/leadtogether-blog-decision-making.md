@@ -41,24 +41,6 @@ In my company, <a href="https://www.greaterthan.works/" rel="noopener" target="_
 
 As with all of the ideas in Lead Together there is so much to unlearn, uncover, discover, and practice around decision making that it can seem overwhelming. Decision-making techniques like the advice process work best when they are conjoined with healthy and robust roles whereby the decision-making accountabilities are clearly articulated  – but that shouldn’t prevent you from experimenting and starting to make a map of decisions in your organization, thinking about your personal decision practices, and practicing alternatives.
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

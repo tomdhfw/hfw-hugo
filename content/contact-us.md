@@ -34,10 +34,6 @@ Are you curious about how we'd work together? Most of our relationships begin wi
 
 </div>
 
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
-
 <div class="iframe">
 
 <div id="mapDiv">
@@ -45,10 +41,6 @@ Are you curious about how we'd work together? Most of our relationships begin wi
 </div>
 
 </div>
-
-</div>
-
-<div class="hfw-cell">
 
 ### Not ready to jump on a call or times don't work?
 
@@ -61,7 +53,3 @@ Company
 Message
 
 Send Message
-
-</div>
-
-</div>

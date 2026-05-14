@@ -59,11 +59,7 @@ An example is Mario, whose name we’ll change for privacy reasons. He started i
 
 If the new role had not worked out and the choice is made to part ways with the company, a **RAP** provides a time window to map out a transition plan and agree on compensation. But we have to step into this process with positive intent and honesty. Its success depends on three elements: clear agreements, honest communication, and personal choice. If an individual constantly fails to meet expectations, can’t align with the organization’s values, and is unwilling to reflect on their behavior and change it, no patience or effort from their colleagues will make a difference. When a team has clarity on those three elements, it can notice and name problematic behavior, start difficult conversations early on, and help a person either find a new role or make the best decision for everyone involved.
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
+<div class="hfw-grid hfw-grid-2">
 
 <div class="hfw-cell">
 

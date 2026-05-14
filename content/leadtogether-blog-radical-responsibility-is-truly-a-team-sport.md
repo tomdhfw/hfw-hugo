@@ -33,24 +33,6 @@ We are all very familiar with and used to a system where a boss tells us what to
 
 As with many of the ideas in Lead Together it starts with being clear and being committed to being on this journey of radical responsibility together for it is truly a team sport.
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

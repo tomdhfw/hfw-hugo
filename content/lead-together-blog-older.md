@@ -143,7 +143,7 @@ draft: false
 
 </div>
 
-<div class="hfw-grid hfw-grid-3">
+<div class="hfw-grid hfw-grid-2">
 
 <div class="hfw-cell">
 
@@ -166,10 +166,6 @@ draft: false
 ###### What makes us powerful? Is it innate or is it only real in reflection? In other words, are we only powerful when others give us power? Typing this I realize how naive that is. Some humans tactically hold power by default – by gender, or age, or youth, or height or…..  Power can be as subtle as a hand grenade or soft as a warm embrace.
 
 ###### [Read more →](/leadtogether-blog-expressions-of-power-and-their-impact/)
-
-</div>
-
-<div class="hfw-cell">
 
 </div>
 

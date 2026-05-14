@@ -360,22 +360,6 @@ In the worst case, if your team has succeeded despite your best efforts, remembe
 
 </div>
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
 Coaches at Human First Works guide and support purpose-driven leaders and teams to build great businesses and thrive doing so. **Are you new to your leadership role and could use someone outside your org to help you pick the best path? Have a team reporting to you that’s struggling and could use some experts to help them gel?** We help teams and leaders reach their full potential. We’re always happy to spend an hour finding out if we’re a good fit and providing a bit of coaching along the way.
 
 [Contact Us Here](mailto:connect@humanfirstworks.com)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>

@@ -261,7 +261,7 @@ draft: false
 
 </div>
 
-<div class="hfw-grid hfw-grid-3">
+<div class="hfw-grid hfw-grid-2">
 
 <div class="hfw-cell">
 
@@ -284,10 +284,6 @@ draft: false
 ###### It seems that everyone appreciates the value of feedback. And it doesn’t matter if it’s positive or constructive. Four out of five people appreciate both positive and negative feedback. Most of us, 92% of us believe “negative” feedback is effective in improving performance. Actually, it does matter. More than half of us, 57%, prefer receiving corrective feedback to positive feedback. So with so many people believing in the power of feedback, why is it that building a culture of giving feedback is so rare?
 
 ###### [Read more →](/leadtogether-blog-creating-a-culture-of-feedback/)
-
-</div>
-
-<div class="hfw-cell">
 
 </div>
 

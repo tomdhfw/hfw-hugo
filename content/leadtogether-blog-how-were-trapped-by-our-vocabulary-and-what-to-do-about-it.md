@@ -59,24 +59,6 @@ I often use the term “practices” in my work helping teams learn to lead toge
 
 ***Want to find out more***? Listen to the Q&A session with Brent, Susan and Travis where they explore conscious language in further detail below:
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

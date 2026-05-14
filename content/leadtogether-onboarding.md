@@ -43,24 +43,6 @@ This co-created process might not be perfect, and it’s certainly not the finis
 
 Curating an experience for a new team member to make her first few months evidence of the good decision to join you, where she knows how to contribute and bring her gifts from the very first day, is one of the best and perhaps easiest things you can do to bring the intention of leading together to life.
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">

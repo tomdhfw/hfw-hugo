@@ -63,42 +63,12 @@ Send us your list of power cards – we’d love to see what you come up with, a
 
 Some you can’t change. For example, I am the oldest member of the [Greaterthan](https://www.greaterthan.works/) team. To pretend there is not power in that, the unchangeable reality that I have more years of experience, is a missed opportunity.  As a team, we acknowledge our individual power contours – lean into it when it’s helpful, and mitigate it when it hinders.  You will discover power cards that do not serve, and together with your team of leaders you can help one another notice, acknowledge and shift.
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
-
-<div class="hfw-grid hfw-grid-2">
-
-<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-creating-lasting-organizational-change-that-deals-with-both-shallow-and-deep-challenges/)
 
 [Organizational Change](/leadtogether-blog-creating-lasting-organizational-change-that-deals-with-both-shallow-and-deep-challenges/)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
 
 <div class="hfw-grid hfw-grid-3">
 

@@ -71,23 +71,42 @@ def grid_class_for(n):
     return f'hfw-grid-{n}'
 
 
+def cell_has_content(col):
+    """A column is 'content-bearing' if it has visible text or an image.
+
+    Elementor sometimes uses empty col-33 padding columns to center content
+    visually; those would otherwise be wrapped as empty grid cells and
+    cramp the content cell into 1/N width."""
+    text = ' '.join(col.stripped_strings)
+    if len(text.strip()) >= 12:
+        return True
+    if col.find('img'):
+        return True
+    return False
+
+
 def wrap_multicol_sections(wrapper, soup):
     """For each remaining section with 2+ columns, replace the section's
-    inner structure with a hfw-grid wrapper around hfw-cell divs."""
+    inner structure with a hfw-grid wrapper around hfw-cell divs — but
+    only when at least 2 columns carry real content. Sections that use
+    columns only as centering padding fall back to single-column flow."""
     for section in list(wrapper.find_all('section', recursive=False)):
         cols = detect_columns(section, soup)
         if len(cols) < 2:
             continue
+        content_cols = [c for c in cols if cell_has_content(c)]
+        if len(content_cols) < 2:
+            # Empty padding columns dominate — unwrap padding, keep content
+            # inline so it gets the full content width on the page.
+            continue
         grid_div = soup.new_tag('div')
-        grid_div['class'] = ['hfw-grid', grid_class_for(len(cols))]
-        for col in cols:
+        grid_div['class'] = ['hfw-grid', grid_class_for(len(content_cols))]
+        for col in content_cols:
             cell = soup.new_tag('div')
             cell['class'] = ['hfw-cell']
-            # Move all of the column's children into the cell
             for child in list(col.children):
                 cell.append(child.extract())
             grid_div.append(cell)
-        # Replace section with the grid div
         section.replace_with(grid_div)
 
 

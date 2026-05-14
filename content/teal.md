@@ -32,17 +32,11 @@ This philosophy also recognizes the dynamic nature of the external environment. 
 
 ## The Three Pillars of Teal Organizations
 
-<div class="hfw-grid hfw-grid-3">
+<div class="hfw-grid hfw-grid-2">
 
 <div class="hfw-cell">
 
 ### Self-Management
-
-</div>
-
-<div class="hfw-cell">
-
-### Holism
 
 </div>
 
@@ -119,33 +113,13 @@ For a deeper explanation on each of the levels, [check out this video](https://w
 
 ##  Examples of Teal Organizations
 
-<div class="hfw-grid hfw-grid-4">
-
-<div class="hfw-cell">
-
 ### Buurtzorg
-
-</div>
-
-<div class="hfw-cell">
 
 ### FAVI
 
-</div>
-
-<div class="hfw-cell">
-
 ### Morning Star
 
-</div>
-
-<div class="hfw-cell">
-
 ### Patagonia
-
-</div>
-
-</div>
 
 <div class="hfw-grid hfw-grid-4">
 

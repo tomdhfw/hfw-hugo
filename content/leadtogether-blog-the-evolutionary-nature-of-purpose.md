@@ -37,24 +37,6 @@ Cultural architect Caterina Bulgarella challenges us to distinguish between purp
 
 Even if you are not quite willing to think of the organization as a living entity, it is a self-fulfilling one – we know that energy goes where our intention is set, and we can practice trying to see our organizations needs and possibilities through ‘its eyes’ – something larger than ourselves as individual participants in the system.  Whether this is an empty chair in a meeting or the literal acknowledgement of personhood of the entity (like the Whanganui River in New Zealand as we share in Lead Together) it can be incredibly enlightening and enlivening to practice.
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-</div>
-
-<div class="hfw-cell">
-
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
-
-</div>
-
-<div class="hfw-cell">
-
-</div>
-
-</div>
-
 ## Comment Section
 
 <div class="hfw-grid hfw-grid-2">
