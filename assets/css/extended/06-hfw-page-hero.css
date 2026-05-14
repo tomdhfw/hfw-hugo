@@ -83,9 +83,19 @@ body.has-hero .hfw-menu a.active {
 body.has-hero .hfw-chevron path { stroke: #FFFFFF; }
 body.has-hero .hfw-nav-toggle span { background-color: #FFFFFF; }
 
-/* Push the main column up so the hero starts at viewport top, under
-   the absolutely-positioned header */
-body.has-hero .main { margin-top: 0; }
+/* Zero out PaperMod's .main padding/max-width so the hero can sit flush
+   against the viewport top under the absolutely-positioned header. Body
+   markdown content needs that padding re-applied via .post-single. */
+body.has-hero .main {
+    max-width: none;
+    margin: 0 auto;
+    padding: 0;
+}
+body.has-hero .post-single {
+    max-width: calc(var(--main-width) + var(--gap) * 2);
+    margin: 0 auto;
+    padding: 0 var(--gap) var(--gap);
+}
 
 /* Submenus stay readable — white cards regardless of header bg */
 body.has-hero .hfw-submenu a { color: var(--hfw-slate); }
