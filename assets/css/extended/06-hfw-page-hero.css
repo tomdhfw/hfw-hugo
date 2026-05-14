@@ -97,8 +97,19 @@ body.has-hero .post-single {
     padding: 0 var(--gap) var(--gap);
 }
 
-/* Submenus stay readable — white cards regardless of header bg */
+/* Submenus stay readable — white cards regardless of header bg.
+   Hover and active states get high-contrast inversions: slate fill +
+   white text for hover, yellow fill + white text for active. */
 body.has-hero .hfw-submenu a { color: var(--hfw-slate); }
+body.has-hero .hfw-submenu a:hover {
+    color: #FFFFFF;
+    background-color: var(--hfw-slate);
+}
+body.has-hero .hfw-submenu a.active {
+    color: #FFFFFF;
+    background-color: var(--hfw-yellow);
+    font-weight: 600;
+}
 
 /* Mobile */
 @media (max-width: 760px) {

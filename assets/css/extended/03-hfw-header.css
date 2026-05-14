@@ -90,11 +90,16 @@
     white-space: nowrap;
     transition: color 120ms ease, background-color 120ms ease;
 }
-.hfw-submenu a:hover,
-.hfw-submenu a.active {
-    color: var(--hfw-yellow-hover);
-    background-color: var(--hfw-cream);
+.hfw-submenu a:hover {
+    color: #FFFFFF;
+    background-color: var(--hfw-slate);
     border-bottom: none;
+}
+.hfw-submenu a.active {
+    color: #FFFFFF;
+    background-color: var(--hfw-yellow);
+    border-bottom: none;
+    font-weight: 600;
 }
 
 .hfw-menu a {
