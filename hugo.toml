@@ -31,10 +31,46 @@ buildExpired = false
   weight = 10
 
 [[menu.main]]
+  parent = 'who-we-are'
+  name = 'Our Mission'
+  url = '/our-mission/'
+  weight = 11
+
+[[menu.main]]
+  parent = 'who-we-are'
+  name = 'Our Values'
+  url = '/our-values/'
+  weight = 12
+
+[[menu.main]]
+  parent = 'who-we-are'
+  name = 'What We Do'
+  url = '/what-we-do/'
+  weight = 13
+
+[[menu.main]]
+  parent = 'who-we-are'
+  name = 'Meet the Team'
+  url = '/meet-the-team/'
+  weight = 14
+
+[[menu.main]]
+  parent = 'who-we-are'
+  name = 'What Makes Us Special'
+  url = '/what-makes-us-special/'
+  weight = 15
+
+[[menu.main]]
   identifier = 'b-corp'
   name = 'B-Corp'
   url = '/certified-b-corp/'
   weight = 20
+
+[[menu.main]]
+  parent = 'b-corp'
+  name = 'Our Certification'
+  url = '/certified-b-corp/'
+  weight = 21
 
 [[menu.main]]
   identifier = 'clients'
@@ -43,10 +79,58 @@ buildExpired = false
   weight = 30
 
 [[menu.main]]
+  parent = 'clients'
+  name = 'Who We Work With'
+  url = '/who-we-work-with/'
+  weight = 31
+
+[[menu.main]]
+  parent = 'clients'
+  name = 'Success Stories'
+  url = '/success-stories/'
+  weight = 32
+
+[[menu.main]]
   identifier = 'thoughts'
   name = 'Thoughts'
   url = '/hfw-blog/'
   weight = 40
+
+[[menu.main]]
+  parent = 'thoughts'
+  name = 'Blog'
+  url = '/hfw-blog/'
+  weight = 41
+
+[[menu.main]]
+  parent = 'thoughts'
+  name = 'Resources: White Papers'
+  url = '/resources/'
+  weight = 42
+
+[[menu.main]]
+  parent = 'thoughts'
+  name = 'Resources: Keeping Great People'
+  url = '/attracting-hiring-and-keeping-great-people/'
+  weight = 43
+
+[[menu.main]]
+  parent = 'thoughts'
+  name = 'Books'
+  url = '/books/'
+  weight = 44
+
+[[menu.main]]
+  parent = 'thoughts'
+  name = 'Teal'
+  url = '/teal/'
+  weight = 45
+
+[[menu.main]]
+  parent = 'thoughts'
+  name = 'Lead Together'
+  url = '/leadtogether/'
+  weight = 46
 
 [[menu.main]]
   identifier = 'connect'

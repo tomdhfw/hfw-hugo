@@ -40,7 +40,62 @@
     gap: 28px;
 }
 
-.hfw-menu li { margin: 0; }
+.hfw-menu li { margin: 0; position: relative; }
+
+/* Chevron next to items that have a submenu */
+.hfw-chevron {
+    display: inline-block;
+    margin-left: 6px;
+    vertical-align: middle;
+    transition: transform 160ms ease;
+}
+.hfw-has-submenu:hover > a .hfw-chevron,
+.hfw-has-submenu.is-expanded > a .hfw-chevron {
+    transform: rotate(180deg);
+}
+
+/* Hover dropdown — matches prod: white card, yellow border, slate text */
+.hfw-submenu {
+    position: absolute;
+    top: calc(100% + 4px);
+    left: 0;
+    list-style: none;
+    margin: 0;
+    padding: 8px 0;
+    min-width: 240px;
+    background: #FFFFFF;
+    border: 2px solid var(--hfw-yellow);
+    box-shadow: 0 8px 24px rgba(62, 69, 91, 0.12);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: opacity 140ms ease, transform 140ms ease, visibility 140ms;
+    z-index: 60;
+}
+.hfw-has-submenu:hover > .hfw-submenu,
+.hfw-has-submenu:focus-within > .hfw-submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.hfw-submenu li { margin: 0; }
+.hfw-submenu a {
+    display: block;
+    padding: 12px 22px;
+    font-family: var(--hfw-body-font);
+    font-weight: 500;
+    font-size: 15px;
+    color: var(--hfw-slate);
+    border-bottom: none;
+    white-space: nowrap;
+    transition: color 120ms ease, background-color 120ms ease;
+}
+.hfw-submenu a:hover,
+.hfw-submenu a.active {
+    color: var(--hfw-yellow-hover);
+    background-color: var(--hfw-cream);
+    border-bottom: none;
+}
 
 .hfw-menu a {
     font-family: var(--hfw-body-font);
@@ -137,6 +192,30 @@
     .hfw-cta {
         margin-top: 16px;
         text-align: center;
+    }
+
+    /* Mobile dropdowns: inline, no hover, expand on tap */
+    .hfw-submenu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        min-width: 0;
+        background: var(--hfw-cream);
+        border: none;
+        box-shadow: none;
+        max-height: 0;
+        padding: 0;
+        overflow: hidden;
+        transition: max-height 200ms ease, padding 200ms ease;
+    }
+    .hfw-has-submenu.is-expanded > .hfw-submenu {
+        max-height: 600px;
+        padding: 4px 0 12px;
+    }
+    .hfw-submenu a {
+        padding: 10px 18px;
+        font-size: 14px;
     }
 }
 

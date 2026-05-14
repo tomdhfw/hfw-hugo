@@ -1,5 +1,5 @@
-{{- /* HFW header: logo (image) | horizontal nav | yellow CONNECT button.
-       Burger menu on mobile widths via the .hfw-nav-toggle button. */ -}}
+{{- /* HFW header: logo | horizontal nav with hover dropdowns | yellow CONNECT button.
+       Items with children render a <ul class="hfw-submenu"> shown on hover. */ -}}
 <header class="hfw-header">
     <div class="hfw-header-inner">
         <a class="hfw-logo" href="/" title="{{ site.Title }}">
@@ -14,20 +14,37 @@
             <ul class="hfw-menu">
                 {{- range site.Menus.main }}
                     {{- if eq .Identifier "connect" }}
-                        {{- /* Skip here — rendered separately as a CTA button. */ -}}
+                        {{- /* Skip — rendered separately as a CTA. */ -}}
+                    {{- else if .Parent }}
+                        {{- /* Skip child items — rendered inside their parent's submenu below. */ -}}
                     {{- else }}
-                        {{- $url := .URL }}
-                        {{- $active := eq $url $.RelPermalink }}
-                        <li>
-                            <a href="{{ $url }}"{{ if $active }} class="active"{{ end }}>
+                        {{- $active := eq .URL $.RelPermalink }}
+                        {{- $hasChildren := .HasChildren }}
+                        <li class="{{ if $hasChildren }}hfw-has-submenu{{ end }}">
+                            <a href="{{ .URL }}"{{ if $active }} class="active"{{ end }}>
                                 {{- .Name -}}
+                                {{- if $hasChildren }}
+                                <svg class="hfw-chevron" viewBox="0 0 12 8" width="10" height="6" aria-hidden="true">
+                                    <path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                {{- end }}
                             </a>
+                            {{- if $hasChildren }}
+                            <ul class="hfw-submenu">
+                                {{- range .Children }}
+                                    {{- $subActive := eq .URL $.RelPermalink }}
+                                    <li>
+                                        <a href="{{ .URL }}"{{ if $subActive }} class="active"{{ end }}>{{ .Name }}</a>
+                                    </li>
+                                {{- end }}
+                            </ul>
+                            {{- end }}
                         </li>
                     {{- end }}
                 {{- end }}
             </ul>
 
-            {{- with index site.Menus.main (sub (len site.Menus.main) 1) }}
+            {{- range site.Menus.main }}
                 {{- if eq .Identifier "connect" }}
                 <a class="hfw-cta" href="{{ .URL }}">{{ .Name }}</a>
                 {{- end }}
@@ -43,6 +60,15 @@
     t.addEventListener('click', function () {
         var open = n.classList.toggle('is-open');
         t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    /* Mobile: tap a parent item to expand/collapse its submenu */
+    document.querySelectorAll('.hfw-has-submenu > a').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+            if (window.matchMedia('(max-width: 900px)').matches) {
+                e.preventDefault();
+                a.parentElement.classList.toggle('is-expanded');
+            }
+        });
     });
 })();
 </script>
