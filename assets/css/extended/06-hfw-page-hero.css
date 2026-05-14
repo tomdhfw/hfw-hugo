@@ -1,86 +1,97 @@
-/* Per-page hero strip — rendered when a page has hero_image: in front matter.
-   See layouts/single.html. Matches prod's full-bleed image + dark overlay
-   + white title pattern. */
+/* Per-page hero (image-only) + page title block + transparent header
+   overlay. Matches prod: clean photo hero, title centered in white below,
+   header floating semi-transparent over the hero. */
 
+/* Hero — full-bleed image, no overlay, no text */
 .hfw-page-hero {
-    position: relative;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
     min-height: 380px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    margin-bottom: 64px;
-    /* Pull out of PaperMod's main-width container so we go edge-to-edge */
-    width: 100vw;
-    position: relative;
-    left: 50%;
-    right: 50%;
-    margin-left: -50vw;
-    margin-right: -50vw;
 }
 
-.hfw-page-hero-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg,
-        rgba(62, 69, 91, 0.55) 0%,
-        rgba(62, 69, 91, 0.82) 100%);
+/* Title block — centered white section below the hero */
+.hfw-page-title-block {
+    text-align: center;
+    padding: 56px 24px 32px;
+    background: #FFFFFF;
 }
-
-.hfw-page-hero-inner {
-    position: relative;
-    z-index: 2;
-    max-width: 880px;
-    padding: 72px 24px;
-    color: #FFFFFF;
-}
-
-.hfw-page-hero-eyebrow {
+.hfw-page-eyebrow {
     font-family: var(--hfw-body-font);
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 500;
     letter-spacing: 0.18em;
     text-transform: uppercase;
     color: var(--hfw-yellow);
-    margin: 0 0 14px;
+    margin: 0 0 10px;
 }
-
-.hfw-page-hero-title {
+.hfw-page-title {
     font-family: var(--hfw-heading-font);
-    font-size: clamp(36px, 5vw, 60px);
+    font-size: clamp(36px, 5vw, 58px);
     font-weight: 700;
     line-height: 1.1;
     margin: 0;
-    color: #FFFFFF !important;
+    color: var(--hfw-slate) !important;
     letter-spacing: -0.01em;
 }
-
-.hfw-page-hero-desc {
-    margin: 18px auto 0;
-    max-width: 640px;
+.hfw-page-desc {
+    max-width: 680px;
+    margin: 16px auto 0;
     font-size: 17px;
     line-height: 1.6;
-    color: rgba(255, 255, 255, 0.92);
+    color: var(--hfw-slate);
+    opacity: 0.85;
 }
 
-/* When the hero is present, dial back any duplicate in-content first
-   heading. Most migrated pages start with `### Page Name` which is now
-   redundant with the hero. Make those subtler so the hero is the H1. */
-.hfw-page-hero + .post-single .post-content > h3:first-child {
-    font-size: 22px;
-    color: var(--hfw-yellow);
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    font-weight: 600;
-    margin-top: 0;
-    margin-bottom: 28px;
+/* Hide the migration-artifact in-content `### Page Name` heading when the
+   page has a hero (title is now in the title-block instead). */
+body.has-hero .post-content > h3:first-child,
+body.has-hero .post-content > h1:first-child,
+body.has-hero .post-content > h2:first-child {
+    display: none;
 }
+
+/* Floating header overlay on pages that have a hero ----------------- */
+body.has-hero .hfw-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    background: transparent;
+    border-bottom: none;
+}
+/* Logo stays in natural colors floating over the photo */
+
+/* Dark strip sits behind the menu items only (NOT the whole header) */
+body.has-hero .hfw-menu {
+    background: rgba(62, 69, 91, 0.55);
+    backdrop-filter: blur(2px);
+    padding: 6px 20px;
+}
+body.has-hero .hfw-menu a {
+    color: #FFFFFF;
+}
+body.has-hero .hfw-menu a:hover,
+body.has-hero .hfw-menu a.active {
+    color: #FFFFFF;
+    border-bottom-color: var(--hfw-yellow);
+}
+body.has-hero .hfw-chevron path { stroke: #FFFFFF; }
+body.has-hero .hfw-nav-toggle span { background-color: #FFFFFF; }
+
+/* Push the main column up so the hero starts at viewport top, under
+   the absolutely-positioned header */
+body.has-hero .main { margin-top: 0; }
+
+/* Submenus stay readable — white cards regardless of header bg */
+body.has-hero .hfw-submenu a { color: var(--hfw-slate); }
 
 /* Mobile */
 @media (max-width: 760px) {
-    .hfw-page-hero { min-height: 280px; margin-bottom: 40px; }
-    .hfw-page-hero-inner { padding: 48px 20px; }
+    .hfw-page-hero { min-height: 220px; }
+    .hfw-page-title-block { padding: 40px 20px 24px; }
 }

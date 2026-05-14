@@ -4,17 +4,15 @@
 {{- define "main" }}
 
 {{- with .Params.hero_image }}
-<section class="hfw-page-hero" style="background-image: url('{{ . }}');">
-    <div class="hfw-page-hero-overlay"></div>
-    <div class="hfw-page-hero-inner">
-        {{- with $.Params.hero_eyebrow }}
-        <p class="hfw-page-hero-eyebrow">{{ . }}</p>
-        {{- end }}
-        <h1 class="hfw-page-hero-title">{{ $.Title }}</h1>
-        {{- with $.Description }}
-        <p class="hfw-page-hero-desc">{{ . }}</p>
-        {{- end }}
-    </div>
+<section class="hfw-page-hero" style="background-image: url('{{ . }}');" role="img" aria-label="{{ $.Title }}"></section>
+<section class="hfw-page-title-block">
+    {{- with $.Params.hero_eyebrow }}
+    <p class="hfw-page-eyebrow">{{ . }}</p>
+    {{- end }}
+    <h1 class="hfw-page-title">{{ $.Title }}</h1>
+    {{- with $.Description }}
+    <p class="hfw-page-desc">{{ . }}</p>
+    {{- end }}
 </section>
 {{- end }}
 

@@ -1,0 +1,33 @@
+{{- /* HFW override of PaperMod's baseof: adds `has-hero` body class when the
+       page declares hero_image, so CSS can switch the header into overlay
+       mode. Everything else mirrors PaperMod's baseof. */ -}}
+<!DOCTYPE html>
+{{- $theme := site.Params.defaultTheme | default "auto" }}
+{{- if eq $theme "dark" }}
+<html lang="{{ site.Language }}" dir="{{ .Language.LanguageDirection | default "auto" }}" data-theme="dark">
+{{- else if eq $theme "light" }}
+<html lang="{{ site.Language }}" dir="{{ .Language.LanguageDirection | default "auto" }}" data-theme="light">
+{{- else }}
+<html lang="{{ site.Language }}" dir="{{ .Language.LanguageDirection | default "auto" }}" data-theme="auto">
+{{- end }}
+
+<head>
+    {{- partial "head.html" . }}
+</head>
+
+{{- $bodyClasses := slice }}
+{{- if (or (ne .Kind `page`) (eq .Layout `archives`) (eq .Layout `search`)) }}
+    {{- $bodyClasses = $bodyClasses | append "list" }}
+{{- end }}
+{{- if .Params.hero_image }}
+    {{- $bodyClasses = $bodyClasses | append "has-hero" }}
+{{- end }}
+<body{{ with $bodyClasses }} class="{{ delimit . " " }}"{{ end }} id="top">
+    {{ partial "header.html" . -}}
+    <main class="main">
+        {{- block "main" . }}{{ end }}
+    </main>
+    {{ partialCached "footer.html" . .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}
+</body>
+
+</html>
