@@ -52,20 +52,23 @@
     text-transform: uppercase;
 }
 
-.hfw-footer-wordmark {
+.hfw-footer-logo {
     display: inline-block;
-    font-family: var(--hfw-heading-font);
-    font-size: 26px;
-    font-weight: 700;
-    line-height: 1.05;
-    color: #FFFFFF !important;
-    text-decoration: none;
-    border: none !important;
     margin-bottom: 16px;
-    letter-spacing: -0.01em;
+    border: none !important;
+    line-height: 0;
 }
-.hfw-footer-wordmark:hover {
-    color: var(--hfw-yellow) !important;
+.hfw-footer-logo-mask {
+    display: block;
+    width: 200px;
+    height: 84px;
+    background-color: #FFFFFF;
+    -webkit-mask: url('/wp-content/uploads/2021/08/HFW-Logo-Stroke.png') no-repeat center / contain;
+            mask: url('/wp-content/uploads/2021/08/HFW-Logo-Stroke.png') no-repeat center / contain;
+    transition: background-color 120ms ease;
+}
+.hfw-footer-logo:hover .hfw-footer-logo-mask {
+    background-color: var(--hfw-yellow);
 }
 
 .hfw-footer-tagline {

@@ -38,23 +38,24 @@
     --border: #333333;
 }
 
-/* Typography */
+/* Typography — use PaperMod's --primary/--content tokens so light/dark modes
+   both work, even though we force light below. */
 body, .post-content {
     font-family: var(--hfw-body-font);
-    color: var(--hfw-slate);
+    color: var(--primary);
 }
 
 h1, h2, h3, h4, h5, h6,
 .post-title, .entry-header h2, .home-info .post-title,
 .first-entry .entry-header h1 {
     font-family: var(--hfw-heading-font);
-    color: var(--hfw-slate);
+    color: var(--primary);
     letter-spacing: -0.01em;
 }
 
-/* Links: slate by default, yellow on hover */
+/* Links: primary by default, yellow on hover */
 a {
-    color: var(--hfw-slate);
+    color: var(--primary);
 }
 a:hover, a:focus {
     color: var(--hfw-yellow-hover);

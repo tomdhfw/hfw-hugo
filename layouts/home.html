@@ -1,0 +1,55 @@
+{{- /* HFW custom homepage. Hugo picks home.html over list.html for the site root.
+       Hero with tagline + CTA, followed by 3-up service cards.
+       The migrated content/home.md is preserved but lives at /home/ (per its
+       front-matter url) so it's not lost; this layout replaces what users see at /. */ -}}
+{{ define "main" }}
+
+<section class="hfw-hero">
+    <div class="hfw-hero-overlay"></div>
+    <div class="hfw-hero-inner">
+        <p class="hfw-hero-eyebrow">Coaching · Facilitating · Leadership Development</p>
+        <h1 class="hfw-hero-title">Helping Leaders<br />Build Leaders</h1>
+        <p class="hfw-hero-tagline">
+            We guide and support purpose-driven leaders so that their businesses thrive and meet the core objectives on which they were founded.
+        </p>
+        <div class="hfw-hero-ctas">
+            <a class="hfw-cta" href="/what-we-do/">Get to Know Us</a>
+            <a class="hfw-cta hfw-cta--ghost" href="/who-we-work-with/">Our Work</a>
+        </div>
+    </div>
+</section>
+
+<section class="hfw-pillars">
+    <div class="hfw-pillars-inner">
+        <article class="hfw-pillar">
+            <p class="hfw-pillar-kicker">Our Work</p>
+            <h2 class="hfw-pillar-title">What We Do</h2>
+            <p>We guide and support purpose-driven leaders so that their businesses thrive and meet the core objectives on which they were founded.</p>
+            <a class="hfw-pillar-link" href="/what-we-do/">Our Work →</a>
+        </article>
+        <article class="hfw-pillar">
+            <p class="hfw-pillar-kicker">Our Clients</p>
+            <h2 class="hfw-pillar-title">Who We Help</h2>
+            <p>Purpose-driven leaders making impact, committed to operating with integrity, who understand that a thriving business is made up of thriving people.</p>
+            <a class="hfw-pillar-link" href="/who-we-work-with/">Our Clients →</a>
+        </article>
+        <article class="hfw-pillar">
+            <p class="hfw-pillar-kicker">Our Success</p>
+            <h2 class="hfw-pillar-title">How We Help</h2>
+            <p>A range of established and emerging tools and practices that enable conscious companies to deliver high impact. Doing good, to do well.</p>
+            <a class="hfw-pillar-link" href="/success-stories/">Our Success →</a>
+        </article>
+    </div>
+</section>
+
+<section class="hfw-bcorp-strip">
+    <div class="hfw-bcorp-strip-inner">
+        <img src="/wp-content/uploads/2023/07/B-Corp-Logo-Black-RGB-178x300.png" alt="Certified B Corporation" />
+        <div>
+            <h2>We're B-Corp certified.</h2>
+            <p>Doing good, to do well — built into how we operate, not bolted on. <a href="/certified-b-corp/">Learn more about our certification →</a></p>
+        </div>
+    </div>
+</section>
+
+{{ end }}

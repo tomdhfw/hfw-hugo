@@ -11,7 +11,8 @@ buildExpired = false
 [params]
   env = 'production'
   description = 'Human First Works — helping leaders build leaders and good workplaces.'
-  defaultTheme = 'auto'
+  defaultTheme = 'light'
+  disableThemeToggle = true
   ShowReadingTime = true
   ShowShareButtons = false
   ShowPostNavLinks = true
