@@ -1,0 +1,54 @@
+{{- /* HFW footer: dark slate background, three columns —
+       (1) logo + tagline, (2) contact info, (3) B-Corp badge + socials.
+       Bottom strip: copyright + privacy policy + credit. */ -}}
+{{- if not (.Param "hideFooter") }}
+<footer class="hfw-footer">
+    <div class="hfw-footer-inner">
+        <div class="hfw-footer-col hfw-footer-col-brand">
+            <a href="/" class="hfw-footer-logo" title="{{ site.Title }}">
+                <img src="/wp-content/uploads/2021/08/HFW-Logo-Stroke.png" alt="{{ site.Title }}" />
+            </a>
+            <p class="hfw-footer-tagline">{{ site.Params.description }}</p>
+        </div>
+
+        <div class="hfw-footer-col">
+            <h4>Business</h4>
+            <p>
+                <strong>Email</strong><br />
+                <a href="mailto:connect@humanfirstworks.com">connect@humanfirstworks.com</a>
+            </p>
+            <p>
+                <strong>Phone</strong><br />
+                <a href="tel:+16507017049">650-701-7049</a>
+            </p>
+        </div>
+
+        <div class="hfw-footer-col">
+            <h4>Office</h4>
+            <p>
+                2805 Harrison Street<br />
+                San Francisco, CA 94110
+            </p>
+            <a href="/certified-b-corp/" class="hfw-bcorp" title="Certified B Corporation">
+                <img src="/wp-content/uploads/2023/07/B-Corp-Logo-Black-RGB-178x300.png" alt="Certified B Corporation" />
+            </a>
+        </div>
+    </div>
+
+    <div class="hfw-footer-bar">
+        <span>&copy; {{ now.Year }} Human First Works</span>
+        <span class="hfw-footer-sep">|</span>
+        <a href="/privacy-policy/">Privacy Policy</a>
+    </div>
+</footer>
+{{- end }}
+
+{{- if (not site.Params.disableScrollToTop) }}
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="6" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+{{- end }}
+
+{{- partial "extend_footer.html" . }}
