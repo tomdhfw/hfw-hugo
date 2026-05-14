@@ -1,0 +1,48 @@
+{{- /* HFW header: logo (image) | horizontal nav | yellow CONNECT button.
+       Burger menu on mobile widths via the .hfw-nav-toggle button. */ -}}
+<header class="hfw-header">
+    <div class="hfw-header-inner">
+        <a class="hfw-logo" href="/" title="{{ site.Title }}">
+            <img src="/wp-content/uploads/2021/08/HFW-Logo-Stroke.png" alt="{{ site.Title }}" />
+        </a>
+
+        <button class="hfw-nav-toggle" aria-controls="hfw-menu" aria-expanded="false" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="hfw-nav" id="hfw-menu">
+            <ul class="hfw-menu">
+                {{- range site.Menus.main }}
+                    {{- if eq .Identifier "connect" }}
+                        {{- /* Skip here — rendered separately as a CTA button. */ -}}
+                    {{- else }}
+                        {{- $url := .URL }}
+                        {{- $active := eq $url $.RelPermalink }}
+                        <li>
+                            <a href="{{ $url }}"{{ if $active }} class="active"{{ end }}>
+                                {{- .Name -}}
+                            </a>
+                        </li>
+                    {{- end }}
+                {{- end }}
+            </ul>
+
+            {{- with index site.Menus.main (sub (len site.Menus.main) 1) }}
+                {{- if eq .Identifier "connect" }}
+                <a class="hfw-cta" href="{{ .URL }}">{{ .Name }}</a>
+                {{- end }}
+            {{- end }}
+        </nav>
+    </div>
+</header>
+<script>
+(function () {
+    var t = document.querySelector('.hfw-nav-toggle');
+    var n = document.querySelector('.hfw-nav');
+    if (!t || !n) return;
+    t.addEventListener('click', function () {
+        var open = n.classList.toggle('is-open');
+        t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+})();
+</script>
