@@ -7,6 +7,7 @@ resources/_gen/
 .migration/*.html
 .migration/*.content.html
 .migration/*.csv
+!.migration/content-checklist.csv
 .migration/*.log
 .migration/__pycache__/
 __pycache__/
