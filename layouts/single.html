@@ -17,6 +17,9 @@
 {{- end }}
 
 <article class="post-single">
+  {{- /* Blog posts (section=hfw-blog) keep date+reading-time meta. Pages
+         suppress it via site-level hideMeta. */ -}}
+  {{- $showMeta := eq .Section "hfw-blog" }}
   {{- if not .Params.hero_image }}
   <header class="post-header">
     {{ partial "breadcrumbs.html" . }}
@@ -24,7 +27,7 @@
     {{- if .Description }}
     <div class="post-description">{{ .Description }}</div>
     {{- end }}
-    {{- if not (.Param "hideMeta") }}
+    {{- if $showMeta }}
     <div class="post-meta">
       {{- partial "post_meta.html" . -}}
       {{- partial "translation_list.html" . -}}

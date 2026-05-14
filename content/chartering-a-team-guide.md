@@ -6,4 +6,4 @@ draft: false
 hero_image: /wp-content/uploads/2021/08/Chartering-a-Team-Blog.jpg
 ---
 
-# Chartering a Team Guide
+

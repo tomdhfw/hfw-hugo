@@ -5,4 +5,4 @@ date: 2021-11-12
 draft: false
 ---
 
-# Generative Decision Making & Creating a Proposal
+

@@ -184,6 +184,19 @@ def write_post(row, md):
     md = re.sub(r'\n\s*</div>\s*$', '', md)
     md = re.sub(r'\n\*\*\s*\*\*\s*\n', '\n', md)
 
+    # Strip trailing orphan headings. Elementor often ended pages with a
+    # heading-only CTA section ('# Our Approach', etc.); the chrome strip
+    # leaves the heading text but loses its button/link, so it shows up as
+    # dead text at the bottom of every affected page.
+    lines = md.rstrip().split('\n')
+    while lines:
+        last = lines[-1].rstrip()
+        if last == '' or re.match(r'^#{1,6}\s+\S', last):
+            lines.pop()
+        else:
+            break
+    md = '\n'.join(lines) + '\n'
+
     out.write_text(front_matter + md)
     return out
 

@@ -281,7 +281,3 @@ We uncover the right balance of structure vs. autonomy – too much structure wa
 </div>
 
 </div>
-
-# Our Approach
-
-# Our Approach
