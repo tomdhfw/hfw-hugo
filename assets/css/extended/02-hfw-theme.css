@@ -22,6 +22,8 @@
     --tertiary: #E8EBF0;
     --content: var(--hfw-slate);
     --border: #E8EBF0;
+    /* Wider content column to match prod's roomier layout */
+    --main-width: 1080px;
 
     /* Custom HFW tokens used in extended templates */
     --hfw-heading-font: 'Gilmer', 'Playfair Display', Georgia, serif;
