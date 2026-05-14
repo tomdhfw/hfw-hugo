@@ -5,6 +5,20 @@ date: 2025-03-22
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # 5 Ideas That Challenge the Traditional Recruiting Process
 
 by: [Brent Lowe](https://www.linkedin.com/in/brentloweconnects/)
@@ -45,18 +59,66 @@ What impact will the next five hires have on your team’s success?
 
 How will they help your company be as vibrant and vital as it can be?
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-onboarding/)
 
 [New Joiners](/leadtogether-onboarding/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-want-to-build-a-culture-of-accountability-you-need-this-first/)
 
 [Accountability](/leadtogether-blog-want-to-build-a-culture-of-accountability-you-need-this-first/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

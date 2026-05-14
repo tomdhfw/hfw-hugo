@@ -5,6 +5,20 @@ date: 2025-03-21
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Adopting a Values-Based Approach to Legal Agreements
 
 by: [Brent Lowe](https://www.linkedin.com/in/brentloweconnects/)
@@ -53,21 +67,64 @@ He provides thirty-one examples of agreements that span a wide set of situations
 
 Legal agreements in organizations that lead together feel different. I use the type of values-based agreements we discuss in [Lead Together](https://www.amazon.com/s?k=lead+together&i=stripbooks-intl-ship&ref=nb_sb_noss), and the feedback I often get is “Wow, that’s refreshing. That’s different. That feels good.” The reality is that traditional agreements tend to focus heavily on all the possible things that could go wrong. That’s not a great space to be in. It doesn’t feel good at all. If an organization is truly using value-based formats then the general feeling about both the document, and the relationship that they’re about to enter into, will feel very different. It’ll feel healthier, more values-aligned, more inviting, open, and honest.
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2025/03/CONNECTWITHBRENTCTA.jpg" width="750" height="422" />](https://www.linkedin.com/in/brentloweconnects/)
+
+</div>
+
+<div class="hfw-cell">
+
 *Brent helps Founder CEOs of companies between 5 & 40 people that are experiencing early stage success and are ready to scale — especially those wanting to build shared responsibility and accountability within their team. You will find helpful articles and tools* [*here*](https://www.brentlowe.com/brents-blog/)*. Receive the first three chapters of the book for free* [*here*](http://www.baseassociates.com/)*.*
 
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-acknowledging-and-transforming-power-paradigms-in-organizations/)
 
 [Power](/leadtogether-blog-acknowledging-and-transforming-power-paradigms-in-organizations/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-using-conscious-language-to-build-safe-spaces/)
 
 [Conscious Language ](/leadtogether-blog-using-conscious-language-to-build-safe-spaces/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

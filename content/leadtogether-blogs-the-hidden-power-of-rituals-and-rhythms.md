@@ -5,6 +5,20 @@ date: 2025-03-22
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # The Hidden Power of Rituals and Rhythms
 
 by: <a href="https://www.linkedin.com/in/susan-basterfield-ab8104/" rel="noopener" target="_blank">Susan Basterfield</a>
@@ -27,18 +41,66 @@ We’d all written our commitments on a post-it in Mural, and chose an icon for 
 
 Now, more than ever, it’s worth the effort to make intentional space for connection and ritual.  We have to be ever vigilant in creating opportunities for coherence in our physical separation, and rituals help. Focus on fun, playfulness, lighthearted connection, and amplifying joy when it emerges.
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-how-self-managing-organizations-adopt-a-bold-approach-to-strategy/)
 
 [Bold Strategy](/leadtogether-blog-how-self-managing-organizations-adopt-a-bold-approach-to-strategy/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-onboarding/)
 
 [New Joiners](/leadtogether-onboarding/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

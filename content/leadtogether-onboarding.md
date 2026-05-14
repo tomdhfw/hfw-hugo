@@ -5,6 +5,20 @@ date: 2025-03-22
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Using Co-Creation to Craft a Positive New Joiner Experience
 
 by [Susan Basterfield](https://www.linkedin.com/in/susan-basterfield-ab8104/)
@@ -29,18 +43,66 @@ This co-created process might not be perfect, and it’s certainly not the finis
 
 Curating an experience for a new team member to make her first few months evidence of the good decision to join you, where she knows how to contribute and bring her gifts from the very first day, is one of the best and perhaps easiest things you can do to bring the intention of leading together to life.
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blogs-the-hidden-power-of-rituals-and-rhythms/)
 
 [Rituals](/leadtogether-blogs-the-hidden-power-of-rituals-and-rhythms/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-5-ideas-that-challenge-the-traditional-recruiting-process/)
 
 [Future Colleagues](/leadtogether-blog-5-ideas-that-challenge-the-traditional-recruiting-process/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

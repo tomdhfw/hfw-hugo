@@ -5,6 +5,20 @@ date: 2025-03-23
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Radical Responsibility Is Truly a Team Sport
 
 by <a href="https://www.linkedin.com/in/susan-basterfield-ab8104/" rel="noopener" target="_blank">Susan Basterfield</a>
@@ -19,18 +33,66 @@ We are all very familiar with and used to a system where a boss tells us what to
 
 As with many of the ideas in Lead Together it starts with being clear and being committed to being on this journey of radical responsibility together for it is truly a team sport.
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-accountability-as-a-team/)
 
 [Accountability](/leadtogether-blog-accountability-as-a-team/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-use-these-10-phrases-to-strengthen-your-teams-culture-amp-performance/)
 
 [Culture & Performance](/leadtogether-blog-use-these-10-phrases-to-strengthen-your-teams-culture-amp-performance/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

@@ -32,30 +32,62 @@ This philosophy also recognizes the dynamic nature of the external environment. 
 
 ## The Three Pillars of Teal Organizations
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 ### Self-Management
+
+</div>
+
+<div class="hfw-cell">
 
 ### Holism
 
+</div>
+
+<div class="hfw-cell">
+
 ### Evolutionary Purpose
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
 
 - In Teal organizations, authority, and decision-making are distributed among employees rather than being concentrated at the top.
 - Rather than rigid job descriptions, individuals in
 -  Teal organizations are encouraged to take on roles based on their skills, interests, and the needs of the organization at any given time
 - Open and transparent communication is crucial
 
-<!-- -->
+</div>
+
+<div class="hfw-cell">
 
 - Teal organizations value individuals holistically, including their personal experiences, passions, and aspirations along with their professional skills and contributions.
 - Teal organizations prioritize teams as cohesive units over just a group of individuals with separate roles and responsibilities.
 - Teal organizations are seen as living systems with interconnectivity and emergence.
 
-<!-- -->
+</div>
+
+<div class="hfw-cell">
 
 - The evolutionary purpose of a Teal organization is rooted in a sense of meaning and significance that transcends individual interests or financial goals
 - Evolutionary purpose recognizes the need for organizations to adapt to changing circumstances and opportunities in their external environment.
 - Evolutionary purpose prioritizes sustainable growth and long-term impact over short-term profit goals.
 
+</div>
+
+</div>
+
 ## Different Management Approaches
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 Teal organizations represent evolutionary companies with an efficient organizational model that focuses away from traditional management elements like hierarchies, thoroughly planned strategies, and quarterly goals and instead recognizes individual & team contributions are dynamic and the world is evolving quickly, so rigid plans are often outdated before they begin and can create poor incentives.  
 
@@ -71,24 +103,61 @@ Laloux defines a “teal” organization as one where the management is based on
 
 For a deeper explanation on each of the levels, [check out this video](https://www.youtube.com/watch?v=g0Jc5aAJu9g&t=2s)
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/02/image.png" width="1440" height="1440" />
+
+</div>
+
+</div>
+
 <a href="/wp-content/uploads/2023/08/Reinventing-Organizations-Book-Summary.pdf" target="_blank">If you want to take a deeper dive into TEAL you can check our "Reinventing Organizations" Summary</a>
 
 ## Examples of Teal Organizations​
 
 ##  Examples of Teal Organizations
 
+<div class="hfw-grid hfw-grid-4">
+
+<div class="hfw-cell">
+
 ### Buurtzorg
+
+</div>
+
+<div class="hfw-cell">
 
 ### FAVI
 
+</div>
+
+<div class="hfw-cell">
+
 ### Morning Star
 
+</div>
+
+<div class="hfw-cell">
+
 ### Patagonia
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-4">
+
+<div class="hfw-cell">
 
 Buurtzorg is a Netherlands-based healthcare organization, which got rid of traditional management strategies. It comprises self-managed teams of 10-15 nurses serving 50 people in a neighborhood. These nurses are in charge of administration, vacation, patient intake, and other important functions. There is no single boss. The nurses on the team set priorities, make decisions, and evaluate progress. To reach a solution means no one has an objection. Decision-making is a collective process.
 
 There is no middle management either – however, there are middle coaches, who have been selected for their coaching ability. Staff functions are performed by a very small number of people. 30 people in the headquarters support 7000 nurses. Buurtzorg’s purpose is more than just to give shots and change bandages. It’s about helping elderly people to live a full life.
+
+</div>
+
+<div class="hfw-cell">
 
 FAVI is a brass foundry in France. This company exists on three assumptions:
 
@@ -100,11 +169,19 @@ FAVI is a brass foundry in France. This company exists on three assumptions:
 
 In FAVI, there is a wonderful community-building practice: everybody is trained in frontline skills. This means that administrative workers and engineers have been trained to operate at least one machine. So when time is limited, white-collar workers come down to the first floor to operate a machine for a couple of hours.
 
+</div>
+
+<div class="hfw-cell">
+
 Morning Star is a US tomato-processing company. 
 
 The company is entirely self-managing. There are no managers or fixed power hierarchies. What matters is reputational capital, based on the value you add, you can earn your status. Colleagues write contracts with each other – a so-called “Colleague Letter of Understanding,” a short document that specifies commitments an employee has made with other employees affected by their work.
 
 There are 23 self-managed teams, no management positions, no HR department, and no purchasing department. Employees can make all business decisions, including buying expensive equipment with company funds, provided they have sought advice from colleagues who will be affected or have expertise.
+
+</div>
+
+<div class="hfw-cell">
 
 Patagonia is a designer of outdoor clothing and gear for silent sports (like skiing, climbing, and snowboarding.) The company is very environmentally friendly and has a values-driven culture, trying to make a positive impact on the natural environment.
 
@@ -113,6 +190,42 @@ In the summer of 1994, the company started to replace all conventionally grown c
 Besides its evolutionary purpose, Patagonia incorporates other Teal practices. For example, hiring is performed by peers and social and environmental initiatives can be started anywhere in the organization.
 
  
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-4">
+
+<div class="hfw-cell">
+
+<img src="/wp-content/uploads/2024/02/buurtzorg.png" width="420" height="120" />
+
+</div>
+
+<div class="hfw-cell">
+
+<img src="/wp-content/uploads/2024/02/favi.png" width="386" height="131" />
+
+</div>
+
+<div class="hfw-cell">
+
+<img src="/wp-content/uploads/2024/02/MorningStarOval-1024x526.png" width="800" height="411" />
+
+</div>
+
+<div class="hfw-cell">
+
+<img src="/wp-content/uploads/2024/02/patagonia.png" width="300" height="168" />
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ### Teal Related Work HFW is Involved in
 
@@ -129,7 +242,15 @@ Besides its evolutionary purpose, Patagonia incorporates other Teal practices. F
 - [Insights on Reinventing **Organizations by Frederic Laloux**](https://www.youtube.com/watch?v=gcS04BI2sbk)
 - **[Check our project to map Teal Organizations Around the World](https://thetealteam.com/teal-landscape-landing-page)**
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/12/priscilla-du-preez-XkKCui44iM0-unsplash-1536x1024.jpg" width="1536" height="1024" />
+
+</div>
+
+</div>
 
 ##  Teal Related Work HFW is Involved in
 

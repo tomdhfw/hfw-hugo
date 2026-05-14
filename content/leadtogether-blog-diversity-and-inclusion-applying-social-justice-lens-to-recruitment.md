@@ -5,6 +5,20 @@ date: 2025-03-20
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Applying a Social Justice Lens and Limiting Bias: A Recruiting Conversation with Sarah Noyes
 
 *By* [***Travis Marsh***](https://www.linkedin.com/in/travismarsh/)
@@ -137,21 +151,64 @@ You can [**watch the whole interview with Sarah**](https://www.youtube.com/watch
 
 - *•Work Rules* By Laszlo Brock.
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />
+
+</div>
+
+<div class="hfw-cell">
+
 *If you need help adopting better recruiting practices and attracting diverse talent, you can contact Sarah through her website,* [***noyes-works.com***](http://www.noyes-works.com/)*. And if you want to have a conversation on other topics related to leadership, self-management, and building a thriving organization, feel free to grab some time on my* [***calendar***](https://calendly.com/travis-marsh/30min)*.*
 
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-team-emotional-intelligence-and-higher-performance-vanessa-druskat/)
 
  [Clear Roles, Feedback, Decision Making](/leadtogether-blog-team-emotional-intelligence-and-higher-performance-vanessa-druskat/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-role-advice-process-and-exiting-colleagues/)
 
 [Clear Roles, Exiting Colleagues](/leadtogether-blog-role-advice-process-and-exiting-colleagues/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

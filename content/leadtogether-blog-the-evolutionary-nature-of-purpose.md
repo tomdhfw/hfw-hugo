@@ -5,6 +5,20 @@ date: 2025-03-23
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # The Evolutionary Nature of Purpose
 
 I wasn’t able to articulate my purpose until I was almost 50.  I could have made something up. There were certainly occasions when participating in a workshop or as part of an executive team working with ridiculously highly paid consultants who we’d hired to help us with the work of re-branding, or re-alignment, or simply working up the new slogans for coffee mugs or t-shirts where I’d felt dumb or inadequate because I truly had no idea.
@@ -23,18 +37,66 @@ Cultural architect Caterina Bulgarella challenges us to distinguish between purp
 
 Even if you are not quite willing to think of the organization as a living entity, it is a self-fulfilling one – we know that energy goes where our intention is set, and we can practice trying to see our organizations needs and possibilities through ‘its eyes’ – something larger than ourselves as individual participants in the system.  Whether this is an empty chair in a meeting or the literal acknowledgement of personhood of the entity (like the Whanganui River in New Zealand as we share in Lead Together) it can be incredibly enlightening and enlivening to practice.
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-the-reality-of-values-vs-the-fantasy-of-aspirations/)
 
 [Values vs Aspirations](/leadtogether-blog-the-reality-of-values-vs-the-fantasy-of-aspirations/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-preparing-for-resistance-on-the-lead-together-journey/)
 
 [Preparing for Resistance](/leadtogether-blog-preparing-for-resistance-on-the-lead-together-journey/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

@@ -5,6 +5,20 @@ date: 2025-03-23
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Accountability as a Team
 
 by [Travis Marsh](https://www.linkedin.com/in/travismarsh/)
@@ -75,18 +89,66 @@ These are seemingly small tweaks on a form of accountability. The change that en
 
 How do you like people to hold you accountable? What works for your team?
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-roles-vs-job-descriptions-whats-the-diff/)
 
 [Clear Roles](/leadtogether-blog-roles-vs-job-descriptions-whats-the-diff/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-radical-responsibility-is-truly-a-team-sport/)
 
 [Radical Responsability](/leadtogether-blog-radical-responsibility-is-truly-a-team-sport/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

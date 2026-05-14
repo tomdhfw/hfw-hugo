@@ -5,11 +5,39 @@ date: 2025-03-22
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # How to Build a Culture of Giving (And Receiving) Feedback
 
 It seems that everyone appreciates the value of feedback. And it doesn’t matter if it’s positive or constructive. Four out of five people appreciate both positive and negative feedback. Most of us, 92% of us believe “negative” feedback is effective in improving performance. Actually, it does matter. More than half of us, 57%, prefer receiving corrective feedback to positive feedback. So with so many people believing in the power of feedback, why is it that building a culture of giving feedback is so rare? Why is it encouraging others to ‘just start giving each other feedback’ doesn’t work?
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2025/03/Feedbackreferstothesignalingmechanisminlivingsystemsincludingorganizationsbywhichtheydrawuponthecollectiveintelligenceofthewholeemergingfromthespecificlocalknow.png" width="600" height="200" />
+
+</div>
+
+<div class="hfw-cell">
+
 If we want to increase the amount of feedback flowing around in a team without relying on the manager to make it happen, we have to have more shared context. One way places have worked to do this is through radical transparency, such as giving everyone visibility into everybody
+
+</div>
+
+</div>
 
 ## Cause for Hesitation
 
@@ -65,18 +93,66 @@ This approach automatically steers the feedback to be both useful and relevant a
 
 *Is there anything in here that could make for a small experiment? *
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-path-to-resolving-tension/)
 
 [Interpersonal Tensions](/leadtogether-blog-path-to-resolving-tension/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-decision-making/)
 
 [Decision Making](/leadtogether-blog-decision-making/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

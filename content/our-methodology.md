@@ -10,9 +10,25 @@ hero_image: /wp-content/uploads/2021/06/thestandingdesk-com-r-06nwNK3JM-unsplash
 
 # Methodology
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2021/06/brooke-cagle-uHVRvDr7pg-unsplash.jpg" width="1920" height="1280" />
 
+</div>
+
+<div class="hfw-cell">
+
 ## Our Methodology Input + Output
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ### Our Methodology
 
@@ -37,9 +53,30 @@ We commit to:
 - Experiments that catch fire and enliven the organization
 - The space to be strategic and intentional
 
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ## 3 Key Components of a Thriving Business or Organization:
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2021/06/gemma-chua-tran-jNVgCpQ0LhQ-unsplash-1024x1024.jpg" width="800" height="800" />
+
+</div>
+
+</div>
+
 Organizational Purpose
 Something the world needs that aligns with what customers want
 Safety for Employees to Try and Fail

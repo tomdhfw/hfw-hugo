@@ -12,15 +12,9 @@ hero_image: /wp-content/uploads/2024/11/write-5170938_1920.jpg
 
 Human First Works 
 
-## What does a VA do?
+<div class="hfw-grid hfw-grid-2">
 
-A **Virtual Assistant** (VA) is a remote worker who provides administrative, technical, or creative assistance to clients. Depending on what’s needed, they can handle a wide range of tasks, including:
-
-- Administrative tasks: Scheduling appointments, managing emails, making phone calls, organizing files, and booking travel.
-- Technical tasks: Data entry, web research, social media management, and basic graphic design.
-- Creative tasks: Content writing, editing, proofreading, and creating presentations.
-
-<img src="/wp-content/uploads/2024/11/computer-8598079_1920-1024x683.jpg" width="800" height="534" />
+<div class="hfw-cell">
 
 ## What does a VA do?
 
@@ -30,8 +24,47 @@ A **Virtual Assistant** (VA) is a remote worker who provides administrative, tec
 - Technical tasks: Data entry, web research, social media management, and basic graphic design.
 - Creative tasks: Content writing, editing, proofreading, and creating presentations.
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/computer-8598079_1920-1024x683.jpg" width="800" height="534" />
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+## What does a VA do?
+
+A **Virtual Assistant** (VA) is a remote worker who provides administrative, technical, or creative assistance to clients. Depending on what’s needed, they can handle a wide range of tasks, including:
+
+- Administrative tasks: Scheduling appointments, managing emails, making phone calls, organizing files, and booking travel.
+- Technical tasks: Data entry, web research, social media management, and basic graphic design.
+- Creative tasks: Content writing, editing, proofreading, and creating presentations.
+
+</div>
+
+<div class="hfw-cell">
+
+<img src="/wp-content/uploads/2024/11/computer-8598079_1920-1024x683.jpg" width="800" height="534" />
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/business-8941862_1920-1024x574.jpg" width="800" height="448" />
+
+</div>
+
+<div class="hfw-cell">
 
 ## Why work at HFW?
 
@@ -39,7 +72,19 @@ We’re a collective of individuals that believe people matter. That’s why it�
 
 People are attracted to companies that prioritize their well-being and offer opportunities for growth and development. These companies foster positive work cultures, encourage teamwork, and promote innovation. This leads to increased job satisfaction, reduced stress, and a sense of purpose and belonging.
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/business-8941862_1920-1024x574.jpg" width="800" height="448" />
+
+</div>
+
+<div class="hfw-cell">
 
 ##  Why work at HFW?
 
@@ -47,7 +92,19 @@ We’re a collective of individuals that believe people matter. That’s why it�
 
 People are attracted to companies that prioritize their well-being and offer opportunities for growth and development. These companies foster positive work cultures, encourage teamwork, and promote innovation. This leads to increased job satisfaction, reduced stress, and a sense of purpose and belonging.
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/business-8941862_1920-1024x574.jpg" width="800" height="448" />
+
+</div>
+
+<div class="hfw-cell">
 
 ##  Why work at HFW?
 
@@ -62,7 +119,23 @@ If you’re curious about how we do professional development check out [HFW Feed
 [Here’s how we think about Justice, Equity, Diversity & Inclusion](/hfw-justice-equity-diversity-inclusion-policy/)  
 [Here’s our view on chronically or structurally underemployed & underrepresented populations](/chronically-or-structurally-underemployed-underrepresented-populations/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ### Information
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
 
 **Location:** Remote
 
@@ -70,7 +143,19 @@ If you’re curious about how we do professional development check out [HFW Feed
 
 **Pay:** \$4.00/hr. – \$0.25/hr raise every quarter assuming adequate performance (most people get every raise for at least the first 2 years)
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ### Requirements
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
 
 - Fluent written & spoken English skills.
 - Strong internet, reasonable electricity & a good computer. Quiet place for occasional meetings and calls.
@@ -81,20 +166,56 @@ If you’re curious about how we do professional development check out [HFW Feed
 - Great Attention to detail.
 - Willingness & ability to jump on the phone when needed.
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ### Skills We’re Looking For
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
 
 - Excellent research abilities, with a focus on in-depth analysis and synthesis of information
 - Proficient in data organization, ensuring efficient management and easy access to information  
   Demonstrated adaptability with a fast learning curve for new tools and processes
 - Experience in podcast and video production (preferred)
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ### Strongly Preferred
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
 
 - Availability with at least 4 hours overlap with PST (San Francisco) & working hours in CEST 3.5-4 days/week.
 - Support on Sundays for 3-4+ hours. You are welcome to choose another day off (Friday or any other day you like).
 - Demonstrated time management capabilities.
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ### Expectations
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
 
 - Keep track of tasks & time daily – Report how many hours you’ve worked, record in a spreadsheet, and link to related tasks.
 - Keep all tasks logged and up to date in Asana & communicate back when complete.
@@ -104,7 +225,19 @@ If you’re curious about how we do professional development check out [HFW Feed
 - Proactive – identifies gaps, gets ahead of things.
 - This is a full-time job but will be ramped up based on how quickly you learn our skills. Ideally, we’d like this role to transition from part-time to full-time within 1-2 months.
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ### We hire from chronically or structurally underemployed & underrepresented populations
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
 
 At Human First Works, we’re committed to hiring from chronically underrepresented and underemployed populations and those facing systemic challenges in obtaining good employment. We give preferential treatment to candidates who face systemic barriers to employment. In addition, we measure how many of our employees have overcome systemic barriers to employment. Chronically underemployed populations face systemic barriers to achieving and maintaining employment.
 
@@ -114,7 +247,27 @@ See also our [**Workforce Development Program**](/workforce-development-program
 
 If none of these barriers apply to you, please still apply! We love everyone :).
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ### Onboarding Expectations
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-4">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
 
 <img src="/wp-content/uploads/2024/11/office-2009693_1920.jpg" width="1920" height="1280" />
 
@@ -125,12 +278,32 @@ If none of these barriers apply to you, please still apply! We love everyone :).
 - Log your time so that it’s easy for you and others to reflect on what’s easy and hard in the role. This can help you grow and develop quickly.
 - Syncing with your mentor and adapting to early feedback.
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/laptop-8236497_1920-683x1024.jpg" width="683" height="1024" />
 
 **After 2 weeks**
 
 - All tasks are tracked and well organized in Asana. It’s clear for anyone looking at what’s done, what you’re working on when you hope to have it done, and what’s in the backlog.
 - You’re becoming more proficient at initial tasks. You may be taking on additional tasks after you show initial signs of proficiency in the first tasks.
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-4">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
 
 <img src="/wp-content/uploads/2024/11/laptop-5937580_1920-1024x684.jpg" width="800" height="534" />
 
@@ -139,6 +312,10 @@ If none of these barriers apply to you, please still apply! We love everyone :).
 - Took over a dozen tasks that you’ve meaningfully offloaded work from the rest of the team.
 - Established good communication rhythm with several team. members – You know their style and the subtleties of how they communicate and they know yours. You can work and flow with them.
 - You’re able to manage your time effectively and communicate clearly about commitments. Reasonable at estimating tasks you’ve done already.
+
+</div>
+
+<div class="hfw-cell">
 
 <img src="/wp-content/uploads/2024/11/desk-1284085_1920.jpg" width="1920" height="1277" />
 
@@ -149,7 +326,27 @@ If none of these barriers apply to you, please still apply! We love everyone :).
 - Be able to handle new tasks.
 - Understand how your skills fit in with the rest of the VA team. Where do you excel? Where would you like to grow?
 
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ### Learn More About Us
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
 
 Our website: [/](/)  
 Here’s our [bigger vision](https://www.humanfirstworks.com/Vision)  

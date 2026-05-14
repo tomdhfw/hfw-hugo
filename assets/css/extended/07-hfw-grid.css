@@ -1,0 +1,51 @@
+/* HFW grid: rendered into pages by migrate.py whenever an Elementor section
+   had multiple columns. Each section becomes <div class="hfw-grid hfw-grid-N">
+   with N <div class="hfw-cell"> children. */
+
+.hfw-grid {
+    display: grid;
+    gap: 36px;
+    margin: 32px 0;
+    align-items: start;
+}
+.hfw-grid-2 { grid-template-columns: 1fr 1fr; }
+.hfw-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+.hfw-grid-4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+
+.hfw-cell {
+    min-width: 0;   /* allow ellipsis/grid overflow */
+}
+
+/* First heading inside a cell should hug the top (no big top margin) */
+.hfw-cell > h1:first-child,
+.hfw-cell > h2:first-child,
+.hfw-cell > h3:first-child,
+.hfw-cell > h4:first-child,
+.hfw-cell > h5:first-child,
+.hfw-cell > h6:first-child {
+    margin-top: 0;
+}
+
+/* Images inside cells: contained, no full-width markdown margins */
+.hfw-cell img {
+    margin: 0 auto 16px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Mobile collapse */
+@media (max-width: 800px) {
+    .hfw-grid,
+    .hfw-grid-2,
+    .hfw-grid-3,
+    .hfw-grid-4 {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
+/* Medium screens: 4-col → 2-col so things stay readable */
+@media (min-width: 801px) and (max-width: 1100px) {
+    .hfw-grid-4 { grid-template-columns: 1fr 1fr; }
+}

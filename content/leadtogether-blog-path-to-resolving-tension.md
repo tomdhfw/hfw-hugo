@@ -5,6 +5,20 @@ date: 2025-03-22
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # The Path to Resolving Tension
 
 by [Brent Lowe](https://www.linkedin.com/in/brentloweconnects/)
@@ -27,18 +41,66 @@ Consider including triage time as part of team meetings. Its purpose is to allow
 
 It’s best when triage time occurs on a regular basis—usually biweekly. The frequency allows for ongoing tension resolution. And there’s no need to wait for a meeting to raise a tension. Our bodies are in and out of tension all day. It’s our sensing of these tensions that moves our work forward. Get busy practicing the “noticing  and naming” of tensions as they arise. Ask yourself “What do I need to resolve this tension” Not sure? Request the support of a colleague to be your brainstorming partner. Often when we’re in tension, a good solution is hard to come by.
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-liberating-meetings/)
 
 [Liberating Meetings](/leadtogether-blog-liberating-meetings/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-creating-a-culture-of-feedback/)
 
 [Feedback](/leadtogether-blog-creating-a-culture-of-feedback/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

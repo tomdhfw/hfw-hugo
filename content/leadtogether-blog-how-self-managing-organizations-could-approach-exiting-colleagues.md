@@ -5,6 +5,20 @@ date: 2025-03-21
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # How Self-Managing Organizations Could Approach Exiting Colleagues
 
  by <a href="https://www.linkedin.com/in/brentloweconnects/" rel="noopener" target="_blank">Brent Lowe</a>, <a href="https://www.linkedin.com/in/susan-basterfield-ab8104/" rel="noopener" target="_blank">Susan Basterfield</a>, and <a href="https://www.linkedin.com/in/travismarsh/" rel="noopener" target="_blank">Travis Marsh</a>
@@ -66,16 +80,46 @@ Beautiful things can manifest when we can acknowledge what we need as leaders, a
 
 ## Comment Section
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 [
 Prevous](/leadtogether-blog-leadership-redefined-embracing-emerging-paradigms-and-re-examining-what-it-means-to-lead/)
 
 [Leadership Redifined](/leadtogether-blog-leadership-redefined-embracing-emerging-paradigms-and-re-examining-what-it-means-to-lead/)
+
+</div>
+
+<div class="hfw-cell">
 
 [
 Next](/leadtogether-blog-how-self-managing-organizations-adopt-a-bold-approach-to-strategy/)
 
 [Bold Strategy](/leadtogether-blog-how-self-managing-organizations-adopt-a-bold-approach-to-strategy/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

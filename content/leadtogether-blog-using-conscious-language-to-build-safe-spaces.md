@@ -5,6 +5,20 @@ date: 2025-03-21
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Using Conscious Language to Build Safe Spaces
 
 ***By*** [***Travis Marsh***](https://www.linkedin.com/in/travismarsh/)
@@ -45,22 +59,66 @@ When people talk about “safe spaces,” they usually conceive them as cultural
 
 While it is true that we all need a place where we can feel protected and understood, avoiding things that causes discomfort can be counterproductive, especially when it comes to ideas. So a “safe space” can also be defined as a space that invites all kinds of ideas and, contrary to the emotional safe spaces, gives people the right to make others uncomfortable through logical argumentation and debate. This safe space is known as an academic or intellectual safe space.
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />](https://calendly.com/travis-marsh/)
+
+</div>
+
+<div class="hfw-cell">
+
 Both types of safe spaces are beneficial to us. One provides the emotional and cultural protection we need to be ourselves, and the other allows us to express, discuss, discover, and grow intellectually. That is why, as leaders, we need to find a balance and create organizational settings where individuals feel sufficiently emotionally safe and comfortable enough to share their thoughts and listen to others’ ideas. If we understand each other, we can start transforming our work culture.
+
+</div>
+
+</div>
+
 How does your organization do in creating the safe spaces that would best help it thrive? What would help make it better? If you’d like to talk more about it, feel free to grab some time on my [**calendar**](https://calendly.com/travis-marsh/30min) and we can discuss it more.
 
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-adopting-a-values-based-approach-to-legal-agreements/)
 
 [Legal agreements](/leadtogether-blog-adopting-a-values-based-approach-to-legal-agreements/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-holacracy-wont-work-unless-we-make-it-human/)
 
 [Operating Systems](/leadtogether-blog-holacracy-wont-work-unless-we-make-it-human/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

@@ -5,6 +5,20 @@ date: 2025-03-20
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Overcoming Personal Resistance and Developing Curiosity
 
 by: <a href="https://www.linkedin.com/in/brentloweconnects/" rel="noopener" target="_blank">Brent Lowe</a>
@@ -38,18 +52,62 @@ Just having that frame to ask people where they’re at opens up space for findi
 
 When resistance is out in the open, we have an opportunity to address our fears, hear each other and make sure colleagues feel heard and understood.
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/CONNECTWITHBRENTCTA.jpg" width="750" height="422" />](https://www.linkedin.com/in/brentloweconnects/)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-role-advice-process-and-exiting-colleagues/)
 
 [Clear Roles, Exiting Colleagues](/leadtogether-blog-role-advice-process-and-exiting-colleagues/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-acknowledging-and-transforming-power-paradigms-in-organizations/)
 
 [Power](/leadtogether-blog-acknowledging-and-transforming-power-paradigms-in-organizations/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

@@ -24,12 +24,28 @@ Super talented and creative people like you experience life as a never ending qu
 
 Already experiencing great success? Still finding your way? Completely stuck in the mud? I’m here to work with you to unlock the full potential of you and your business.
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2025/03/travis-small.png" width="151" height="150" />
 
 **TRAVIS MARSH**  
 Founder
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2025/03/travis-signature.png" width="297" height="158" />
+
+</div>
+
+</div>
 
 > ““Travis helped me navigate a critical period in my business’s growth. We had just begun a national partnership and was working in three different countries, doubling our revenue and head count. I needed someone who could help me identify the blind spots in my path – Travis is that guy. Our sessions are rich, efficient, and organized – I leave each one have a clearer sense of exactly where I need to set my focus and when to move on to the next task. He also helped me see past my skill set so that I could bring on the right support for projects that weren’t a good use of my time, but needed to get done to move the ball down the field. Travis has been an invaluable support, and I look forward to his continued partnership as our work expands and deepens.
 >
@@ -37,13 +53,26 @@ Founder
 
 — Luke Taylor, Founder – Spark Prep
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 # REINVENTING SCALE-UPS: AVAILABLE FOR ORDER ON AMAZON
 
 **Reinventing Scale-Ups: Radical Ideas for Growing Companies** explores radical ideas that will challenge your own thinking about what it means to be a leader. Featuring outlier and progressive organizations around the world whose leaders have chosen to break from tradition and find new and unique ways of scaling-up. It’s a collection of ideas, experiences and practical tips to stimulate thinking and help you shape your organization.
 
 This book comes out of hundreds of conversations with leaders that I’ve had around how to create both business success and success for the people at the company. It came out of hearing so many times from leaders ‘What are other people doing and how is it going for them?’
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2025/03/Book_web.png" width="383" height="753" />
+
+</div>
+
+</div>
+
 [Order Now](https://www.amazon.com/dp/1979662444)
 
 # What I Offer
@@ -72,7 +101,15 @@ Most teams never even reach the sum of the parts, let alone reach the synergies 
 
 Good, fast decision making is the lifeblood of any organization. In addition to good development at the personal level, there are practices & structures that help enable everyone to make the best decision in an efficient fashion. 
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2025/03/travis-large.png" width="518" height="522" />
+
+</div>
+
+<div class="hfw-cell">
 
 # Hi, I’m Travis Marsh.
 
@@ -81,6 +118,10 @@ I work with progressive founders and leaders in companies that have a limited am
 For these and other reasons the founders and companies I work with are trying to chose a more effective and more human centered approach to getting work done.
 
  
+
+</div>
+
+</div>
 
 > ““The conversations I have with Travis have made me significantly more effective guiding my company. I have similar conversations about similar topics with many people, but they almost never leave me with the depth of insight that I have when I talk with Travis. The insights have helped me improve, but more importantly, they have helped build other leaders at Creator.
 

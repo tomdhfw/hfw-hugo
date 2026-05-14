@@ -98,42 +98,115 @@ In keeping with our commitment to support this work, we offer some financial aid
 
 ## Meet the TCC Team
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ## [Travis Marsh](/Travis-Marsh)
 
 Travis is an author, facilitator, teacher, and coach. He founded the consulting firm Human First Works, whose mission is to help leaders build leaders. Travis facilitates a class at Stanford Graduate School of Business on interpersonal dynamics, which is widely regarded as one of the most influential courses at GSB. He is also the co-author of [Lead *Together: The Bold, Brave, Intentional Path to Scaling Your Business*](http://www.leadtogether.co/). In addition, Travis is a member of The Teal Team, which hosts the quarterly Global Teal MeetUps for the Americas.  
 
+</div>
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2021/08/travis.png" width="600" height="600" />](/travis-marsh/)
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ## [Rebecca Young](/rebecca-young)
 
 Rebecca is a veteran business executive and coach and is currently a principal at Human First Works. Rebecca has built successful outcomes in many organizations, including non-profits, start-ups, and public companies. Rebecca has three particular traits: vibrant curiosity, which has built a deep well of knowledge and contacts; the belief that any person can realize his/her best self in the right role; and a compulsion for action that drives positive outcomes.  
 
+</div>
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2021/08/rebecca.png" width="600" height="600" />](/rebecca-young)
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ## Ed Frauenheim
 
 Ed is about reinventing masculinity, organizations, and society. And about connecting the dots among the three for a more soulful world. He is an author, speaker, coach, and consultant. His writing has appeared in publications including *USA Today*, *Harvard Business Review,* and *Fortune*. Ed has a master’s degree in education from U.C. Berkeley and previously served as director of research and content at the Great Place to Work Institute. He’s co-written four books, including *[Reinventing Masculinity: The Liberating Power of Compassion and Connection](https://www.amazon.com/Reinventing-Masculinity-Liberating-Compassion-Connection/dp/1523088966/ref=sr_1_1?)*. Ed also co-founded The Teal Team.
 
+</div>
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2023/08/Ed-Frauenheim.png" width="497" height="500" />](/travis-marsh/)
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ## Elizabeth Solomon
 
 Elizabeth is a certified Emotional Intelligence Coach, communications expert, and workplace strategist invested in equity and positive social change. Bridging business-oriented strategy and intuition-guided development, she has spent close to two decades at the intersection of organizational culture, storytelling, and leadership development. Elizabeth has master’s degrees in organizational psychology and counseling psychology from Golden Gate University. She is co-host of Daniel Goleman’s podcast, First Person Plural: Emotional Intelligence and Beyond; a former researcher and evaluator for the Great Place to Work Institute; and a member of The Teal Team.
 
+</div>
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2023/08/Elizabeth-Solomon.png" width="498" height="494" />](/rebecca-young)
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ## Matthew Spaur
 
 Matthew is a marketing and strategic communications professional with more than 20 years of experience spanning many industries including enterprise software, education, HR, energy, and publishing. Matthew is the founder of the advisory firm Marketing the Social Good. He earned an MBA from the University of Nevada, Reno as well as an MFA in Writing from Eastern Washington University. He is a member of The Teal Team, an editor of its newsletter, and a regular host of its Global Teal MeetUps.  
 
+</div>
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2023/08/Matthew-Spaur.png" width="499" height="498" />](/travis-marsh/)
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ## **Nora Fleischhut**
 
 Nora is an experienced and passionate coach and consultant with an optimistic, collaborative and innovative mindset. Nora spent seven years at PwC, where she became a specialist in transformation and organizational design. Nora creatively draws from fields including neurobiology, behavioral sciences, agile ways of working and psychology to help build the best workplaces. She aims to create more adaptable, human and joyful ways of working, enabling a change of perspective and raising our level of consciousness. Nora co-founded Teal Around Berlin to explore new ways of thinking, working and being.
 
  
+
+</div>
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2023/08/Nora-Fleischhut.jpg" width="800" height="800" />](/rebecca-young)
+
+</div>
+
+</div>
 
 # TCC Organizational Guidelines
 

@@ -5,6 +5,20 @@ date: 2025-03-22
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Want to Build a Culture of Accountability? You Need This First
 
 by: [Travis Marsh](https://www.linkedin.com/in/travismarsh/)
@@ -65,18 +79,66 @@ What information and insights do others need that you can provide?
 
 Remove bottlenecks and boost a sense of ownership through transparency, trust and agency. Before long it will be time to prepare for that restful vacation!
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-5-ideas-that-challenge-the-traditional-recruiting-process/)
 
 [Future Colleagues](/leadtogether-blog-5-ideas-that-challenge-the-traditional-recruiting-process/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-turning-training-into-personal-development/)
 
 [Personal Development](/leadtogether-blog-turning-training-into-personal-development/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

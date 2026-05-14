@@ -5,6 +5,20 @@ date: 2025-03-21
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Acknowledging and Transforming Power Paradigms in Organizations
 
 by: <a href="https://www.linkedin.com/in/brentloweconnects/" target="">Brent Lowe</a>
@@ -33,18 +47,66 @@ We are on a modern journey of discovering a new relationship to work and leaders
   
 We invite you to carve your own unique path for your company. Don’t force it. Notice and document. Reflect and iterate. As long as you work consciously and with intention, the right path for your team will emerge.
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/CONNECTWITHBRENTCTA.jpg" width="750" height="422" />](https://www.linkedin.com/in/brentloweconnects/)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-overcoming-personal-resistance-and-developing-curiosity/#)
 
 [Resistance](/leadtogether-blog-overcoming-personal-resistance-and-developing-curiosity/#)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-adopting-a-values-based-approach-to-legal-agreements/)
 
 [Legal agreements](/leadtogether-blog-adopting-a-values-based-approach-to-legal-agreements/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

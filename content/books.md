@@ -8,6 +8,10 @@ hero_image: /wp-content/uploads/2021/08/Books-Page-Cover-Image.jpg
 
 # Books
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ### Lead Together: The Bold, Brave, Intentional Path to Scaling Your Business
 
 It's time we started building businesses differently.
@@ -22,7 +26,20 @@ Are you ready to take the leap?
 
 <a href="https://www.leadtogether.co/" target="_blank">Buy Now</a>
 <img src="/wp-content/uploads/2021/08/amazon-books-logo.png" width="185" height="44" />
+
+</div>
+
+<div class="hfw-cell">
+
 <a href="https://www.leadtogether.co/" target="_blank"><img src="/wp-content/uploads/2021/08/Lead-Together-Book-1-786x1024.png" width="786" height="1024" /></a>
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ### Reinventing Scale-Ups
 
@@ -34,4 +51,13 @@ Reinventing Scale-Ups is a collection of ideas, experiences, and practical tips 
 
 <a href="https://www.amazon.com/Reinventing-Scale-Ups-Radical-Growing-Companies/dp/1979662444/ref=sr_1_4?dchild=1&amp;keywords=reinventing+startups&amp;qid=1628899333&amp;sr=8-4&amp;author-follow=B07J145ZGN&amp;)" target="_blank">Buy Now</a>
 <img src="/wp-content/uploads/2021/08/amazon-books-logo.png" width="185" height="44" />
+
+</div>
+
+<div class="hfw-cell">
+
 <a href="https://www.amazon.com/Reinventing-Scale-Ups-Radical-Growing-Companies/dp/1979662444/ref=sr_1_4?dchild=1&amp;keywords=reinventing+startups&amp;qid=1628899333&amp;sr=8-4&amp;author-follow=B07J145ZGN&amp;)" target="_blank"><img src="/wp-content/uploads/2021/08/Book-Reinventing-ScaleUp_01-1-653x1024.png" width="653" height="1024" /></a>
+
+</div>
+
+</div>

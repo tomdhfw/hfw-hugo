@@ -5,6 +5,20 @@ date: 2025-03-22
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Liberating Meetings
 
 by: [Susan Basterfield](https://www.linkedin.com/in/susan-basterfield-ab8104/)
@@ -43,7 +57,15 @@ Meetings can be a deliberately developmental space –  and help us think about
 
 We need to hone our awareness of which practices work for the outcomes we seek. This quadrant diagram from Liberating Structures is a useful tool to help us ask these questions:
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2025/03/quadrant.png" width="640" height="480" />
+
+</div>
+
+<div class="hfw-cell">
 
 So, what makes Liberating Structures so different from other facilitation practices?
 
@@ -56,6 +78,10 @@ The Managed Discussion puts into the hands of one person the control for includi
 The Brainstorm provides a structure to include/engage a few people in expressing their ideas without constraints.
 
 The Open Discussion has no control of content and no structure to include everybody. 
+
+</div>
+
+</div>
 
 Liberating Structures make it possible to include everybody regardless of group size and distribute the control of content among all participants.
 
@@ -84,18 +110,66 @@ You can find out all about Liberating Structures on their [website](https://www.
 
 Planning a meeting is a great opportunity to think about what serves our objectives, our people, and create more opportunities to lead together!
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-turning-training-into-personal-development/)
 
 [Personal Development](/leadtogether-blog-turning-training-into-personal-development/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-path-to-resolving-tension/)
 
 [Resolving Tension](/leadtogether-blog-path-to-resolving-tension/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

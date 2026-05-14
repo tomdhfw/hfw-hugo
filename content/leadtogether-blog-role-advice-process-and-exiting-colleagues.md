@@ -5,6 +5,20 @@ date: 2025-03-20
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Role Advice Process (RAP): Helping People Find Their Place in the Organization
 
 ***By*** [***Travis Marsh***](https://www.linkedin.com/in/travismarsh/)
@@ -45,24 +59,70 @@ An example is Mario, whose name we’ll change for privacy reasons. He started i
 
 If the new role had not worked out and the choice is made to part ways with the company, a **RAP** provides a time window to map out a transition plan and agree on compensation. But we have to step into this process with positive intent and honesty. Its success depends on three elements: clear agreements, honest communication, and personal choice. If an individual constantly fails to meet expectations, can’t align with the organization’s values, and is unwilling to reflect on their behavior and change it, no patience or effort from their colleagues will make a difference. When a team has clarity on those three elements, it can notice and name problematic behavior, start difficult conversations early on, and help a person either find a new role or make the best decision for everyone involved.
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />
+
+</div>
+
+<div class="hfw-cell">
 
 *Would you like to learn more about the* ***Role Advice Process*** *and how to implement it in your organization? Then feel free to grab some time on my* [***calendar***](https://calendly.com/travis-marsh/30min) *to discuss it more in-depth.*
 
 * *
 
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-diversity-and-inclusion-applying-social-justice-lens-to-recruitment/)
 
  [Future Colleagues, New Joiners](/leadtogether-blog-diversity-and-inclusion-applying-social-justice-lens-to-recruitment/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-overcoming-personal-resistance-and-developing-curiosity/)
 
 [Clear Roles, Exiting Colleagues](/leadtogether-blog-overcoming-personal-resistance-and-developing-curiosity/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

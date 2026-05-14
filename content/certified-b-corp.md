@@ -10,6 +10,14 @@ hero_image: /wp-content/uploads/2023/08/360_F_519235917_ERt9PX6omN3zeob74QYH7INs
 
 ## Human First Works is a Certified B Corporation. We're proud to be a company that is working to make the world a better place through social and environmental sustainability.
 
+<div class="hfw-grid hfw-grid-4">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
 ## About B Corporations
 
 Human First Works is a values-based organization that was proud to become a Certified B Corporation in August 2023.
@@ -18,7 +26,23 @@ B Corporations are businesses that share a common goal: to be of benefit to the 
 
 Certified B corporations help make positive changes by working to reduce inequality, incorporating sustainable practices to help the environment, creating strong communities, and creating high-quality job opportunities that give individuals a sense of purpose. To learn more, watch the B Corporation Anthem video below.
 
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
 #### B Corp Beliefs
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
 
 Expand to Read Video Transcript
 
@@ -43,6 +67,10 @@ Our B Corp CertificationB Corporation certification is not a simple review of a 
 Previous
 Next
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ### Customers
 
 The customers impact area evaluates a company’s value to its direct customers and the consumers of its products or services, including ethical and positive marketing, warranty and quality assurance of products and services, data privacy, data security, and more. Our products are specifically geared to helping underserved populations have equal access to information and tools on the web, and nearly 40% of our services are provided to nonprofit or other purpose drive organizations.
@@ -53,8 +81,25 @@ The customers impact area evaluates a company’s value to its direct customers 
 - Our [Customer Guarantee & Feedback Process](/customer-guarantee/)
 - [Client Impact](/client-impact/)
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2023/09/young-smiling-man-typing-computer-while-browsing-internet-drinking-coffee-bar-1536x1024.jpg" width="1536" height="1024" />
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2023/08/79681_00_2x.jpg" width="1184" height="789" />
+
+</div>
+
+<div class="hfw-cell">
 
 ### Community
 
@@ -63,6 +108,14 @@ The community impact area evaluates a company’s positive impact on the communi
 See Also
 
 - Our [Justice, Equity, Diversity & Inclusion (JEDI) Policy](/jedi)
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ### Workers
 
@@ -74,8 +127,25 @@ The workers impact area evaluates a company’s contribution to its employees’
 - [Chronically or Structurally Underemployed & Underrepresented Populations](/chronically-or-structurally-underemployed-underrepresented-populations/)
 - [Performance and Improvement at Workforce Development ](/workforce-development-program/)
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2023/09/professional-business-partners-working-laptops-while-standing-against-white-wall-workplace-scaled-e1696027512763-1536x1264.jpg" width="1536" height="1264" />
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2023/08/istockphoto-496261146-612x612-1.jpg" width="612" height="409" />
+
+</div>
+
+<div class="hfw-cell">
 
 ### Environment
 
@@ -86,6 +156,14 @@ The environment impact area evaluates a company’s overall environmental stewar
 - Our [Social And Environmental Objectives](/social-and-environmental-objectives/)
 - Our [Home Office Policy](/home-office-policy/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 ### Governance
 
 The governance impact area evaluates a company’s overall mission, ethics, accountability, and transparency. Equalize Digital is a mission-locked organization that has written into its bylaws provisions for considering community and stakeholder interests regardless of company ownership. We practice open-book management with our team members and are values-driven.
@@ -95,4 +173,12 @@ The governance impact area evaluates a company’s overall mission, ethics, acco
 - Our [Code of Ethics](/code-of-ethics/)
 - Our [Financial Transparency & Financial Review](/financials/)
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2023/09/workers-looking-monthly-statistics-2048x1367.jpg" width="2048" height="1367" />
+
+</div>
+
+</div>

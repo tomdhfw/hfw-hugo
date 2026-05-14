@@ -12,9 +12,25 @@ hero_image: /wp-content/uploads/2024/11/people-2569234_1920.jpg
 
 ## We believe that meaningful work leads to personal and professional growth. This growth enables families to prosper, which, in turn, strengthens communities. Our goal is to create better work experiences for all, contributing to a flourishing world. Therefore, these are our values that we strive to achieve each day.
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/adults-1853483_1920.jpg" width="1920" height="1078" />
 
+</div>
+
+<div class="hfw-cell">
+
 ## Our Values Deliberate Development
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ##  Deliberate Development
 
@@ -32,12 +48,41 @@ In our team, we seek and give feedback to improve our impact in our jobs. We asp
 
  
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/meeting-2284501_1920.jpg" width="1920" height="1200" />
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ## Our Values Driven Curiosity
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/startup-593341_1920.jpg" width="1920" height="1280" />
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/entrepreneur-593362_1920.jpg" width="1920" height="1272" />
+
+</div>
+
+<div class="hfw-cell">
 
 ##  Driven Curiosity
 
@@ -55,9 +100,29 @@ In our team, we seek and give feedback to improve our impact in our jobs. We asp
 
  
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/engineer-4941336_1920.jpg" width="1920" height="1281" />
 
+</div>
+
+<div class="hfw-cell">
+
 ## Our Values Teamwork
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ##  Teamwork
 
@@ -76,12 +141,41 @@ Our purpose is [Collective Willing Interdependence](/wp-content/uploads/2023/04/
 
  
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/team-3393037_1920.jpg" width="1920" height="831" />
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ## Our Values Excellence
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/man-7956041_1920.jpg" width="1920" height="1280" />
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/engineer-4941335_1920.jpg" width="1920" height="1281" />
+
+</div>
+
+<div class="hfw-cell">
 
 ##  Excellence
 
@@ -99,9 +193,29 @@ We strive to always be at our peak as a team, so we take into account client fee
 
  
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/black-forest-2568701_1920.jpg" width="1920" height="1277" />
 
+</div>
+
+<div class="hfw-cell">
+
 ## Our Values Empathy
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ###  Empathy
 
@@ -119,10 +233,35 @@ We promote a great laboral environment, so within our team (and our clients) we 
 
  
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2024/11/people-6027028_1920-1024x683.jpg" width="800" height="534" />
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2021/06/How-We-Help.png" width="1920" height="1388" />
 
+</div>
+
+<div class="hfw-cell">
+
 ## What We Do Organizational Design
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 ### Organizational ​Design
 
@@ -132,7 +271,16 @@ What We Do
 We bring the future of work into the present through a practical and minimalist approach to organizational design and process using the latest thinking from agile, lean, and responsive practices. We invest in teams, so that the people behind the organization are included in its evolution.
 The Result
 We uncover the right balance of structure vs. autonomy – too much structure wastes resources on practices that have poor ROI, while too little wastes them on wrangling others and redoing work.
+
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2021/06/sigmund-YUuSAJkS3U4-unsplash-1024x737.jpg" width="800" height="576" />
+
+</div>
+
+</div>
 
 # Our Approach
 

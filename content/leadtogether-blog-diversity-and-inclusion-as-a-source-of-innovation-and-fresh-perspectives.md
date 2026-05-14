@@ -5,6 +5,20 @@ date: 2025-03-21
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Diversity and Inclusion as a Source of Innovation and Fresh Perspectives
 
 When we were in the development phase of Lead Together, we felt it was important to include a chapter on diversity and inclusion. Even though this is a vital topic for leaders to address, as three authors with positions of historic privilege, it was a topic we stepped into with caution.  
@@ -58,18 +72,70 @@ Changing how we think about diversity and inclusion means taking an introspectiv
 
 Building the strongest teams requires diversity of thought—a diversity that we’re not likely to create without conscious intention.
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/CONNECTWITHBRENTCTA.jpg" width="750" height="422" />](https://brentlowe.com/)
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](https://calendly.com/susan-basterfield-1)
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />](https://calendly.com/travis-marsh/)
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-holacracy-wont-work-unless-we-make-it-human/)
 
 [Operating Systems](/leadtogether-blog-holacracy-wont-work-unless-we-make-it-human/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-leadership-redefined-embracing-emerging-paradigms-and-re-examining-what-it-means-to-lead/)
 
 [Leadership Redifined](/leadtogether-blog-leadership-redefined-embracing-emerging-paradigms-and-re-examining-what-it-means-to-lead/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

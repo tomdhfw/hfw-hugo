@@ -5,6 +5,20 @@ date: 2025-03-23
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # The Reality of Values vs. The Fantasy of Aspirations
 
 **By** <a href="https://www.linkedin.com/in/travismarsh/" rel="noopener" target="_blank"><strong>Travis Marsh</strong></a>
@@ -69,18 +83,66 @@ And this comes to the most important part of values. If you’re not using them 
 
 Are your values helping you?
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-use-these-10-phrases-to-strengthen-your-teams-culture-amp-performance/)
 
 [Culture & Performance](/leadtogether-blog-use-these-10-phrases-to-strengthen-your-teams-culture-amp-performance/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-the-evolutionary-nature-of-purpose/)
 
 [Nature of Purpose](/leadtogether-blog-the-evolutionary-nature-of-purpose/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

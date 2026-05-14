@@ -5,6 +5,20 @@ date: 2025-03-23
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Preparing for Resistance on the Lead Together Journey
 
 So you’ve decided your organization will move away from operating as a traditional hierarchy? Instead you will all embrace the philosophies of leading together – also known as self-organizing, decentralized leadership or Teal.
@@ -45,18 +59,66 @@ Like all of us, Edwin Jansen from the Ian Martin Group – a self-organizing com
 
 Sometimes the resistance is more than an individual is willing to face. If our team commits to leading together and members of the team continue trying to paddle upstream, the time will come to ask the hard questions. When organizational cultures change, these new ways-of-working might not be best for everyone and that’s OK. When a strong resister stays in the canoe, not only is the canoe slowed but it’s at risk of capsizing. “Is this the right place for you? Can you be happy and fulfilled here? Are you ready, willing and able to face the resistance that leading together is requiring of you?”
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-the-evolutionary-nature-of-purpose/)
 
 [Nature of Purpose](/leadtogether-blog-the-evolutionary-nature-of-purpose/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-how-were-trapped-by-our-vocabulary-and-what-to-do-about-it/)
 
 [Vocabulary](/leadtogether-blog-how-were-trapped-by-our-vocabulary-and-what-to-do-about-it/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

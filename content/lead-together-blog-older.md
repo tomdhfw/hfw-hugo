@@ -5,7 +5,25 @@ date: 2025-02-05
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # News & Articles
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
 
 [<img src="/wp-content/uploads/2025/02/21.jpg" width="750" height="500" />](/leadtogether-blog-decision-making/)
 
@@ -14,6 +32,10 @@ draft: false
 ###### One of the hard truths about traditional organizations is that decision making tends to be a mystery. There is rarely clarity or transparency around who makes which decisions or how they are made. Even in organizations where there is an internal “consultation practice” or regular brainstorming sessions to elicit opinions, the way decisions are made often remains obscure.
 
 ###### [Read more →](/lead-together-blog-decision-making/)
+
+</div>
+
+<div class="hfw-cell">
 
 [<img src="/wp-content/uploads/2025/02/22.jpg" width="750" height="503" />](/leadtogether-blog-roles-vs-job-descriptions-whats-the-diff/)
 
@@ -25,6 +47,10 @@ draft: false
 
 ###### [Read more →](/leadtogether-blog-roles-vs-job-descriptions-whats-the-diff/)
 
+</div>
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2025/02/23.jpg" width="750" height="500" />](/leadtogether-blog-accountability-as-a-team/)
 
 #### **[Accountability as a Team](/leadtogether-blog-roles-vs-job-descriptions-whats-the-diff/)**
@@ -32,6 +58,14 @@ draft: false
 ###### As a lead, being responsible for the team’s accountability is a tricky skill to develop, because it’s ultimately about controlling other people. There is a very fine line between micromanaging and allowing critical pieces to be missed. And where this line lives varies from person to person. It’s no wonder that new leaders struggle with this skill more than any other.
 
 ###### [Read more →](/leadtogether-blog-accountability-as-a-team/)
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
 
 [<img src="/wp-content/uploads/2025/02/24.jpg" width="750" height="563" />](/leadtogether-blog-radical-responsibility-is-truly-a-team-sport/)
 
@@ -41,6 +75,10 @@ draft: false
 
 ###### [Read more →](/leadtogether-blog-radical-responsibility-is-truly-a-team-sport/)
 
+</div>
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2025/02/25.jpg" width="500" height="749" />
 
 #### **[Use These 10 Phrases to Strengthen Your Team’s Culture & Performance](/leadtogether-blog-use-these-10-phrases-to-strengthen-your-teams-culture-amp-performance/)**
@@ -48,6 +86,10 @@ draft: false
 ###### Your team will fall short until a sense of belonging exists. Want to build belonging on your team? Here are 10 phrases to personalize and bake into your vocabulary so you can boost a sense of belonging. Before long your colleagues will begin using similar phrases because you’ve made it safe to do so.
 
 ###### [Read more →](/leadtogether-blog-use-these-10-phrases-to-strengthen-your-teams-culture-amp-performance/)
+
+</div>
+
+<div class="hfw-cell">
 
 [<img src="/wp-content/uploads/2025/02/26.jpg" width="750" height="525" />](/leadtogether-blog-the-reality-of-values-vs-the-fantasy-of-aspirations/)
 
@@ -57,6 +99,14 @@ draft: false
 
 ###### [Read more →](/leadtogether-blog-the-reality-of-values-vs-the-fantasy-of-aspirations/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2025/02/27.jpg" width="750" height="500" />](/leadtogether-blog-the-evolutionary-nature-of-purpose/)
 
 #### **[The Evolutionary Nature of Purpose](/leadtogether-blog-the-evolutionary-nature-of-purpose/)**
@@ -64,6 +114,10 @@ draft: false
 ###### When we lead together, it becomes easier to notice the purpose that’s guiding us, because we start to pay attention to it. Understanding that it’s not something you do once and forget about until you get tired of the company colors or your website starts to look out of fashion. Organizational purpose is evolutionary – it changes as we change, as our predicts and services mature and pivot, as our clients grow and drift. Like any strategic intention, it’s dynamic and adaptive.
 
 ###### [Read more →](/leadtogether-blog-the-evolutionary-nature-of-purpose/)
+
+</div>
+
+<div class="hfw-cell">
 
 [<img src="/wp-content/uploads/2025/02/28.jpg" width="720" height="500" />](/leadtogether-blog-preparing-for-resistance-on-the-lead-together-journey/)
 
@@ -73,6 +127,10 @@ draft: false
 
 ###### [Read more →](/leadtogether-blog-preparing-for-resistance-on-the-lead-together-journey/)
 
+</div>
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2025/02/29.jpg" width="750" height="563" />](/leadtogether-blog-how-were-trapped-by-our-vocabulary-and-what-to-do-about-it/)
 
 #### **[How We’re Trapped by Our Vocabulary and What to Do About It](/leadtogether-blog-how-were-trapped-by-our-vocabulary-and-what-to-do-about-it/)**
@@ -80,6 +138,14 @@ draft: false
 ###### When our current ways of working fail us, we need to do something different. So often we look first to our systems. We change our accountability systems, our meeting structures, our approach to compensation. Time passes and nothing fundamental shifts. We’re no closer to constructing our desired workplace. Here’s why.
 
 ###### [Read more →](/leadtogether-blog-how-were-trapped-by-our-vocabulary-and-what-to-do-about-it/)
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
 
 [<img src="/wp-content/uploads/2025/02/30.jpg" width="600" height="400" />](/leadtogether-blog-creating-lasting-organizational-change-that-deals-with-both-shallow-and-deep-challenges/)
 
@@ -89,6 +155,10 @@ draft: false
 
 ###### [Read more →](/leadtogether-blog-creating-lasting-organizational-change-that-deals-with-both-shallow-and-deep-challenges/)
 
+</div>
+
+<div class="hfw-cell">
+
 [<img src="/wp-content/uploads/2025/02/31.jpg" width="640" height="427" />](/leadtogether-blog-expressions-of-power-and-their-impact/)
 
 #### **[Expressions of Power and Their Impact](/leadtogether-blog-expressions-of-power-and-their-impact/)**
@@ -97,8 +167,35 @@ draft: false
 
 ###### [Read more →](/leadtogether-blog-expressions-of-power-and-their-impact/)
 
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 [
 Newer](/leadtogether-blog/)
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

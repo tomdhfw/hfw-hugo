@@ -5,6 +5,20 @@ date: 2025-03-21
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # How Self-Managing Organizations Adopt a Bold Approach to Strategy
 
 by [Brent Lowe](https://www.linkedin.com/in/brentloweconnects/), [Susan Basterfield](https://www.linkedin.com/in/susan-basterfield-ab8104/) & [Travis Marsh](https://www.linkedin.com/in/travismarsh/)
@@ -51,16 +65,46 @@ The reason this whole sense and respond approach to strategy works better is bec
 
 ## Comment Section
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 [
 Prevous](/leadtogether-blog-how-self-managing-organizations-could-approach-exiting-colleagues/#)
 
 [Exiting Colleagues](/leadtogether-blog-how-self-managing-organizations-could-approach-exiting-colleagues/#)
+
+</div>
+
+<div class="hfw-cell">
 
 [
 Next](/leadtogether-blogs-the-hidden-power-of-rituals-and-rhythms/)
 
 [Rituals](/leadtogether-blogs-the-hidden-power-of-rituals-and-rhythms/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

@@ -5,6 +5,20 @@ date: 2025-03-23
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Use These 10 Phrases to Strengthen Your Team’s Culture & Performance
 
 by: <a href="https://www.linkedin.com/in/brentloweconnects/" rel="noopener" target="_blank">Brent Lowe</a>
@@ -61,18 +75,66 @@ Your team will fall short until a sense of belonging exists. Want to build belon
 
 Have you noticed a pattern throughout? Teams with high levels of belonging see themselves as humans on a learning journey. The actions they take –and phrases they utter– create safety. These are teams where everyone can give it their all. When missteps happen, it’s safe to say “I screwed up and I’ll do what’s needed to get things back on track.”
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-radical-responsibility-is-truly-a-team-sport/)
 
 [Radical Responsability](/leadtogether-blog-use-these-10-phrases-to-strengthen-your-teams-culture-amp-performance/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-the-reality-of-values-vs-the-fantasy-of-aspirations/)
 
 [Values vs Aspirations](/leadtogether-blog-the-reality-of-values-vs-the-fantasy-of-aspirations/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

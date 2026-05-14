@@ -5,7 +5,37 @@ date: 2025-03-23
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
 # Creating Lasting Organizational Change That Deals With Both Shallow and Deep Challenges
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
 
 *by* <a href="https://www.linkedin.com/in/travismarsh/" rel="noopener" target="_blank"><em>Travis Marsh</em></a>
 
@@ -77,18 +107,66 @@ As you wrap up reading this post, consider asking yourself:
 
 If you’d like more information on how to scale your business in a bold and intentional way, be sure to get your copy of <a href="https://www.amazon.com/Lead-Together-Intentional-Scaling-Business/dp/1774580160" rel="noopener" target="_blank">Lead Together</a>.
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-how-were-trapped-by-our-vocabulary-and-what-to-do-about-it/)
 
 [Vocabulary](/leadtogether-blog-how-were-trapped-by-our-vocabulary-and-what-to-do-about-it/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-expressions-of-power-and-their-impact/)
 
 [Power](/leadtogether-blog-expressions-of-power-and-their-impact/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

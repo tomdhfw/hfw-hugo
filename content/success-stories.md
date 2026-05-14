@@ -133,7 +133,15 @@ In working with **Rebecca Young** and her team, we have:
 **  
 CEO – Healthcare Company**
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2021/07/LOGO-1.png" width="250" height="75" />
+
+</div>
+
+<div class="hfw-cell">
 
 ## Case Study
 
@@ -142,3 +150,7 @@ CEO – Healthcare Company**
 We strongly believe in working in **partnership** with our clients. As your project / program progresses, we are there to answer questions and assist with stumbling blocks as they arise. We will be beside you dodging pitfalls and jumping hurdles, even bandaging your knees if you fall.
 
 [The Story Behind The Success](#)
+
+</div>
+
+</div>

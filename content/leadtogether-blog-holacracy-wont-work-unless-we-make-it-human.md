@@ -5,6 +5,20 @@ date: 2025-03-21
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Holacracy Won’t Work (Unless We Make It Human)
 
 ***By*** [***Travis Marsh***](https://www.linkedin.com/in/travismarsh/)
@@ -47,18 +61,62 @@ Here’s a list of resources that could help you on your journey:
 
 - [*Why Practice Holacracy?*](https://www.holacracy.org/explore/why-practice-holacracy) (On Holacracy.org).
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />](https://calendly.com/travis-marsh/)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-using-conscious-language-to-build-safe-spaces/)
 
 [Conscious Language](/leadtogether-blog-using-conscious-language-to-build-safe-spaces/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-diversity-and-inclusion-as-a-source-of-innovation-and-fresh-perspectives/)
 
 [Operating Systems](/leadtogether-blog-diversity-and-inclusion-as-a-source-of-innovation-and-fresh-perspectives/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>

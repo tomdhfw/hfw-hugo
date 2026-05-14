@@ -5,6 +5,20 @@ date: 2025-03-23
 draft: false
 ---
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 # Roles vs. Job Descriptions, What’s the Diff?
 
 What roles do you fill in your team? Can you list them right here, right now? (Hint: Your roles aren’t the titles listed on your employment offer letter.)
@@ -15,7 +29,15 @@ Let’s start by defining the term “role” as used in lead together (self-man
 
 ## **Writing Roles into Being**
 
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
+
 <img src="/wp-content/uploads/2025/03/Title-768x768.jpg" width="768" height="768" />
+
+</div>
+
+<div class="hfw-cell">
 
  
 
@@ -32,6 +54,10 @@ it gets articulated by including the following four elements:
 **Accountabilities:** Usually beginning with an -ing verb to convey the ongoing nature of activities (versus a one-time project or action). As a best practice, a role should have no more than six accountabilities. If the list is longer than six, wrap a few together and go broader. This is not a long list of specific tasks.
 
 **Measures of a role well stewarded:** Provides specific indicators to the individual stewarding the role and their team. Having these indicators let’s everyone know if the role is being well stewarded.
+
+</div>
+
+</div>
 
 Here’s an example of what a finance role might look like (courtesy of the team at [Percolab](https://www.percolab.com/)):
 
@@ -77,18 +103,66 @@ Create a first draft then have two colleagues iterate the document forward using
 
 For more support with the role definition process, [reach out](/LeadTogether). We’re here to help.
 
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
+</div>
+
+<div class="hfw-cell">
+
+[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](mailto:susan@greaterthan.works)
+
+</div>
+
+<div class="hfw-cell">
+
+</div>
+
+</div>
+
 ## Comment Section
+
+<div class="hfw-grid hfw-grid-2">
+
+<div class="hfw-cell">
 
 [
 Prevous](/leadtogether-blog-decision-making/)
 
 [Decision Making](/leadtogether-blog-decision-making/)
 
+</div>
+
+<div class="hfw-cell">
+
 [
 Next](/leadtogether-blog-accountability-as-a-team/)
 
 [Accountability](/leadtogether-blog-accountability-as-a-team/)
 
+</div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
+
+<div class="hfw-cell">
+
 [Buy the book](/leadtogether-buy-the-book/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Follow us on social](https://www.linkedin.com/company/lead-together-the-book/about/)
+
+</div>
+
+<div class="hfw-cell">
+
 [Meet the authors](/lead-together-meet-the-authors/)
+
+</div>
+
+</div>
