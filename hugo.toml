@@ -18,7 +18,7 @@ buildExpired = false
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = false
-  ShowToc = true
+  ShowToc = false
 
 [params.homeInfoParams]
   Title = 'Human First Works'
