@@ -22,6 +22,12 @@
 {{- if or .Params.hero_image .IsHome }}
     {{- $bodyClasses = $bodyClasses | append "has-hero" }}
 {{- end }}
+{{- with .File }}
+    {{- $slug := .BaseFileName }}
+    {{- if and (ne $slug "_index") (ne $slug "") }}
+        {{- $bodyClasses = $bodyClasses | append (printf "page-%s" $slug) }}
+    {{- end }}
+{{- end }}
 <body{{ with $bodyClasses }} class="{{ delimit . " " }}"{{ end }} id="top">
     {{ partial "header.html" . -}}
     <main class="main">
