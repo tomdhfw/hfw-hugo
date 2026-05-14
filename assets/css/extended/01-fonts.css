@@ -1,0 +1,39 @@
+/* HFW typography: Gilmer (self-hosted), Poppins + Playfair Display (Google Fonts).
+   Gilmer is loaded via @font-face from /fonts/gilmer/; Google Fonts come in via
+   layouts/partials/extend_head.html so the <link> hits the network early. */
+
+@font-face {
+    font-family: 'Gilmer';
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/gilmer/Gilmer-Light.otf') format('opentype');
+}
+@font-face {
+    font-family: 'Gilmer';
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/gilmer/Gilmer-Regular.otf') format('opentype');
+}
+@font-face {
+    font-family: 'Gilmer';
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/gilmer/Gilmer-Medium.otf') format('opentype');
+}
+@font-face {
+    font-family: 'Gilmer';
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/gilmer/Gilmer-Bold.otf') format('opentype');
+}
+@font-face {
+    font-family: 'Gilmer';
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+    src: url('/fonts/gilmer/Gilmer-Heavy.otf') format('opentype');
+}
