@@ -1,0 +1,215 @@
+/* /meet-the-team/ — founder cards (sky-blue band) + experience strip
+   + uniform support-team photo sizing.
+   Markdown wraps each founder pair in <section class="hfw-founder">…</section>
+   followed by <section class="hfw-experience">…</section>. */
+
+/* ---- Founder band (full-bleed sky blue) ----
+   .hfw-founder breaks out of the constrained .post-content column to viewport
+   width using the standard `100vw` + negative-margin trick, so the band paints
+   edge-to-edge while the inner grid stays inside --main-width. */
+
+.hfw-founder {
+    position: relative;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-top: 56px;
+    margin-bottom: 0;
+    padding: 72px 0;
+    background: var(--hfw-sky);
+    color: #fff;
+    overflow: hidden;          /* clip the offset photo frame */
+}
+
+.hfw-founder-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 56px;
+    align-items: center;
+    max-width: var(--main-width);
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+/* Quote panel (left) */
+.hfw-founder-text {
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    padding: 44px 48px;
+}
+
+.hfw-founder-text h2 {
+    margin-top: 0;
+    margin-bottom: 32px;
+    font-family: var(--hfw-heading-font);
+    font-weight: 400;          /* "Meet" stays light */
+    color: var(--hfw-slate);
+    line-height: 1.15;
+}
+
+.hfw-founder-text h2 a {
+    color: inherit;
+    text-decoration: none;
+    box-shadow: none;
+}
+
+.hfw-founder-text h2 strong {
+    font-weight: 700;          /* the name itself is bold */
+}
+
+.hfw-founder-eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #fff;
+    margin: 0 0 18px;
+}
+
+.hfw-founder-text p:not(.hfw-founder-eyebrow) {
+    color: #fff;
+    font-style: italic;
+    line-height: 1.55;
+    margin: 0 0 14px;
+}
+
+.hfw-founder-text p:last-child {
+    font-style: normal;        /* attribution line */
+    margin-bottom: 0;
+    opacity: 0.95;
+}
+
+/* Photo panel (right) — yellow rectangle in front, slate offset behind. */
+.hfw-founder-photo {
+    position: relative;
+    justify-self: center;
+    /* Width is driven by the inner <p><a><img></a></p>; the pseudo-elements
+       inset:0 onto that natural box. */
+}
+
+.hfw-founder-photo > p {
+    position: relative;
+    margin: 0;
+    line-height: 0;            /* kill <p>'s descender gap so frames align */
+}
+
+.hfw-founder-photo > p::before,
+.hfw-founder-photo > p::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.hfw-founder-photo > p::before {
+    /* slate frame, offset down + right, sits behind everything */
+    background: var(--hfw-slate);
+    transform: translate(18px, 18px);
+    z-index: 0;
+}
+
+.hfw-founder-photo > p::after {
+    /* yellow frame, fills the image box, sits between slate and image */
+    background: var(--hfw-yellow);
+    z-index: 1;
+}
+
+.hfw-founder-photo a,
+.hfw-founder-photo img {
+    position: relative;
+    z-index: 2;
+    display: block;
+    margin: 0;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Inverted variant — used on Rebecca's row to alternate the rhythm.
+   Band swaps sky→slate, the photo's back frame swaps slate→sky, and the
+   heading flips to white so it stays readable against the dark band. */
+.hfw-founder--inverted {
+    background: var(--hfw-slate);
+}
+.hfw-founder--inverted .hfw-founder-photo > p::before {
+    background: var(--hfw-sky);
+}
+.hfw-founder--inverted .hfw-founder-text h2,
+.hfw-founder--inverted .hfw-founder-text h2 a {
+    color: #fff;
+}
+
+/* Mobile collapse */
+@media (max-width: 800px) {
+    .hfw-founder {
+        padding: 48px 0;
+        margin-top: 40px;
+    }
+    .hfw-founder-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+        padding: 0 20px;
+    }
+    .hfw-founder-text {
+        padding: 28px 24px;
+    }
+    .hfw-founder-photo > p::before {
+        transform: translate(12px, 12px);
+    }
+}
+
+/* ---- Experience strip (white background, yellow rule) ---- */
+.hfw-experience {
+    margin: 36px 0 56px;
+}
+
+.hfw-experience h3 {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 0 0 20px;
+    font-family: var(--hfw-heading-font);
+    color: var(--hfw-slate);
+    font-weight: 700;
+}
+
+.hfw-experience h3 a {
+    color: inherit;
+    text-decoration: none;
+    box-shadow: none;
+}
+
+.hfw-experience h3::after {
+    content: '';
+    flex: 1;
+    height: 2px;
+    background: var(--hfw-yellow);
+}
+
+.hfw-experience ul {
+    color: var(--hfw-slate);
+    margin: 0;
+    padding-left: 1.4em;
+}
+
+.hfw-experience ul a {
+    color: inherit;
+    text-decoration: none;     /* prod renders bullets as plain text */
+    box-shadow: none;
+}
+
+.hfw-experience ul a:hover {
+    color: var(--hfw-slate);
+    text-decoration: underline;
+}
+
+/* ---- Support team — uniform 1:1 photo box ----
+   Sara's headshot is 498×391 (smaller + wider than the rest); without a
+   constraint it visibly shrinks vs Noralid/Iskael. Force every support-team
+   image into a square box and contain the source so transparent cutouts
+   aren't cropped. */
+
+body.page-meet-the-team .hfw-grid-3 .hfw-cell img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    background: transparent;
+    margin-bottom: 12px;
+}

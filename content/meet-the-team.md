@@ -39,13 +39,14 @@ We’re business people – we’ve been where you are right now. We’ve succes
 
 ### Our Team
 
-<div class="hfw-grid hfw-grid-2">
+<section class="hfw-founder">
+<div class="hfw-founder-grid">
 
-<div class="hfw-cell">
+<div class="hfw-founder-text">
 
-## [Meet Travis Marsh ](/travis-marsh/)
+## [Meet **Travis Marsh**](/travis-marsh/)
 
-Favorite Quote:  
+<p class="hfw-founder-eyebrow">Favorite Quote:</p>
 
 “The best way to take care of the future is to take care of the present moment.”
 
@@ -53,13 +54,16 @@ Favorite Quote:
 
 </div>
 
-<div class="hfw-cell">
+<div class="hfw-founder-photo">
 
-[<img src="/wp-content/uploads/2021/08/travis-team-page.png" width="797" height="983" />](/travis-marsh/)
-
-</div>
+[<img src="/wp-content/uploads/2021/08/travis-team-page.png" width="797" height="983" alt="Travis Marsh" />](/travis-marsh/)
 
 </div>
+
+</div>
+</section>
+
+<section class="hfw-experience">
 
 ### [Experience](/travis-marsh/)
 
@@ -67,13 +71,16 @@ Favorite Quote:
 - [Worked in roles including engineering, sales, operations, and support in fast scaling startups and fortune 500 tech companies.](/travis-marsh/)
 - [Stanford Graduate School of Business – Interpersonal Dynamics Facilitator.](/travis-marsh/)
 
-<div class="hfw-grid hfw-grid-2">
+</section>
 
-<div class="hfw-cell">
+<section class="hfw-founder hfw-founder--inverted">
+<div class="hfw-founder-grid">
 
-## [Meet Rebecca Young ](/rebecca-young)
+<div class="hfw-founder-text">
 
-Favorite Quote:  
+## [Meet **Rebecca Young**](/rebecca-young)
+
+<p class="hfw-founder-eyebrow">Favorite Quote:</p>
 
 “Live as if you were to die tomorrow, learn as if you were to live forever.”
 
@@ -81,13 +88,16 @@ Favorite Quote:
 
 </div>
 
-<div class="hfw-cell">
+<div class="hfw-founder-photo">
 
-[<img src="/wp-content/uploads/2021/08/rebecca-team-page.png" width="797" height="983" />](/rebecca-young)
-
-</div>
+[<img src="/wp-content/uploads/2021/08/rebecca-team-page.png" width="797" height="983" alt="Rebecca Young" />](/rebecca-young)
 
 </div>
+
+</div>
+</section>
+
+<section class="hfw-experience">
 
 ### [Experience](/rebecca-young)
 
@@ -95,28 +105,33 @@ Favorite Quote:
 - [Held Co-Founder, COO, VP, and SVP roles in Banking, Tech, Communications, and BioTech.](/rebecca-young)
 - [15 years of coaching experience across multiple vertical markets, including for-profit, for purpose, and non-profit.](/rebecca-young)
 
-<div class="hfw-grid hfw-grid-2">
+</section>
 
-<div class="hfw-cell">
+<section class="hfw-founder">
+<div class="hfw-founder-grid">
+
+<div class="hfw-founder-text">
 
 ## [Meet **Jeff Schwaber**](/jeff-schwaber/)
 
-Favorite Quote:  
+<p class="hfw-founder-eyebrow">Favorite Quote:</p>
 
-“ Do not go where the path may lead, go instead where there is no path  
-and leave a trail.”
+“Do not go where the path may lead, go instead where there is no path and leave a trail.”
 
 —Ralph Waldo Emerson
 
 </div>
 
-<div class="hfw-cell">
+<div class="hfw-founder-photo">
 
-[<img src="/wp-content/uploads/2021/08/jeff_01-1.png" width="600" height="600" />](/jeff-schwaber/)
-
-</div>
+[<img src="/wp-content/uploads/2021/08/jeff_01-1.png" width="600" height="600" alt="Jeff Schwaber" />](/jeff-schwaber/)
 
 </div>
+
+</div>
+</section>
+
+<section class="hfw-experience">
 
 ### [Experience](/jeff-schwaber/)
 
@@ -124,23 +139,16 @@ and leave a trail.”
 - [20 years of software development, management and executive experience.](/jeff-schwaber/)
 - [Fractional CTO work has included leading software at Blackrock Neurotech, a brain computer interface company.](/jeff-schwaber/)
 
+</section>
+
 <div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-<img src="/wp-content/uploads/2021/08/maggy_01.png" width="600" height="600" />
-Margaret ‘Maggy’ Wanjiru
-Organizer, Bookkeeper, and  
-New Mom
-
-</div>
 
 <div class="hfw-cell">
 
 <img src="/wp-content/uploads/2023/06/Esther_01-e1687198573865.png" width="600" height="600" />
 Esther Kamau​
-[Operations, Researcher, and  
-Content Creator](/manuel-perez-gomez/)
+Operations, Researcher, and  
+Content Creator
 
 </div>
 
@@ -153,10 +161,6 @@ Data Capturer
 
 </div>
 
-</div>
-
-<div class="hfw-grid hfw-grid-3">
-
 <div class="hfw-cell">
 
 <img src="/wp-content/uploads/2021/08/stephanny_01.png" width="600" height="600" />
@@ -164,6 +168,10 @@ Stephanny Peña
 Researcher, Admin Super Doer, Organizer, and Problem Solver
 
 </div>
+
+</div>
+
+<div class="hfw-grid hfw-grid-3">
 
 <div class="hfw-cell">
 
@@ -176,16 +184,26 @@ Researcher, Dog-Mom
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/01/849634961-IMG-20240304-WA0141_1_-removebg-preview-e1736218023762.png" width="498" height="391" />
+<img src="/wp-content/uploads/2025/01/sara-team-square.png" width="438" height="438" alt="Sara Gamboa" />
 Sara Gamboa
 Operations, Researcher, and  
 Content Creator
 
 </div>
 
-</div>
+<div class="hfw-cell">
 
 <img src="/wp-content/uploads/2023/06/Iskael_01-e1687197038167.png" width="600" height="600" />
 Iskael Meza
 Data Capturer, Content and  
 Website Editor
+
+</div>
+
+</div>
+
+## Work With Us
+
+Are you interested in working for HFW? We'd love to hear from you. Message us at [connect@humanfirstworks.com](mailto:connect@humanfirstworks.com).
+
+We are an equal opportunity employer and committed to a diverse, inclusive, and just workplace. We welcome all applicants to apply at Human First Works. We are also committed to hiring from chronically underrepresented and underemployed populations as well as those that face systemic challenges in obtaining good employment. We believe attention and intention are strong forces for creating change to improve the lives of our employees and their communities.
