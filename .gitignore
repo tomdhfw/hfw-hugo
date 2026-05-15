@@ -15,3 +15,6 @@ __pycache__/
 # Editors / OS
 .DS_Store
 *.swp
+
+# Local scratch dir for prod scrapes / temporary HTML
+.scratch/
