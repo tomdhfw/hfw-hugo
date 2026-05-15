@@ -47,6 +47,19 @@ body, .post-content {
     color: var(--primary);
 }
 
+/* Guardrail: a few of our extended layouts use the `width: 100vw` +
+   negative-margin trick for full-bleed bands (.hfw-page-hero, .hfw-founder).
+   On viewports with a vertical scrollbar, 100vw INCLUDES the scrollbar
+   width while the body doesn't, which can cause a few-px horizontal
+   scroll. Clip the page body to kill that and any other accidental
+   overflow on mobile. `clip` (preferred) keeps position:sticky working;
+   `hidden` is the fallback for older browsers. */
+html, body {
+    overflow-x: clip;
+    overflow-x: hidden;          /* fallback if `clip` isn't supported */
+    overflow-x: clip;            /* re-declare so modern browsers prefer it */
+}
+
 h1, h2, h3, h4, h5, h6,
 .post-title, .entry-header h2, .home-info .post-title,
 .first-entry .entry-header h1 {
