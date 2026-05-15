@@ -178,38 +178,72 @@
         transition: max-height 200ms ease, padding 200ms ease, box-shadow 200ms ease;
     }
     .hfw-nav.is-open {
-        max-height: 90vh;
-        padding: 12px 24px 24px;
+        /* Cap below viewport top so the panel can never extend past the
+           bottom of the screen, and make it scrollable when the user
+           expands several submenus. */
+        max-height: calc(100vh - 80px);
+        padding: 8px 24px 24px;
         box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
     }
     .hfw-menu {
         flex-direction: column;
         align-items: stretch;
         gap: 0;
     }
-    .hfw-menu a {
-        display: block;
-        padding: 14px 4px;
+    .hfw-menu > li > a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;   /* push chevron to the right */
+        padding: 14px 0;
+        font-weight: 600;
         border-bottom: 1px solid var(--border);
     }
-    .hfw-menu a:hover,
-    .hfw-menu a.active {
-        border-bottom-color: var(--border);
-        color: var(--hfw-yellow);
+    .hfw-menu a {
+        display: block;
+        color: var(--hfw-slate);
     }
-    .hfw-cta {
-        margin-top: 16px;
-        text-align: center;
+    .hfw-menu > li > a.active,
+    .hfw-menu > li > a:hover {
+        color: var(--hfw-slate);
+        border-bottom-color: var(--hfw-yellow);
+    }
+    .hfw-chevron {
+        flex-shrink: 0;
+        margin-left: 8px;
     }
 
-    /* Mobile dropdowns: inline, no hover, expand on tap */
+    /* On has-hero pages the whole menu is now inside the opaque white
+       nav panel, so the translucent slate overlay (designed for sitting
+       directly over a hero photo) no longer makes sense — strip it. */
+    body.has-hero .hfw-nav,
+    body.has-hero .hfw-menu {
+        background: #FFFFFF;
+        backdrop-filter: none;
+        padding-inline: 0;
+    }
+    body.has-hero .hfw-menu a,
+    body.has-hero .hfw-submenu a {
+        color: var(--hfw-slate);
+    }
+
+    .hfw-cta {
+        margin-top: 18px;
+        text-align: center;
+        align-self: stretch;
+    }
+
+    /* Mobile dropdowns: inline, expand on tap. Indented rows, dashed
+       dividers, no boxy backgrounds — keep visual weight on the
+       top-level items. */
     .hfw-submenu {
         position: static;
         opacity: 1;
         visibility: visible;
         transform: none;
         min-width: 0;
-        background: var(--hfw-cream);
+        background: transparent;
         border: none;
         box-shadow: none;
         max-height: 0;
@@ -219,11 +253,20 @@
     }
     .hfw-has-submenu.is-expanded > .hfw-submenu {
         max-height: 600px;
-        padding: 4px 0 12px;
+        padding: 4px 0 8px;
     }
     .hfw-submenu a {
-        padding: 10px 18px;
+        padding: 10px 0 10px 18px;
         font-size: 14px;
+        font-weight: 500;
+        border-bottom: 1px dashed var(--border);
+    }
+    .hfw-submenu li:last-child a {
+        border-bottom: none;
+    }
+    .hfw-submenu a.active {
+        color: var(--hfw-yellow);
+        font-weight: 700;
     }
 }
 
