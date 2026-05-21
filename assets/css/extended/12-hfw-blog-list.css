@@ -60,12 +60,6 @@
     grid-row: 1;
 }
 
-.hfw-post-card--no-image {
-    grid-template-columns: minmax(0, 1fr);
-    max-width: 760px;
-    margin: 0 auto;
-}
-
 .hfw-post-card__image {
     display: block;
     overflow: hidden;
@@ -158,26 +152,38 @@
     box-shadow: 3px 4px 0 0 var(--hfw-slate);
 }
 
-/* Pagination at the bottom: keep simple, centered. */
+/* Pagination at the bottom: centered. PaperMod's base CSS pushes .next to
+   the right with `margin-inline-start: auto`; reset that here so prev/next
+   sit together in the center. */
 .page-footer .pagination {
     display: flex;
     gap: 24px;
     justify-content: center;
     margin: 24px 0 64px;
+    background: transparent;
 }
 
-.page-footer .pagination a {
+.page-footer .pagination a,
+.page-footer .pagination .prev,
+.page-footer .pagination .next {
+    margin: 0;
+    margin-inline-start: 0;
     color: var(--hfw-slate);
+    background: transparent;
     text-decoration: none;
     border: 1px solid var(--hfw-slate);
-    padding: 10px 20px;
-    font-size: 0.9rem;
-    letter-spacing: 0.06em;
+    border-radius: 0;
+    padding: 10px 22px;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
+    font-weight: 600;
 }
 
 .page-footer .pagination a:hover {
     background: var(--hfw-yellow);
+    color: var(--hfw-slate);
 }
 
 /* Tablet + mobile: stack image above the card, ease offsets. */

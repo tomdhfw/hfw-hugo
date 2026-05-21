@@ -21,21 +21,32 @@
 
 {{- $paginator := .Paginate .Pages }}
 
+{{- /* Rotating fallback images for posts that don't have a hero_image set.
+       The migration didn't carry over featured images for most posts, so
+       without a fallback the cards collapse to single-column and feel
+       unfinished. Cycling through 3 neutral working/conversation photos
+       gives every card a presence without all of them looking the same. */ -}}
+{{- $fallbacks := slice
+  "/uploads/2021/06/eloise-ambursley-iRZqkdb8gK8-unsplash-1024x683.jpg"
+  "/uploads/2024/11/windows-kRWY72TKB0Y-unsplash-1024x683.jpg"
+  "/uploads/2024/11/annie-spratt-hCb3lIB8L8E-unsplash-1024x672.jpg"
+}}
+
 <section class="hfw-blog-list">
   {{- range $i, $page := $paginator.Pages }}
   {{- $img := .Params.hero_image }}
+  {{- if not $img }}
+    {{- $img = index $fallbacks (mod $i (len $fallbacks)) }}
+  {{- end }}
   {{- $href := .RelPermalink }}
   {{- $title := .Title | plainify }}
   {{- /* alternate sides: even i (0,2,…) = text-left | image-right;
-         odd i (1,3,…)  = image-left | text-right. Cards without an
-         image stay full-width. */ -}}
-  {{- $reverse := and $img (eq (mod $i 2) 0) }}
-  <article class="hfw-post-card{{ if not $img }} hfw-post-card--no-image{{ end }}{{ if $reverse }} hfw-post-card--reverse{{ end }}">
-    {{- with $img }}
+         odd i (1,3,…)  = image-left | text-right. */ -}}
+  {{- $reverse := eq (mod $i 2) 0 }}
+  <article class="hfw-post-card{{ if $reverse }} hfw-post-card--reverse{{ end }}">
     <a class="hfw-post-card__image" href="{{ $href }}" aria-hidden="true" tabindex="-1">
-      <img src="{{ . }}" alt="" loading="lazy" />
+      <img src="{{ $img }}" alt="" loading="lazy" />
     </a>
-    {{- end }}
     <div class="hfw-post-card__body">
       <h2 class="hfw-post-card__title">
         <a href="{{ $href }}">{{ .Title }}</a>
