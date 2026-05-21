@@ -54,7 +54,7 @@ We pull from a wide range of established and emerging tools and practices that e
 
 <div class="hfw-cell">
 
-![doing-good-banner](/uploads/elementor/thumbs/doing-good-banner-qzs2zjsugbhv66l2eflvk2gy52z1xhdz8ik4wqioik.png "doing-good-banner")
+![doing-good-banner](/uploads/2021/06/doing-good-banner.png "doing-good-banner")
 
 </div>
 
