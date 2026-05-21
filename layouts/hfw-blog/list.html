@@ -22,11 +22,15 @@
 {{- $paginator := .Paginate .Pages }}
 
 <section class="hfw-blog-list">
-  {{- range $paginator.Pages }}
+  {{- range $i, $page := $paginator.Pages }}
   {{- $img := .Params.hero_image }}
   {{- $href := .RelPermalink }}
   {{- $title := .Title | plainify }}
-  <article class="hfw-post-card{{ if not $img }} hfw-post-card--no-image{{ end }}">
+  {{- /* alternate sides: even i (0,2,…) = text-left | image-right;
+         odd i (1,3,…)  = image-left | text-right. Cards without an
+         image stay full-width. */ -}}
+  {{- $reverse := and $img (eq (mod $i 2) 0) }}
+  <article class="hfw-post-card{{ if not $img }} hfw-post-card--no-image{{ end }}{{ if $reverse }} hfw-post-card--reverse{{ end }}">
     {{- with $img }}
     <a class="hfw-post-card__image" href="{{ $href }}" aria-hidden="true" tabindex="-1">
       <img src="{{ . }}" alt="" loading="lazy" />

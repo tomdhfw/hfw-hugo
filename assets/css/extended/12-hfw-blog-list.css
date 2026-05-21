@@ -48,6 +48,18 @@
     align-items: center;
 }
 
+/* Reverse layout: image stays on the left in source order but swaps to the
+   right via explicit grid placement, so the alternation works without
+   duplicating HTML. */
+.hfw-post-card--reverse .hfw-post-card__image {
+    grid-column: 2;
+    grid-row: 1;
+}
+.hfw-post-card--reverse .hfw-post-card__body {
+    grid-column: 1;
+    grid-row: 1;
+}
+
 .hfw-post-card--no-image {
     grid-template-columns: minmax(0, 1fr);
     max-width: 760px;
@@ -58,7 +70,7 @@
     display: block;
     overflow: hidden;
     width: 100%;
-    aspect-ratio: 5 / 4;
+    aspect-ratio: 4 / 3;
     background: var(--hfw-cream);
 }
 

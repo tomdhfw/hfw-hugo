@@ -3,6 +3,7 @@ title: "The Hidden Culprit of Relationship Breakdowns: Scar Tissues"
 url: /how-to-avoid-scar-tissue-in-relationships/
 date: 2023-10-31
 draft: false
+hero_image: /uploads/2023/11/pexels-odonata-wellnesscenter-226166-1024x703.jpg
 ---
 
 # The Hidden Culprit of Relationship Breakdowns: Scar Tissues

@@ -3,7 +3,7 @@ title: "Navigating the Journey of Self-Management: The Power of Positive Peer In
 url: /navigating-the-journey-of-self-management/
 date: 2023-10-24
 draft: false
-hero_image: /uploads/2023/11/pexels-odonata-wellnesscenter-226166-1024x703.jpg
+hero_image: /uploads/2021/06/brooke-cagle-uHVRvDr7pg-unsplash-1024x683.jpg
 ---
 
 # Navigating the Journey of Self-Management: The Power of Positive Peer Influence
