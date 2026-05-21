@@ -33,7 +33,7 @@ Can values harm?
 
 Not long ago, Travis was having an interesting conversation with a close friend on whether defining values at the company or the team level matters. This friend is a phenomenal leader. He’s technically excellent and a deeply caring individual. So when he said he was on the fence about whether articulating values was of any worth to his organization, Travis paid close attention.
 
-We often recommend companies **[craft values collaboratively](/values-overview-and-process-hfw/)**. This leader argued, however, that articulating values can be anywhere from a frivolous waste of time to a self-induced disaster. So Travis wanted to dig into what makes them have such different effects in different contexts. Here are some of the most common ways these definition exercises fail:
+We often recommend companies **[craft values collaboratively](/wp-content/uploads/2021/09/Values-Overview-and-Process-HFW.pdf)**. This leader argued, however, that articulating values can be anywhere from a frivolous waste of time to a self-induced disaster. So Travis wanted to dig into what makes them have such different effects in different contexts. Here are some of the most common ways these definition exercises fail:
 
 - Creating values that don’t impact the business. They may be cute, and people like them, but they don’t do anything. They’re just fluffy words that nobody cares about and guide no behavior.
 - Creating values that are confusing, contradictory, or so open to personal interpretation that they are meaningless. The same goes for those that are long and complicated or adopting too many values. People don’t remember or think of them.

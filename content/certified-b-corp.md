@@ -65,9 +65,9 @@ The customers impact area evaluates a company’s value to its direct customers 
 
  Here’s What We Think About
 
-- Our [Ethical Marketing Policy](/ethical-marketing-policy/)
-- Our [Customer Guarantee & Feedback Process](/customer-guarantee/)
-- [Client Impact](/client-impact/)
+- Our [Ethical Marketing Policy](/wp-content/uploads/2023/09/Ethical-Marketing-Policy.pdf)
+- Our [Customer Guarantee & Feedback Process](/wp-content/uploads/2023/10/Customer-Guarantee.pdf)
+- [Client Impact](/wp-content/uploads/2023/10/Client-Impact.pdf)
 
 </div>
 
@@ -111,9 +111,9 @@ The workers impact area evaluates a company’s contribution to its employees’
 
  Here’s What We Think About
 
-- [Living Wage](/living-wage/)
-- [Chronically or Structurally Underemployed & Underrepresented Populations](/chronically-or-structurally-underemployed-underrepresented-populations/)
-- [Performance and Improvement at Workforce Development ](/workforce-development-program/)
+- [Living Wage](/wp-content/uploads/2023/10/Living-Wage.pdf)
+- [Chronically or Structurally Underemployed & Underrepresented Populations](/wp-content/uploads/2023/10/Chronically-or-structurally-underemployed-underrepresented-populations.pdf)
+- [Performance and Improvement at Workforce Development ](/wp-content/uploads/2023/10/Development-Program.pdf)
 
 </div>
 
@@ -141,8 +141,8 @@ The environment impact area evaluates a company’s overall environmental stewar
 
  Here’s What We Think About
 
-- Our [Social And Environmental Objectives](/social-and-environmental-objectives/)
-- Our [Home Office Policy](/home-office-policy/)
+- Our [Social And Environmental Objectives](/wp-content/uploads/2023/10/Social-and-Environmental-Objectives.pdf)
+- Our [Home Office Policy](/wp-content/uploads/2023/09/Home-Office-Policy.pdf)
 
 </div>
 
@@ -158,8 +158,8 @@ The governance impact area evaluates a company’s overall mission, ethics, acco
 
  Here’s What We Think About
 
-- Our [Code of Ethics](/code-of-ethics/)
-- Our [Financial Transparency & Financial Review](/financials/)
+- Our [Code of Ethics](/wp-content/uploads/2023/09/Code-of-Ethics.pdf)
+- Our [Financial Transparency & Financial Review](/wp-content/uploads/2023/10/Financials.pdf)
 
 </div>
 

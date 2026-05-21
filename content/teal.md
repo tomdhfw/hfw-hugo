@@ -12,7 +12,7 @@ hero_image: /wp-content/uploads/2024/11/65df5a7454d0d4ec83708807_Employees-worki
 
 ## What is Teal?
 
-Laloux’s Teal concept, outlined in his book “[Reinventing Organizations](/reinventing-organizations-book-summary/)“, presents a groundbreaking & radical organizational paradigm. This paradigm emphasizes self-management, wholeness, and evolutionary purpose. (See Three Pillars below)
+Laloux’s Teal concept, outlined in his book “[Reinventing Organizations](/wp-content/uploads/2023/08/Reinventing-Organizations-Book-Summary.pdf)“, presents a groundbreaking & radical organizational paradigm. This paradigm emphasizes self-management, wholeness, and evolutionary purpose. (See Three Pillars below)
 
 Teal organizations operate on principles vastly different from traditional hierarchical models. They promote a culture where employees are empowered to make decisions autonomously, replacing rigid top-down structures with self-organizing teams. Embracing individual purpose and personal growth, Teal encourages authentic and holistic expressions of self at work, fostering a sense of belonging and fulfillment. Moreover, these organizations focus on an evolutionary purpose that goes beyond profit, aiming to serve the greater good and adapt continuously to changing circumstances, enabling them to be agile and resilient in an ever-evolving world. Laloux’s Teal offers a transformative approach to organizational dynamics, fostering innovation, collaboration, and adaptability.
 
@@ -212,7 +212,7 @@ Besides its evolutionary purpose, Patagonia incorporates other Teal practices. F
 ### Additional Resources
 
 - **[Frederic Laloux shares a more powerful way to introduce teal or self-management in companies](https://www.youtube.com/watch?v=feThU87Hkmw)**
-- How to move from a traditional hierarchy to an adaptable network? Check our **[Team of Teams Summary](/team-of-teams-book-summary/)**
+- How to move from a traditional hierarchy to an adaptable network? Check our **[Team of Teams Summary](/wp-content/uploads/2023/08/Team-of-Teams-Book-Summary.pdf)**
 - [Insights on Reinventing **Organizations by Frederic Laloux**](https://www.youtube.com/watch?v=gcS04BI2sbk)
 - **[Check our project to map Teal Organizations Around the World](https://thetealteam.com/teal-landscape-landing-page)**
 
@@ -237,6 +237,6 @@ Besides its evolutionary purpose, Patagonia incorporates other Teal practices. F
 ## Additional Resources
 
 - [**Frederic Laloux shares a more powerful way to introduce teal or self-management in companies**](https://www.youtube.com/watch?v=feThU87Hkmw) 
-- **How to move from a traditional hierarchy to an adaptable network? Check our** [**Team of Teams Summary**](/team-of-teams-book-summary/)
+- **How to move from a traditional hierarchy to an adaptable network? Check our** [**Team of Teams Summary**](/wp-content/uploads/2023/08/Team-of-Teams-Book-Summary.pdf)
 - [**Insights on Reinventing Organizations by Frederic Laloux**](https://www.youtube.com/watch?v=gcS04BI2sbk)
 - **[Check our project to map Teal Organizations Around the World](https://thetealteam.com/teal-landscape-landing-page)**

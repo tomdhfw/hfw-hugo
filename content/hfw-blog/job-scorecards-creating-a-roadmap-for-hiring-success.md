@@ -7,7 +7,7 @@ draft: false
 
 # Job Scorecards: How to Create a Roadmap for Hiring Success
 
-**Download the [Job Scorecards: How to Create a Roadmap for Hiring Success](/job-scorecards-how-to-create-a-roadmap-for-hiring-success/) here!**
+**Download the [Job Scorecards: How to Create a Roadmap for Hiring Success](/wp-content/uploads/2022/06/Job-Scorecards-How-to-Create-a-Roadmap-for-Hiring-Success.pdf) here!**
 
 Scorecards map the outcomes a successful hire will achieve in 3 months, 6 months, and even the first year. They clarify the reasons for hiring and paint a clear picture of what work needs to be accomplished.
 
