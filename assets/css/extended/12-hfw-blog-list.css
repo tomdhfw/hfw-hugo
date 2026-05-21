@@ -57,6 +57,7 @@
 .hfw-post-card__image {
     display: block;
     overflow: hidden;
+    width: 100%;
     aspect-ratio: 5 / 4;
     background: var(--hfw-cream);
 }
@@ -64,7 +65,9 @@
 .hfw-post-card__image img {
     width: 100%;
     height: 100%;
+    max-width: 100%;
     object-fit: cover;
+    object-position: center;
     display: block;
     transition: transform 0.4s ease;
 }
@@ -73,24 +76,18 @@
     transform: scale(1.03);
 }
 
-/* The card itself: thin slate border + sky-blue offset rectangle behind. */
+/* The card itself: thin slate border + sky-blue offset rectangle behind.
+   Implemented with box-shadow (X-offset, Y-offset, blur=0, spread=0, color)
+   so the offset is a hard rectangle behind+right of the card. Simpler than
+   a ::before with z-index:-1 and works across browsers without stacking
+   context gotchas. */
 .hfw-post-card__body {
-    position: relative;
     background: #fff;
     border: 1.5px solid var(--hfw-slate);
     padding: 38px 36px 32px;
-    z-index: 0;
-}
-
-.hfw-post-card__body::before {
-    content: "";
-    position: absolute;
-    left: 18px;
-    right: -18px;
-    top: 18px;
-    bottom: -18px;
-    background: var(--hfw-sky);
-    z-index: -1;
+    box-shadow: 16px 16px 0 0 var(--hfw-sky);
+    /* leave room on the right/bottom of the row so the offset isn't clipped */
+    margin: 0 16px 16px 0;
 }
 
 .hfw-post-card__title {
@@ -118,10 +115,9 @@
     font-style: italic;
 }
 
-/* Yellow "Read More" stamp button with slate offset shadow. Same construction
-   as .hfw-cta-stamp in 10-hfw-what-makes-us-special.css but inverted colors. */
+/* Yellow "Read More" stamp button with a slate offset shadow rectangle
+   visible to the bottom-right (matches the WP design). */
 .hfw-post-card__cta {
-    position: relative;
     display: inline-block;
     background: var(--hfw-yellow);
     color: var(--hfw-slate);
@@ -132,25 +128,22 @@
     font-weight: 700;
     font-size: 0.82rem;
     text-decoration: none;
-    z-index: 0;
-    transition: background 0.2s ease;
-}
-
-.hfw-post-card__cta::before {
-    content: "";
-    position: absolute;
-    left: -5px;
-    right: 5px;
-    top: 7px;
-    bottom: -7px;
-    background: var(--hfw-slate);
-    z-index: -1;
+    /* slight bottom margin so the slate offset isn't clipped by the card */
+    margin: 6px 6px 8px 0;
+    box-shadow: 6px 8px 0 0 var(--hfw-slate);
+    transition: background 0.2s ease, transform 0.1s ease;
 }
 
 .hfw-post-card__cta:hover,
 .hfw-post-card__cta:focus {
     background: var(--hfw-yellow-hover);
     color: var(--hfw-slate);
+}
+
+.hfw-post-card__cta:active {
+    /* pressed effect: slide button into its offset */
+    transform: translate(3px, 4px);
+    box-shadow: 3px 4px 0 0 var(--hfw-slate);
 }
 
 /* Pagination at the bottom: keep simple, centered. */
@@ -175,7 +168,7 @@
     background: var(--hfw-yellow);
 }
 
-/* Tablet + mobile: stack image above the card, ease padding + offsets. */
+/* Tablet + mobile: stack image above the card, ease offsets. */
 @media (max-width: 900px) {
     .hfw-post-card {
         grid-template-columns: 1fr;
@@ -184,11 +177,9 @@
     .hfw-post-card__image {
         aspect-ratio: 16 / 10;
     }
-    .hfw-post-card__body::before {
-        left: 10px;
-        right: -10px;
-        top: 10px;
-        bottom: -10px;
+    .hfw-post-card__body {
+        box-shadow: 10px 10px 0 0 var(--hfw-sky);
+        margin: 0 10px 10px 0;
     }
     .hfw-blog-list {
         gap: 56px;
