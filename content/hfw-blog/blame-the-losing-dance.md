@@ -3,6 +3,7 @@ title: "Blame, the Losing Dance"
 url: /blame-the-losing-dance/
 date: 2022-01-20
 draft: false
+hero_image: /uploads/2022/06/interview-3-1024x576.jpg
 ---
 
 # Blame, the Losing Dance

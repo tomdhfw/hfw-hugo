@@ -3,6 +3,7 @@ title: "Grace Under Fire: How to Handle Departures to Build Team Confidence"
 url: /how-to-handle-departures-to-build-team-confidence/
 date: 2022-02-15
 draft: false
+hero_image: /uploads/2022/02/1-1024x576.jpg
 ---
 
 # Grace Under Fire: How to Handle Departures to Build Team Confidence

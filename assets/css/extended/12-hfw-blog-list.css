@@ -1,0 +1,205 @@
+/* HFW /hfw-blog/ listing — recreates the WP blog look:
+   image on the left, a slate-framed card with sky-blue offset on the right,
+   yellow READ MORE button with slate offset shadow. Single-column fallback
+   when a post has no hero image. */
+
+.hfw-blog-intro {
+    max-width: 880px;
+    margin: 48px auto 56px;
+    padding: 0 24px;
+    text-align: center;
+}
+
+.hfw-blog-intro__title {
+    font-family: var(--hfw-heading-font);
+    color: var(--hfw-slate);
+    font-size: 2.4rem;
+    margin: 0 0 24px;
+}
+
+.hfw-blog-intro__body p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--hfw-slate);
+    margin: 0 0 14px;
+}
+
+.hfw-blog-intro__body a {
+    color: var(--hfw-sky);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.hfw-blog-intro__body a:hover {
+    color: var(--hfw-yellow);
+}
+
+.hfw-blog-list {
+    max-width: 1180px;
+    margin: 0 auto 80px;
+    padding: 0 24px;
+    display: grid;
+    gap: 80px;
+}
+
+.hfw-post-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: 56px;
+    align-items: center;
+}
+
+.hfw-post-card--no-image {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.hfw-post-card__image {
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 5 / 4;
+    background: var(--hfw-cream);
+}
+
+.hfw-post-card__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.hfw-post-card__image:hover img {
+    transform: scale(1.03);
+}
+
+/* The card itself: thin slate border + sky-blue offset rectangle behind. */
+.hfw-post-card__body {
+    position: relative;
+    background: #fff;
+    border: 1.5px solid var(--hfw-slate);
+    padding: 38px 36px 32px;
+    z-index: 0;
+}
+
+.hfw-post-card__body::before {
+    content: "";
+    position: absolute;
+    left: 18px;
+    right: -18px;
+    top: 18px;
+    bottom: -18px;
+    background: var(--hfw-sky);
+    z-index: -1;
+}
+
+.hfw-post-card__title {
+    margin: 0 0 18px;
+    font-family: var(--hfw-heading-font);
+    font-size: 1.45rem;
+    line-height: 1.3;
+    color: var(--hfw-slate);
+    font-weight: 700;
+}
+
+.hfw-post-card__title a {
+    color: inherit;
+    text-decoration: none;
+}
+.hfw-post-card__title a:hover {
+    color: var(--hfw-yellow);
+}
+
+.hfw-post-card__excerpt {
+    margin: 0 0 26px;
+    color: #5a6178;
+    line-height: 1.65;
+    font-size: 0.97rem;
+    font-style: italic;
+}
+
+/* Yellow "Read More" stamp button with slate offset shadow. Same construction
+   as .hfw-cta-stamp in 10-hfw-what-makes-us-special.css but inverted colors. */
+.hfw-post-card__cta {
+    position: relative;
+    display: inline-block;
+    background: var(--hfw-yellow);
+    color: var(--hfw-slate);
+    padding: 14px 36px;
+    font-family: var(--hfw-body-font);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-weight: 700;
+    font-size: 0.82rem;
+    text-decoration: none;
+    z-index: 0;
+    transition: background 0.2s ease;
+}
+
+.hfw-post-card__cta::before {
+    content: "";
+    position: absolute;
+    left: -5px;
+    right: 5px;
+    top: 7px;
+    bottom: -7px;
+    background: var(--hfw-slate);
+    z-index: -1;
+}
+
+.hfw-post-card__cta:hover,
+.hfw-post-card__cta:focus {
+    background: var(--hfw-yellow-hover);
+    color: var(--hfw-slate);
+}
+
+/* Pagination at the bottom: keep simple, centered. */
+.page-footer .pagination {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin: 24px 0 64px;
+}
+
+.page-footer .pagination a {
+    color: var(--hfw-slate);
+    text-decoration: none;
+    border: 1px solid var(--hfw-slate);
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.page-footer .pagination a:hover {
+    background: var(--hfw-yellow);
+}
+
+/* Tablet + mobile: stack image above the card, ease padding + offsets. */
+@media (max-width: 900px) {
+    .hfw-post-card {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+    .hfw-post-card__image {
+        aspect-ratio: 16 / 10;
+    }
+    .hfw-post-card__body::before {
+        left: 10px;
+        right: -10px;
+        top: 10px;
+        bottom: -10px;
+    }
+    .hfw-blog-list {
+        gap: 56px;
+    }
+}
+
+@media (max-width: 540px) {
+    .hfw-post-card__body {
+        padding: 28px 22px 24px;
+    }
+    .hfw-blog-intro__title {
+        font-size: 1.9rem;
+    }
+}

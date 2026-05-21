@@ -3,6 +3,7 @@ title: "Hiring a Player/Coach and Avoiding Disappointment"
 url: /hiring-a-player-coach-and-avoiding-disappointment/
 date: 2022-01-13
 draft: false
+hero_image: /uploads/2021/10/Values-5-1024x737.png
 ---
 
 # The Narrow Path to Success: Hiring a Player/Coach and Avoiding Disappointment

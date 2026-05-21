@@ -3,6 +3,7 @@ title: "Navigating the Journey of Self-Management: The Power of Positive Peer In
 url: /navigating-the-journey-of-self-management/
 date: 2023-10-24
 draft: false
+hero_image: /uploads/2023/11/pexels-odonata-wellnesscenter-226166.jpg
 ---
 
 # Navigating the Journey of Self-Management: The Power of Positive Peer Influence

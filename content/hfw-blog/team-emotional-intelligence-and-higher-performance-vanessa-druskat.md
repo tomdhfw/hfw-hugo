@@ -3,6 +3,7 @@ title: "Vanessa Druskat's Team Emotional Intelligence Model"
 url: /team-emotional-intelligence-and-higher-performance-vanessa-druskat/
 date: 2022-02-04
 draft: false
+hero_image: /uploads/2022/01/9-1-1024x683.jpeg
 ---
 
 # Vanessa Druskat's Team Emotional Intelligence Model: A Guide to Team Connection and Higher Performance

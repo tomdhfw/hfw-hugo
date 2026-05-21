@@ -3,6 +3,7 @@ title: "When Do Vision, Mission, and Values Boldly Fail?"
 url: /when-do-vision-mission-and-values-boldly-fail/
 date: 2021-11-12
 draft: false
+hero_image: /uploads/2023/11/meeting-1453895_1920.png
 ---
 
 # When Do Vision, Mission, and Values Boldly Fail?

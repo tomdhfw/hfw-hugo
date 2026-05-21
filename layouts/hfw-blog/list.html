@@ -1,0 +1,82 @@
+{{- /* HFW /hfw-blog/ list template. Renders each post as the WP-style card:
+       hero image on the left, a slate-framed card on the right with title +
+       italic excerpt + READ MORE button. Posts without a hero_image render as
+       a single-column card. */ -}}
+{{- define "main" }}
+
+{{- /* Title + intro block. Uses the page-hero CSS so blog pagination pages
+       inherit the same look. */ -}}
+{{- with .Params.hero_image }}
+<section class="hfw-page-hero" style="background-image: url('{{ . }}');" role="img" aria-label="{{ $.Title }}"></section>
+{{- end }}
+
+<section class="hfw-blog-intro">
+  <h1 class="hfw-blog-intro__title">{{ .Title }}</h1>
+  {{- if .Content }}
+  <div class="hfw-blog-intro__body">
+    {{ .Content }}
+  </div>
+  {{- end }}
+</section>
+
+{{- $paginator := .Paginate .Pages }}
+
+<section class="hfw-blog-list">
+  {{- range $paginator.Pages }}
+  {{- $img := .Params.hero_image }}
+  {{- $href := .RelPermalink }}
+  {{- $title := .Title | plainify }}
+  <article class="hfw-post-card{{ if not $img }} hfw-post-card--no-image{{ end }}">
+    {{- with $img }}
+    <a class="hfw-post-card__image" href="{{ $href }}" aria-hidden="true" tabindex="-1">
+      <img src="{{ . }}" alt="" loading="lazy" />
+    </a>
+    {{- end }}
+    <div class="hfw-post-card__body">
+      <h2 class="hfw-post-card__title">
+        <a href="{{ $href }}">{{ .Title }}</a>
+      </h2>
+      {{- /* Excerpt: prefer hand-written .Description, fall back to .Summary.
+             The migrated bodies start with `# Title`, so .Summary opens with
+             the title text repeated — strip it. Use strings.TrimPrefix so the
+             slice is by characters, not bytes (titles with smart quotes are
+             multi-byte). */ -}}
+      {{- $excerpt := .Description }}
+      {{- if not $excerpt }}
+        {{- $sum := .Summary | plainify | htmlUnescape | strings.TrimSpace }}
+        {{- $sum = strings.TrimPrefix $title $sum }}
+        {{- $excerpt = strings.TrimSpace $sum }}
+      {{- end }}
+      {{- with $excerpt }}
+      <p class="hfw-post-card__excerpt">{{ . | truncate 240 }}</p>
+      {{- end }}
+      <a class="hfw-post-card__cta" href="{{ $href }}">Read More</a>
+    </div>
+  </article>
+  {{- end }}
+</section>
+
+{{- if gt $paginator.TotalPages 1 }}
+<footer class="page-footer">
+  <nav class="pagination">
+    {{- if $paginator.HasPrev }}
+    <a class="prev" href="{{ $paginator.Prev.URL | relURL }}">
+      «&nbsp;{{ i18n "prev_page" }}&nbsp;
+      {{- if (.Param "ShowPageNums") }}
+      {{- sub $paginator.PageNumber 1 }}/{{ $paginator.TotalPages }}
+      {{- end }}
+    </a>
+    {{- end }}
+    {{- if $paginator.HasNext }}
+    <a class="next" href="{{ $paginator.Next.URL | relURL }}">
+      {{- i18n "next_page" }}&nbsp;
+      {{- if (.Param "ShowPageNums") }}
+      {{- add 1 $paginator.PageNumber }}/{{ $paginator.TotalPages }}
+      {{- end }}&nbsp;»
+    </a>
+    {{- end }}
+  </nav>
+</footer>
+{{- end }}
+
+{{- end }}{{- /* end main */ -}}

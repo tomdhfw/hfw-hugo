@@ -3,6 +3,7 @@ title: "Your Job Descriptions Suck—Job Scorecards Are a Way to Fix Them"
 url: /your-job-descriptions-suck-job-scorecards-are-a-way-to-fix-them/
 date: 2022-06-28
 draft: false
+hero_image: /uploads/2022/02/6-1024x683.jpg
 ---
 
 # Your Job Descriptions Suck — Job Scorecards Are a Way to Fix Them

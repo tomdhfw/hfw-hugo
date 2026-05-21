@@ -3,6 +3,7 @@ title: "Breaking Boundaries: SINA’s Teal Revolution in Social Entrepreneurship
 url: /breaking-boundaries-sinas-teal-revolution-in-social-entrepreneurship/
 date: 2024-10-13
 draft: false
+hero_image: /uploads/2024/10/1728483568095.png
 ---
 
 # Breaking Boundaries: SINA’s Teal Revolution in Social Entrepreneurship
