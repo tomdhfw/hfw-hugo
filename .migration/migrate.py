@@ -99,6 +99,11 @@ def extract_content(html):
 
     html = wrapper.decode()
     html = html.replace(f'{BASE_URL}/', '/')
+    # WP-era /wp-content/uploads/ assets now live at /uploads/ on the site.
+    # Negative lookbehind on \w skips third-party URLs like
+    # https://thetealteam.com/wp-content/uploads/... where the leading
+    # slash is preceded by a hostname character.
+    html = re.sub(r'(?<!\w)/wp-content/uploads/', '/uploads/', html)
     return html
 
 

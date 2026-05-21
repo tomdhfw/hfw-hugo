@@ -75,6 +75,9 @@ def detect_hero(html):
             url = match.group(1)
             # Strip localhost prefix so we end up with site-relative paths
             url = url.replace(f'{BASE_URL}/', '/')
+            # WP-era /wp-content/uploads/ → site-local /uploads/ (lookbehind
+            # skips third-party URLs whose hostname character precedes the slash).
+            url = re.sub(r'(?<!\w)/wp-content/uploads/', '/uploads/', url)
             return url
     return None
 
