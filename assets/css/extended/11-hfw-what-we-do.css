@@ -1,0 +1,72 @@
+/* HFW /what-we-do/ : one row per service (image | title+body), alternating
+   sides. Scoped to the page-what-we-do body class added by baseof.html. */
+
+.page-what-we-do .hfw-service {
+    align-items: center;
+    gap: 56px;
+    margin: 72px 0;
+}
+
+.page-what-we-do .hfw-service-img {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    border-radius: 14px;
+    background: var(--hfw-cream, #FAFAF6);
+}
+
+.page-what-we-do .hfw-service-img--tall {
+    aspect-ratio: 4 / 5;
+}
+
+.page-what-we-do .hfw-service-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    margin: 0;
+    border-radius: 0;
+    display: block;
+}
+
+.page-what-we-do .hfw-service-text h2 {
+    margin: 0 0 8px;
+}
+
+.page-what-we-do .hfw-service-text p,
+.page-what-we-do .hfw-service-text ul {
+    margin: 0 0 14px;
+}
+
+/* Render `**Sub-label**` (a bold-only paragraph) as a tidy uppercase eyebrow.
+   :has() is supported in all evergreen browsers. */
+.page-what-we-do .hfw-service-text p:has(> strong:only-child) {
+    margin: 22px 0 6px;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--hfw-slate, #3E455B);
+}
+
+.page-what-we-do .hfw-service-text p:has(> strong:only-child) strong {
+    font-weight: 600;
+}
+
+.page-what-we-do .hfw-service-text p:has(> strong:only-child):first-of-type {
+    margin-top: 4px;
+}
+
+@media (max-width: 800px) {
+    .page-what-we-do .hfw-service {
+        margin: 40px 0;
+        gap: 24px;
+    }
+    .page-what-we-do .hfw-service-img,
+    .page-what-we-do .hfw-service-img--tall {
+        aspect-ratio: 4 / 3;
+    }
+    /* On mobile, force the image above the text regardless of source order. */
+    .page-what-we-do .hfw-service-img {
+        order: -1;
+    }
+}
