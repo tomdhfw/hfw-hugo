@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""Build a content checklist (CSV + Markdown) reconciling every published
-page/post that existed on the WP site against what's in the Hugo content
-tree.
+"""Build a content checklist reconciling every published page/post on WP
+against what's in the Hugo content tree.
 
 Outputs:
-  .migration/content-checklist.csv  — import into Google Sheets
-  .migration/content-checklist.md   — readable in GitHub or Slack
+  .migration/content-checklist.csv   — import to Google Sheets
+  .migration/content-checklist.md    — readable in GitHub/Slack
+  .migration/content-checklist.html  — standalone, projectable in a meeting
 
-Columns:
-  Type | Title | URL | WP source | In Hugo file | Hero image | Notes
+Columns: Section | Type | Title | WP URL | Date | Migrated? | Hero image? | Notes
 """
 import csv
 import re
@@ -19,6 +18,23 @@ CONTENT = ROOT / 'content'
 CSV_IN = Path(__file__).parent / 'posts.csv'
 CSV_OUT = Path(__file__).parent / 'content-checklist.csv'
 MD_OUT = Path(__file__).parent / 'content-checklist.md'
+HTML_OUT = Path(__file__).parent / 'content-checklist.html'
+
+# Pre-known concerns to flag in the Notes column at generation time, so
+# the team sees what's already on the polish list at a glance.
+KNOWN_NOTES = {
+    'meet-the-team': 'Polish: prod uses a 2-col / 3-col team grid; ours is currently single-column. Restructure pending.',
+    'home': 'Custom Hugo homepage layout is in place at / — review hero copy + section cards.',
+    'home-2': 'Old WP draft homepage — confirm whether to keep or delete.',
+    'hfw-blog': 'Now a real Hugo section; lists all 60 posts dynamically with pagination.',
+    'our-values': 'Teal value-card theming added; image-offset frames included.',
+    'what-we-do': 'Service cards now in CSS Grid (was flat single-column).',
+    'our-mission': 'Hero + content layout adjusted; padding-column wrap fix landed.',
+    'certified-b-corp': 'B-Corp footer badge also links here.',
+    'travis-marsh': 'Team-member profile page.',
+    'rebecca-young': 'Team-member profile page.',
+    'jeff-schwaber': 'Team-member profile page.',
+}
 
 # Heuristic groupings — based on the nav menu sections + obvious clusters.
 SECTIONS = [
@@ -127,7 +143,7 @@ def main():
                     e['hugo_path'], e['date'],
                     'yes' if e['migrated'] else 'NO',
                     'yes' if e['has_hero'] else 'no',
-                    '',
+                    KNOWN_NOTES.get(e['slug'], ''),
                 ])
 
     # Markdown
@@ -162,8 +178,83 @@ def main():
 
     MD_OUT.write_text('\n'.join(lines))
 
+    # Self-contained HTML for projecting in a meeting (no repo needed)
+    rows_html = []
+    rows_html.append('<table>')
+    rows_html.append('<thead><tr>'
+                     '<th>Section</th><th>Type</th><th>Title</th>'
+                     '<th>WP URL</th><th>Date</th>'
+                     '<th>Migrated</th><th>Hero</th><th>Notes</th>'
+                     '</tr></thead><tbody>')
+    for sec_name, slugs in SECTIONS:
+        if not slugs:
+            continue
+        for s in slugs:
+            e = by_slug.get(s)
+            if not e:
+                continue
+            note = KNOWN_NOTES.get(e['slug'], '')
+            mig = '<span class="ok">✓</span>' if e['migrated'] else '<span class="bad">✗</span>'
+            hero = '<span class="ok">✓</span>' if e['has_hero'] else '<span class="muted">—</span>'
+            rows_html.append(
+                f'<tr><td class="sec">{sec_name}</td>'
+                f'<td>{e["type"]}</td>'
+                f'<td class="title">{e["title"]}</td>'
+                f'<td><a href="{e["wp_url"]}" target="_blank" rel="noopener">{e["slug"]}</a></td>'
+                f'<td class="date">{e["date"]}</td>'
+                f'<td class="ctr">{mig}</td>'
+                f'<td class="ctr">{hero}</td>'
+                f'<td class="note">{note}</td>'
+                f'</tr>'
+            )
+    rows_html.append('</tbody></table>')
+    table_html = '\n'.join(rows_html)
+    html = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HFW Hugo migration — content checklist</title>
+<style>
+  body {{ font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         color: #2c2c2c; max-width: 1280px; margin: 32px auto; padding: 0 24px; }}
+  h1 {{ font-size: 28px; margin-bottom: 8px; }}
+  .summary {{ background: #f5f7fa; padding: 14px 18px; border-radius: 6px;
+              border-left: 4px solid #FEB52D; margin: 16px 0 28px; }}
+  table {{ width: 100%; border-collapse: collapse; font-size: 13px; }}
+  th, td {{ text-align: left; padding: 8px 10px; border-bottom: 1px solid #e7e9ee; vertical-align: top; }}
+  thead th {{ background: #3E455B; color: #fff; font-weight: 600;
+              position: sticky; top: 0; }}
+  tr:hover {{ background: #fafbfc; }}
+  td.sec {{ color: #6b7187; font-size: 12px; }}
+  td.title {{ font-weight: 600; }}
+  td.date {{ font-variant-numeric: tabular-nums; color: #6b7187; }}
+  td.ctr {{ text-align: center; }}
+  td.note {{ font-size: 12px; color: #4a5060; max-width: 320px; }}
+  .ok {{ color: #0a8a2a; font-weight: bold; }}
+  .bad {{ color: #c0392b; font-weight: bold; }}
+  .muted {{ color: #b9bcc6; }}
+  a {{ color: #2667a3; }}
+  a:hover {{ color: #FEB52D; }}
+</style>
+</head>
+<body>
+<h1>HFW Hugo migration — content checklist</h1>
+<div class="summary">
+  <strong>{total}</strong> items from WP &nbsp;·&nbsp;
+  <strong>{pages}</strong> pages + <strong>{posts}</strong> blog posts &nbsp;·&nbsp;
+  <strong>{migrated}</strong> migrated &nbsp;·&nbsp;
+  <strong>{with_hero}</strong> with hero image
+  <br><br>
+  Use this list to walk every URL on Friday: open the WP version (link in URL column) alongside the Vercel preview and confirm nothing was dropped.
+</div>
+{table_html}
+</body>
+</html>"""
+    HTML_OUT.write_text(html)
+
     print(f'Wrote {CSV_OUT.relative_to(ROOT)} ({total} rows)')
     print(f'Wrote {MD_OUT.relative_to(ROOT)}')
+    print(f'Wrote {HTML_OUT.relative_to(ROOT)}')
 
 
 if __name__ == '__main__':

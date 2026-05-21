@@ -1,26 +1,26 @@
 Section,Type,Title,WP URL,Hugo path,Date,Migrated,Has hero image,Reviewer notes
-Top-level pages,page,Home,https://humanfirstworks.com/home/,content/home.md,2021-05-30,yes,yes,
-Top-level pages,page,Home,https://humanfirstworks.com/home-2/,content/home-2.md,2024-03-18,yes,no,
+Top-level pages,page,Home,https://humanfirstworks.com/home/,content/home.md,2021-05-30,yes,yes,Custom Hugo homepage layout is in place at / — review hero copy + section cards.
+Top-level pages,page,Home,https://humanfirstworks.com/home-2/,content/home-2.md,2024-03-18,yes,no,Old WP draft homepage — confirm whether to keep or delete.
 Top-level pages,page,Contact Us,https://humanfirstworks.com/contact-us/,content/contact-us.md,2021-05-31,yes,yes,
 Top-level pages,page,Job Posting,https://humanfirstworks.com/job-posting/,content/job-posting.md,2024-11-10,yes,yes,
 Top-level pages,page,Privacy Policy,https://humanfirstworks.com/privacy-policy/,content/privacy-policy.md,2021-05-30,yes,yes,
-Who We Are,page,Our Mission,https://humanfirstworks.com/our-mission/,content/our-mission.md,2022-05-11,yes,yes,
-Who We Are,page,Values,https://humanfirstworks.com/our-values/,content/our-values.md,2024-11-05,yes,yes,
-Who We Are,page,What We Do,https://humanfirstworks.com/what-we-do/,content/what-we-do.md,2021-06-20,yes,yes,
+Who We Are,page,Our Mission,https://humanfirstworks.com/our-mission/,content/our-mission.md,2022-05-11,yes,yes,Hero + content layout adjusted; padding-column wrap fix landed.
+Who We Are,page,Values,https://humanfirstworks.com/our-values/,content/our-values.md,2024-11-05,yes,yes,Teal value-card theming added; image-offset frames included.
+Who We Are,page,What We Do,https://humanfirstworks.com/what-we-do/,content/what-we-do.md,2021-06-20,yes,yes,Service cards now in CSS Grid (was flat single-column).
 Who We Are,page,Our Approach,https://humanfirstworks.com/our-approach/,content/our-approach.md,2021-07-01,yes,yes,
-Who We Are,page,Meet the Team,https://humanfirstworks.com/meet-the-team/,content/meet-the-team.md,2021-06-20,yes,yes,
+Who We Are,page,Meet the Team,https://humanfirstworks.com/meet-the-team/,content/meet-the-team.md,2021-06-20,yes,yes,Polish: prod uses a 2-col / 3-col team grid; ours is currently single-column. Restructure pending.
 Who We Are,page,What Makes Us Special,https://humanfirstworks.com/what-makes-us-special/,content/what-makes-us-special.md,2021-07-01,yes,yes,
 Who We Are,page,Our Methodology,https://humanfirstworks.com/our-methodology/,content/our-methodology.md,2021-06-20,yes,yes,
 Who We Are,page,Vision & Mission,https://humanfirstworks.com/vision-mission/,content/vision-mission.md,2024-02-24,yes,yes,
 Who We Are,page,Our Vision: Sovereignty,https://humanfirstworks.com/our-vision-sovereignty/,content/our-vision-sovereignty.md,2022-12-22,yes,yes,
-Who We Are,page,Travis Marsh,https://humanfirstworks.com/travis-marsh/,content/travis-marsh.md,2022-02-18,yes,yes,
-Who We Are,page,Rebecca Young,https://humanfirstworks.com/rebecca-young/,content/rebecca-young.md,2022-02-18,yes,yes,
-Who We Are,page,Jeff Schwaber,https://humanfirstworks.com/jeff-schwaber/,content/jeff-schwaber.md,2021-11-04,yes,yes,
-B-Corp,page,Certified B Corporation,https://humanfirstworks.com/certified-b-corp/,content/certified-b-corp.md,2023-08-25,yes,yes,
+Who We Are,page,Travis Marsh,https://humanfirstworks.com/travis-marsh/,content/travis-marsh.md,2022-02-18,yes,yes,Team-member profile page.
+Who We Are,page,Rebecca Young,https://humanfirstworks.com/rebecca-young/,content/rebecca-young.md,2022-02-18,yes,yes,Team-member profile page.
+Who We Are,page,Jeff Schwaber,https://humanfirstworks.com/jeff-schwaber/,content/jeff-schwaber.md,2021-11-04,yes,yes,Team-member profile page.
+B-Corp,page,Certified B Corporation,https://humanfirstworks.com/certified-b-corp/,content/certified-b-corp.md,2023-08-25,yes,yes,B-Corp footer badge also links here.
 Clients,page,Who We Work With,https://humanfirstworks.com/who-we-work-with/,content/who-we-work-with.md,2021-07-01,yes,yes,
 Clients,page,Success Stories,https://humanfirstworks.com/success-stories/,content/success-stories.md,2021-07-01,yes,yes,
 Clients,page,What They Say,https://humanfirstworks.com/what-they-say/,content/what-they-say.md,2021-07-01,yes,yes,
-Thoughts — hubs,page,Blog,https://humanfirstworks.com/hfw-blog/,content/hfw-blog.md,2021-10-27,yes,yes,
+Thoughts — hubs,page,Blog,https://humanfirstworks.com/hfw-blog/,content/hfw-blog.md,2021-10-27,yes,yes,Now a real Hugo section; lists all 60 posts dynamically with pagination.
 Thoughts — hubs,page,Resources: White Papers,https://humanfirstworks.com/resources/,content/resources.md,2021-05-31,yes,yes,
 Thoughts — hubs,page,Resources: Keeping Great People,https://humanfirstworks.com/attracting-hiring-and-keeping-great-people/,content/attracting-hiring-and-keeping-great-people.md,2022-02-18,yes,yes,
 Thoughts — hubs,page,Books,https://humanfirstworks.com/books/,content/books.md,2021-08-11,yes,yes,
