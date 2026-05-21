@@ -3,7 +3,7 @@ title: "Resources: Keeping Great People"
 url: /attracting-hiring-and-keeping-great-people/
 date: 2022-02-18
 draft: false
-hero_image: /wp-content/uploads/2021/10/Values-3-1.png
+hero_image: /uploads/2021/10/Values-3-1.png
 ---
 
 # Resources
@@ -18,7 +18,7 @@ You can see the resources we’ve been collecting here.
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/02/1-1-1024x683.jpg" width="800" height="534" />](/how-to-handle-departures-to-build-team-confidence/)
+[<img src="/uploads/2022/02/1-1-1024x683.jpg" width="800" height="534" />](/how-to-handle-departures-to-build-team-confidence/)
 
 </div>
 
@@ -48,7 +48,7 @@ You can see the resources we’ve been collecting here.
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/01/9-1-1024x683.jpeg" width="800" height="534" />](/diversity-and-inclusion-a-recruiting-conversation-sarah-noyes/)
+[<img src="/uploads/2022/01/9-1-1024x683.jpeg" width="800" height="534" />](/diversity-and-inclusion-a-recruiting-conversation-sarah-noyes/)
 
 </div>
 
@@ -58,7 +58,7 @@ You can see the resources we’ve been collecting here.
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/02/6-1024x683.jpg" width="800" height="534" />](/culture-interviews-why-we-should-focus-on-work-personality/)
+[<img src="/uploads/2022/02/6-1024x683.jpg" width="800" height="534" />](/culture-interviews-why-we-should-focus-on-work-personality/)
 
 </div>
 
@@ -88,7 +88,7 @@ You can see the resources we’ve been collecting here.
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/01/10-1024x678.jpeg" width="800" height="530" />](/hiring-a-player-coach-and-avoiding-disappointment/)
+[<img src="/uploads/2022/01/10-1024x678.jpeg" width="800" height="530" />](/hiring-a-player-coach-and-avoiding-disappointment/)
 
 </div>
 
@@ -98,7 +98,7 @@ You can see the resources we’ve been collecting here.
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/06/Docs-on-table-3-1-1024x576.jpg" width="800" height="450" />](/your-job-descriptions-suck-job-scorecards-are-a-way-to-fix-them/)
+[<img src="/uploads/2022/06/Docs-on-table-3-1-1024x576.jpg" width="800" height="450" />](/your-job-descriptions-suck-job-scorecards-are-a-way-to-fix-them/)
 
 </div>
 
@@ -128,7 +128,7 @@ You can see the resources we’ve been collecting here.
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/06/Interview-1024x576.jpg" width="800" height="450" />](/job-scorecards-creating-a-roadmap-for-hiring-success/)
+[<img src="/uploads/2022/06/Interview-1024x576.jpg" width="800" height="450" />](/job-scorecards-creating-a-roadmap-for-hiring-success/)
 
 </div>
 
@@ -138,7 +138,7 @@ You can see the resources we’ve been collecting here.
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/06/interview-3-1024x576.jpg" width="800" height="450" />](/job-scorecards-an-easy-onboarding-and-development-plan-for-new-hires/)
+[<img src="/uploads/2022/06/interview-3-1024x576.jpg" width="800" height="450" />](/job-scorecards-an-easy-onboarding-and-development-plan-for-new-hires/)
 
 </div>
 

@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -63,7 +63,7 @@ While it is true that we all need a place where we can feel protected and unders
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />](https://calendly.com/travis-marsh/)
+[<img src="/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />](https://calendly.com/travis-marsh/)
 
 </div>
 

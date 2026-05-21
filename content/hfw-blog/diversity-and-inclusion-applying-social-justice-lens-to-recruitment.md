@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -155,7 +155,7 @@ You can [**watch the whole interview with Sarah**](https://www.youtube.com/watch
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />
+<img src="/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />
 
 </div>
 

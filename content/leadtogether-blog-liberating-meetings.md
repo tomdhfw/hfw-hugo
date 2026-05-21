@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -61,7 +61,7 @@ We need to hone our awareness of which practices work for the outcomes we seek. 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/03/quadrant.png" width="640" height="480" />
+<img src="/uploads/2025/03/quadrant.png" width="640" height="480" />
 
 </div>
 

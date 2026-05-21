@@ -3,7 +3,7 @@ title: "Books"
 url: /books/
 date: 2021-08-11
 draft: false
-hero_image: /wp-content/uploads/2021/08/Books-Page-Cover-Image.jpg
+hero_image: /uploads/2021/08/Books-Page-Cover-Image.jpg
 ---
 
 # Books
@@ -25,13 +25,13 @@ Warning: this path is not for the faint of heart! It is a radically new approach
 Are you ready to take the leap?
 
 <a href="https://www.leadtogether.co/" target="_blank">Buy Now</a>
-<img src="/wp-content/uploads/2021/08/amazon-books-logo.png" width="185" height="44" />
+<img src="/uploads/2021/08/amazon-books-logo.png" width="185" height="44" />
 
 </div>
 
 <div class="hfw-cell">
 
-<a href="https://www.leadtogether.co/" target="_blank"><img src="/wp-content/uploads/2021/08/Lead-Together-Book-1-786x1024.png" width="786" height="1024" /></a>
+<a href="https://www.leadtogether.co/" target="_blank"><img src="/uploads/2021/08/Lead-Together-Book-1-786x1024.png" width="786" height="1024" /></a>
 
 </div>
 
@@ -50,13 +50,13 @@ As a founder of a growing company, do you want to lead your business down a well
 Reinventing Scale-Ups is a collection of ideas, experiences, and practical tips to stimulate thinking and help you shape your organization. What you won’t find on these pages are prescriptive answers and “best practices.” Instead, you will be challenged to ask yourself tough questions and learn what creative approaches have emerged when others have similarly challenged themselves.
 
 <a href="https://www.amazon.com/Reinventing-Scale-Ups-Radical-Growing-Companies/dp/1979662444/ref=sr_1_4?dchild=1&amp;keywords=reinventing+startups&amp;qid=1628899333&amp;sr=8-4&amp;author-follow=B07J145ZGN&amp;)" target="_blank">Buy Now</a>
-<img src="/wp-content/uploads/2021/08/amazon-books-logo.png" width="185" height="44" />
+<img src="/uploads/2021/08/amazon-books-logo.png" width="185" height="44" />
 
 </div>
 
 <div class="hfw-cell">
 
-<a href="https://www.amazon.com/Reinventing-Scale-Ups-Radical-Growing-Companies/dp/1979662444/ref=sr_1_4?dchild=1&amp;keywords=reinventing+startups&amp;qid=1628899333&amp;sr=8-4&amp;author-follow=B07J145ZGN&amp;)" target="_blank"><img src="/wp-content/uploads/2021/08/Book-Reinventing-ScaleUp_01-1-653x1024.png" width="653" height="1024" /></a>
+<a href="https://www.amazon.com/Reinventing-Scale-Ups-Radical-Growing-Companies/dp/1979662444/ref=sr_1_4?dchild=1&amp;keywords=reinventing+startups&amp;qid=1628899333&amp;sr=8-4&amp;author-follow=B07J145ZGN&amp;)" target="_blank"><img src="/uploads/2021/08/Book-Reinventing-ScaleUp_01-1-653x1024.png" width="653" height="1024" /></a>
 
 </div>
 

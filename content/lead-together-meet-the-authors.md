@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -23,7 +23,7 @@ draft: false
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/03/brent.jpg" width="300" height="300" />
+<img src="/uploads/2024/03/brent.jpg" width="300" height="300" />
 
 </div>
 
@@ -41,7 +41,7 @@ Brent Lowe is a performance coach helping leaders show up as their best selves w
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/03/susan.jpg" width="300" height="300" />
+<img src="/uploads/2024/03/susan.jpg" width="300" height="300" />
 
 </div>
 
@@ -59,7 +59,7 @@ Susan Basterfield is a catalyst and convener who believes that awareness and dis
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/03/travis.jpg" width="300" height="300" />
+<img src="/uploads/2024/03/travis.jpg" width="300" height="300" />
 
 </div>
 

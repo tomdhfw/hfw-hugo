@@ -3,7 +3,7 @@ title: "Rebecca Young"
 url: /rebecca-young/
 date: 2022-02-18
 draft: false
-hero_image: /wp-content/uploads/2021/08/Co-Creating-Performance-Metrics-Blog.jpg
+hero_image: /uploads/2021/08/Co-Creating-Performance-Metrics-Blog.jpg
 ---
 
 ## Rebecca Young
@@ -12,7 +12,7 @@ hero_image: /wp-content/uploads/2021/08/Co-Creating-Performance-Metrics-Blog.jpg
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/rebecca.png" width="600" height="600" />
+<img src="/uploads/2021/08/rebecca.png" width="600" height="600" />
 
 </div>
 
@@ -30,7 +30,7 @@ As a VP, SVP, COO, a Co-Founder, and, in the past decade, a business coach/consu
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/06/interview-3-1024x576.jpg" width="800" height="450" />](/job-scorecards-an-easy-onboarding-and-development-plan-for-new-hires/)
+[<img src="/uploads/2022/06/interview-3-1024x576.jpg" width="800" height="450" />](/job-scorecards-an-easy-onboarding-and-development-plan-for-new-hires/)
 
 </div>
 
@@ -60,7 +60,7 @@ As a VP, SVP, COO, a Co-Founder, and, in the past decade, a business coach/consu
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/hfw-1hfw-4-1024x681.jpg" width="800" height="532" />](/blame-the-losing-dance/)
+[<img src="/uploads/2021/08/hfw-1hfw-4-1024x681.jpg" width="800" height="532" />](/blame-the-losing-dance/)
 
 </div>
 

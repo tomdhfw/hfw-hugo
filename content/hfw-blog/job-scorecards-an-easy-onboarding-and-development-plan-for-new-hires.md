@@ -20,7 +20,7 @@ Scorecards help interviewers to remain focused on what matters for the job—wha
 For more information on the benefits of scorecards over job descriptions and how to build them, access these resources here:
 
 - [***Your Job Descriptions Suck—Job Scorecards Are a Way to Fix Them***](/your-job-descriptions-suck-job-scorecards-are-a-way-to-fix-them/)
-- [Job Scorecards: How to Create a Roadmap for Hiring Success](/wp-content/uploads/2022/06/Job-Scorecards-How-to-Create-a-Roadmap-for-Hiring-Success.pdf)
+- [Job Scorecards: How to Create a Roadmap for Hiring Success](/uploads/2022/06/Job-Scorecards-How-to-Create-a-Roadmap-for-Hiring-Success.pdf)
 
  
 

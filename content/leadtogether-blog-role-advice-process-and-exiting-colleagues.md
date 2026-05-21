@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -35,13 +35,13 @@ The Ian Martin Group, a company we mention several times in [***Lead Together***
 
 To make it easier for leaders and their teams to implement a **Role Advice Process**, here are some guides from [**Human First Works**](/). These documents offer all the context you’ll need to go through this process, support your colleagues, or understand your role as a leader:
 
-- •[**RAP: Step by Step – The Explorer**](/wp-content/uploads/2023/02/Role-Advice-Process-The-Explorer.pdf)
+- •[**RAP: Step by Step – The Explorer**](/uploads/2023/02/Role-Advice-Process-The-Explorer.pdf)
 
-- •[**RAP: Step by Step – The Advisor**](/wp-content/uploads/2023/02/Role-Advice-Process-The-Advisor.pdf)
+- •[**RAP: Step by Step – The Advisor**](/uploads/2023/02/Role-Advice-Process-The-Advisor.pdf)
 
-- •[**RAP: Step by Step – The Manager**](/wp-content/uploads/2023/02/Role-Advice-Process-The-Manager.pdf)
+- •[**RAP: Step by Step – The Manager**](/uploads/2023/02/Role-Advice-Process-The-Manager.pdf)
 
-- •[**RAP: Step by Step – The Manager (The Basics)**](/wp-content/uploads/2023/02/Role-Advice-Process-The-Manager-The-Basics.pdf)
+- •[**RAP: Step by Step – The Manager (The Basics)**](/uploads/2023/02/Role-Advice-Process-The-Manager-The-Basics.pdf)
 
 Going through a **RAP** is an opportunity to change our roles within an organization. Maybe our current role is going away, it isn’t a good fit for us, or we’re just looking to expand our skills and even take on a parallel one. This process allows people that aren’t performing well or want to contribute something more to discover a new role in which they can thrive or make a conscious decision to find their place at a different company. A **RAP** can be incredibly valuable to leaders as well, as it takes the responsibility to match people to jobs away from them and passes it on to the team. It’s no surprise that Edwin Jansen from the Ian Martin Group refers to it as a “panacea” for dealing with a people problem.
 
@@ -63,7 +63,7 @@ If the new role had not worked out and the choice is made to part ways with the 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />
+<img src="/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />
 
 </div>
 

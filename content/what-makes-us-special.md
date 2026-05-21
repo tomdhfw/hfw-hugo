@@ -3,7 +3,7 @@ title: "What Makes Us Special"
 url: /what-makes-us-special/
 date: 2021-07-01
 draft: false
-hero_image: /wp-content/uploads/2021/07/gordon-mak-LU_ayazzJY0-unsplash.jpg
+hero_image: /uploads/2021/07/gordon-mak-LU_ayazzJY0-unsplash.jpg
 ---
 
 <section class="hfw-power" data-num="1">

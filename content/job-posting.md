@@ -3,7 +3,7 @@ title: "Job Posting"
 url: /job-posting/
 date: 2024-11-10
 draft: false
-hero_image: /wp-content/uploads/2024/11/write-5170938_1920.jpg
+hero_image: /uploads/2024/11/write-5170938_1920.jpg
 ---
 
 # Job Posting
@@ -28,7 +28,7 @@ A **Virtual Assistant** (VA) is a remote worker who provides administrative, tec
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/computer-8598079_1920-1024x683.jpg" width="800" height="534" />
+<img src="/uploads/2024/11/computer-8598079_1920-1024x683.jpg" width="800" height="534" />
 
 </div>
 
@@ -50,7 +50,7 @@ A **Virtual Assistant** (VA) is a remote worker who provides administrative, tec
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/computer-8598079_1920-1024x683.jpg" width="800" height="534" />
+<img src="/uploads/2024/11/computer-8598079_1920-1024x683.jpg" width="800" height="534" />
 
 </div>
 
@@ -60,7 +60,7 @@ A **Virtual Assistant** (VA) is a remote worker who provides administrative, tec
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/business-8941862_1920-1024x574.jpg" width="800" height="448" />
+<img src="/uploads/2024/11/business-8941862_1920-1024x574.jpg" width="800" height="448" />
 
 </div>
 
@@ -80,7 +80,7 @@ People are attracted to companies that prioritize their well-being and offer opp
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/business-8941862_1920-1024x574.jpg" width="800" height="448" />
+<img src="/uploads/2024/11/business-8941862_1920-1024x574.jpg" width="800" height="448" />
 
 </div>
 
@@ -100,7 +100,7 @@ People are attracted to companies that prioritize their well-being and offer opp
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/business-8941862_1920-1024x574.jpg" width="800" height="448" />
+<img src="/uploads/2024/11/business-8941862_1920-1024x574.jpg" width="800" height="448" />
 
 </div>
 
@@ -114,10 +114,10 @@ We’re a collective of individuals that believe people matter. That’s why it�
 
 Our website: [/](/)  
 Here’s our [bigger vision](https://www.humanfirstworks.com/Vision)  
-[Here is our handbook](/wp-content/uploads/2023/05/HFW-Handbook.pdf). This has lots of information, including our sick & vacation policy, technology stipend, etc.  
-If you’re curious about how we do professional development check out [HFW Feedback & Performance Improvement Process](/wp-content/uploads/2023/10/Feedback.pdf) and our [Workforce Development Program](/wp-content/uploads/2023/10/Development-Program.pdf)  
-[Here’s how we think about Justice, Equity, Diversity & Inclusion](/wp-content/uploads/2023/04/HFW-Justice-Equity-Diversity-Inclusion-Policy.pdf)  
-[Here’s our view on chronically or structurally underemployed & underrepresented populations](/wp-content/uploads/2023/10/Chronically-or-structurally-underemployed-underrepresented-populations.pdf)
+[Here is our handbook](/uploads/2023/05/HFW-Handbook.pdf). This has lots of information, including our sick & vacation policy, technology stipend, etc.  
+If you’re curious about how we do professional development check out [HFW Feedback & Performance Improvement Process](/uploads/2023/10/Feedback.pdf) and our [Workforce Development Program](/uploads/2023/10/Development-Program.pdf)  
+[Here’s how we think about Justice, Equity, Diversity & Inclusion](/uploads/2023/04/HFW-Justice-Equity-Diversity-Inclusion-Policy.pdf)  
+[Here’s our view on chronically or structurally underemployed & underrepresented populations](/uploads/2023/10/Chronically-or-structurally-underemployed-underrepresented-populations.pdf)
 
 </div>
 
@@ -169,9 +169,9 @@ If you’re curious about how we do professional development check out [HFW Feed
 
 At Human First Works, we’re committed to hiring from chronically underrepresented and underemployed populations and those facing systemic challenges in obtaining good employment. We give preferential treatment to candidates who face systemic barriers to employment. In addition, we measure how many of our employees have overcome systemic barriers to employment. Chronically underemployed populations face systemic barriers to achieving and maintaining employment.
 
-[**See this for more information**](/wp-content/uploads/2023/10/Chronically-or-structurally-underemployed-underrepresented-populations.pdf)
+[**See this for more information**](/uploads/2023/10/Chronically-or-structurally-underemployed-underrepresented-populations.pdf)
 
-See also our [**Workforce Development Program**](/wp-content/uploads/2023/10/Development-Program.pdf)
+See also our [**Workforce Development Program**](/uploads/2023/10/Development-Program.pdf)
 
 If none of these barriers apply to you, please still apply! We love everyone :).
 
@@ -181,7 +181,7 @@ If none of these barriers apply to you, please still apply! We love everyone :).
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/office-2009693_1920.jpg" width="1920" height="1280" />
+<img src="/uploads/2024/11/office-2009693_1920.jpg" width="1920" height="1280" />
 
 **After 1 week**
 
@@ -194,7 +194,7 @@ If none of these barriers apply to you, please still apply! We love everyone :).
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/laptop-8236497_1920-683x1024.jpg" width="683" height="1024" />
+<img src="/uploads/2024/11/laptop-8236497_1920-683x1024.jpg" width="683" height="1024" />
 
 **After 2 weeks**
 
@@ -209,7 +209,7 @@ If none of these barriers apply to you, please still apply! We love everyone :).
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/laptop-5937580_1920-1024x684.jpg" width="800" height="534" />
+<img src="/uploads/2024/11/laptop-5937580_1920-1024x684.jpg" width="800" height="534" />
 
 **After 1 month**
 
@@ -221,7 +221,7 @@ If none of these barriers apply to you, please still apply! We love everyone :).
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/desk-1284085_1920.jpg" width="1920" height="1277" />
+<img src="/uploads/2024/11/desk-1284085_1920.jpg" width="1920" height="1277" />
 
 **After 2 months**
 
@@ -238,7 +238,7 @@ If none of these barriers apply to you, please still apply! We love everyone :).
 
 Our website: [/](/)  
 Here’s our [bigger vision](https://www.humanfirstworks.com/Vision)  
-[Here is our handbook.](/wp-content/uploads/2023/05/HFW-Handbook.pdf) This has lots of information, including our sick & vacation policy, technology stipend, etc.  
-If you’re curious about how we do professional development check out [HFW Feedback & Performance Improvement Process](/wp-content/uploads/2023/10/Feedback.pdf) and our [Workforce Development Program](/wp-content/uploads/2023/10/Development-Program.pdf)  
-[Here’s how we think about Justice, Equity, Diversity & Inclusion](/wp-content/uploads/2023/04/HFW-Justice-Equity-Diversity-Inclusion-Policy.pdf)  
-[Here’s our view on chronically or structurally underemployed & underrepresented populations](/wp-content/uploads/2023/10/Chronically-or-structurally-underemployed-underrepresented-populations.pdf)
+[Here is our handbook.](/uploads/2023/05/HFW-Handbook.pdf) This has lots of information, including our sick & vacation policy, technology stipend, etc.  
+If you’re curious about how we do professional development check out [HFW Feedback & Performance Improvement Process](/uploads/2023/10/Feedback.pdf) and our [Workforce Development Program](/uploads/2023/10/Development-Program.pdf)  
+[Here’s how we think about Justice, Equity, Diversity & Inclusion](/uploads/2023/04/HFW-Justice-Equity-Diversity-Inclusion-Policy.pdf)  
+[Here’s our view on chronically or structurally underemployed & underrepresented populations](/uploads/2023/10/Chronically-or-structurally-underemployed-underrepresented-populations.pdf)

@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -76,19 +76,19 @@ Building the strongest teams requires diversity of thought—a diversity that we
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/03/CONNECTWITHBRENTCTA.jpg" width="750" height="422" />](https://brentlowe.com/)
+[<img src="/uploads/2025/03/CONNECTWITHBRENTCTA.jpg" width="750" height="422" />](https://brentlowe.com/)
 
 </div>
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](https://calendly.com/susan-basterfield-1)
+[<img src="/uploads/2025/03/ConnectwithSusan.jpg" width="500" height="281" />](https://calendly.com/susan-basterfield-1)
 
 </div>
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />](https://calendly.com/travis-marsh/)
+[<img src="/uploads/2025/03/ConnectwithTravis.jpg" width="750" height="422" />](https://calendly.com/travis-marsh/)
 
 </div>
 

@@ -6,7 +6,7 @@ draft: false
 ---
 
 [  
-<img src="/wp-content/uploads/2021/08/HFW-Logo-Stroke-1024x427.png" width="800" height="334" />](/)  
+<img src="/uploads/2021/08/HFW-Logo-Stroke-1024x427.png" width="800" height="334" />](/)  
 [  
 Connect  
 ](/contact-us/)
@@ -16,7 +16,7 @@ Connect
 ## Give an Email, Get The Newsletter
 
 [  
-<img src="/wp-content/uploads/2021/08/HFW-Logo-Stroke-1024x427.png" width="800" height="334" />](/)
+<img src="/uploads/2021/08/HFW-Logo-Stroke-1024x427.png" width="800" height="334" />](/)
 
 ### Business
 

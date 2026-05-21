@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -47,7 +47,7 @@ The big question is:
 
 ***If your role isn’t to use positional power to control the team or leverage external motivation to incentivize behavior, then what is your job?*  
   
-**Join us as we explore that question in depth in *Lead Together*. Through over 100 stories of founders, CEOs, and leaders at over 60 different companies from around the world, *Lead Together* explores what it means to be a leader, the effects of power, and the benefits of building companies that choose peer-based relationships and transcending goals over profit and rapid growth. If you want to learn more about leadership roles, power relationships, sharing accountability and ownership, and have a framework for transforming your organization, you can download the introduction and the first few chapters [**here**](/wp-content/uploads/2021/09/Emerging-Paradigms-Leadership-Redefined-and-Power.pdf) for free!
+**Join us as we explore that question in depth in *Lead Together*. Through over 100 stories of founders, CEOs, and leaders at over 60 different companies from around the world, *Lead Together* explores what it means to be a leader, the effects of power, and the benefits of building companies that choose peer-based relationships and transcending goals over profit and rapid growth. If you want to learn more about leadership roles, power relationships, sharing accountability and ownership, and have a framework for transforming your organization, you can download the introduction and the first few chapters [**here**](/uploads/2021/09/Emerging-Paradigms-Leadership-Redefined-and-Power.pdf) for free!
 
 ## Comment Section
 

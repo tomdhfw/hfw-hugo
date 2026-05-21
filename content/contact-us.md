@@ -3,7 +3,7 @@ title: "Contact Us"
 url: /contact-us/
 date: 2021-05-31
 draft: false
-hero_image: /wp-content/uploads/2021/07/1920-x-1080_03_Human-first-works-1.png
+hero_image: /uploads/2021/07/1920-x-1080_03_Human-first-works-1.png
 ---
 
 # Connect
@@ -28,7 +28,7 @@ Are you curious about how we'd work together? Most of our relationships begin wi
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/Contact-Page-683x1024.jpg" width="683" height="1024" />
+<img src="/uploads/2021/08/Contact-Page-683x1024.jpg" width="683" height="1024" />
 
 </div>
 

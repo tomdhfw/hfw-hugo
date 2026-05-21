@@ -3,7 +3,7 @@ title: "Who We Work With"
 url: /who-we-work-with/
 date: 2021-07-01
 draft: false
-hero_image: /wp-content/uploads/2021/07/gemma-chua-tran-jNVgCpQ0LhQ-unsplash.jpg
+hero_image: /uploads/2021/07/gemma-chua-tran-jNVgCpQ0LhQ-unsplash.jpg
 ---
 
 # Who We Work With
@@ -25,7 +25,7 @@ We can measure scale points in lots of ways — team size, revenue, the number o
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/hfw-1hfw-1-1024x573.jpg" width="800" height="448" />
+<img src="/uploads/2021/08/hfw-1hfw-1-1024x573.jpg" width="800" height="448" />
 
 **A focus on making a great workplace for their people**  
 
@@ -36,7 +36,7 @@ When we have a clear and inspiring vision beyond the profit motive, work becomes
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/hfw-1hfw-2-1024x708.jpg" width="800" height="553" />
+<img src="/uploads/2021/08/hfw-1hfw-2-1024x708.jpg" width="800" height="553" />
 
 **Self-organizing / flat / low management**  
 
@@ -46,7 +46,7 @@ Less management is possible when individuals take responsibility for jointly des
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/hfw-1hfw-3-1024x681.jpg" width="800" height="532" />
+<img src="/uploads/2021/08/hfw-1hfw-3-1024x681.jpg" width="800" height="532" />
 
 **Benefit Corporations or Conscious Companies**  
 
@@ -60,7 +60,7 @@ We are inspired to support companies and people that choose to follow a business
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/hfw-1hfw-4-1024x681.jpg" width="800" height="532" />
+<img src="/uploads/2021/08/hfw-1hfw-4-1024x681.jpg" width="800" height="532" />
 
 **Leaders who are focused on a long-term mission / goal, especially those working on the UN Sustainable Development Goals**  
 
@@ -71,7 +71,7 @@ Favorite groups for us to support include diverse and underrepresented leaders b
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/hfw-1hfw-5-1024x680.jpg" width="800" height="531" />
+<img src="/uploads/2021/08/hfw-1hfw-5-1024x680.jpg" width="800" height="531" />
 
 **Companies passing through organizational phase change points**  
 

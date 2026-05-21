@@ -3,7 +3,7 @@ title: "Blog"
 url: /hfw-blog/
 date: 2021-10-27
 draft: false
-hero_image: /wp-content/uploads/2021/10/Values-10.png
+hero_image: /uploads/2021/10/Values-10.png
 ---
 
 # Blog
@@ -16,7 +16,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/10/1728483568095.png" width="477" height="317" />
+<img src="/uploads/2024/10/1728483568095.png" width="477" height="317" />
 
 </div>
 
@@ -49,7 +49,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2023/11/pexels-odonata-wellnesscenter-226166.jpg" width="1800" height="1236" />](/how-to-avoid-scar-tissue-in-relationships)
+[<img src="/uploads/2023/11/pexels-odonata-wellnesscenter-226166.jpg" width="1800" height="1236" />](/how-to-avoid-scar-tissue-in-relationships)
 
 </div>
 
@@ -59,7 +59,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2023/11/man-2562325_1920-1024x683.jpg" width="800" height="534" />](/navigating-the-journey-of-self-management)
+[<img src="/uploads/2023/11/man-2562325_1920-1024x683.jpg" width="800" height="534" />](/navigating-the-journey-of-self-management)
 
 </div>
 
@@ -89,7 +89,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2023/11/meeting-1453895_1920.png" width="1920" height="1394" />](http://humanfirstworks.com/how-to-ensure-failure-manager-edition)
+[<img src="/uploads/2023/11/meeting-1453895_1920.png" width="1920" height="1394" />](http://humanfirstworks.com/how-to-ensure-failure-manager-edition)
 
 </div>
 
@@ -99,7 +99,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/10/Values-7-1024x737.png" width="800" height="576" />](/when-do-vision-mission-and-values-boldly-fail/)
+[<img src="/uploads/2021/10/Values-7-1024x737.png" width="800" height="576" />](/when-do-vision-mission-and-values-boldly-fail/)
 
 </div>
 
@@ -129,7 +129,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/10/Values-5-1024x737.png" width="800" height="576" />](/management-sailing-the-sea-of-context/)
+[<img src="/uploads/2021/10/Values-5-1024x737.png" width="800" height="576" />](/management-sailing-the-sea-of-context/)
 
 </div>
 
@@ -139,7 +139,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/01/10-1024x678.jpeg" width="800" height="530" />](/hiring-a-player-coach-and-avoiding-disappointment/)
+[<img src="/uploads/2022/01/10-1024x678.jpeg" width="800" height="530" />](/hiring-a-player-coach-and-avoiding-disappointment/)
 
 </div>
 
@@ -169,7 +169,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/01/9-1-1024x683.jpeg" width="800" height="534" />](/diversity-and-inclusion-a-recruiting-conversation-sarah-noyes/)
+[<img src="/uploads/2022/01/9-1-1024x683.jpeg" width="800" height="534" />](/diversity-and-inclusion-a-recruiting-conversation-sarah-noyes/)
 
 </div>
 
@@ -179,7 +179,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/02/11-1024x683.jpg" width="800" height="534" />](/team-emotional-intelligence-and-higher-performance-vanessa-druskat/)
+[<img src="/uploads/2022/02/11-1024x683.jpg" width="800" height="534" />](/team-emotional-intelligence-and-higher-performance-vanessa-druskat/)
 
 </div>
 
@@ -209,7 +209,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/02/1-1024x576.jpg" width="800" height="450" />](/leadership-storytelling-the-fine-line-between-motivation-and-manipulation/)
+[<img src="/uploads/2022/02/1-1024x576.jpg" width="800" height="450" />](/leadership-storytelling-the-fine-line-between-motivation-and-manipulation/)
 
 </div>
 
@@ -219,7 +219,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/02/1-1-1024x683.jpg" width="800" height="534" />](/how-to-handle-departures-to-build-team-confidence/)
+[<img src="/uploads/2022/02/1-1-1024x683.jpg" width="800" height="534" />](/how-to-handle-departures-to-build-team-confidence/)
 
 </div>
 
@@ -249,7 +249,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/02/6-1024x683.jpg" width="800" height="534" />](/culture-interviews-why-we-should-focus-on-work-personality/)
+[<img src="/uploads/2022/02/6-1024x683.jpg" width="800" height="534" />](/culture-interviews-why-we-should-focus-on-work-personality/)
 
 </div>
 
@@ -259,7 +259,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/06/Docs-on-table-3-1-1024x576.jpg" width="800" height="450" />](/your-job-descriptions-suck-job-scorecards-are-a-way-to-fix-them/)
+[<img src="/uploads/2022/06/Docs-on-table-3-1-1024x576.jpg" width="800" height="450" />](/your-job-descriptions-suck-job-scorecards-are-a-way-to-fix-them/)
 
 </div>
 
@@ -289,7 +289,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/06/interview-3-1024x576.jpg" width="800" height="450" />](/job-scorecards-an-easy-onboarding-and-development-plan-for-new-hires/)
+[<img src="/uploads/2022/06/interview-3-1024x576.jpg" width="800" height="450" />](/job-scorecards-an-easy-onboarding-and-development-plan-for-new-hires/)
 
 </div>
 
@@ -299,7 +299,7 @@ In addition to our thoughts, we’d also like to give you some practical tips, g
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/hfw-1hfw-4-1024x681.jpg" width="800" height="532" />](/blame-the-losing-dance/)
+[<img src="/uploads/2021/08/hfw-1hfw-4-1024x681.jpg" width="800" height="532" />](/blame-the-losing-dance/)
 
 </div>
 

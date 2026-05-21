@@ -3,7 +3,7 @@ title: "Success Stories"
 url: /success-stories/
 date: 2021-07-01
 draft: false
-hero_image: /wp-content/uploads/2021/08/success-1.png
+hero_image: /uploads/2021/08/success-1.png
 ---
 
 # Success Stories
@@ -137,7 +137,7 @@ CEO – Healthcare Company**
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/07/LOGO-1.png" width="250" height="75" />
+<img src="/uploads/2021/07/LOGO-1.png" width="250" height="75" />
 
 </div>
 

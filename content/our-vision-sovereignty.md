@@ -3,7 +3,7 @@ title: "Our Vision: Sovereignty"
 url: /our-vision-sovereignty/
 date: 2022-12-22
 draft: false
-hero_image: /wp-content/uploads/2022/12/3-scaled.jpg
+hero_image: /uploads/2022/12/3-scaled.jpg
 ---
 
 ### Our Vision

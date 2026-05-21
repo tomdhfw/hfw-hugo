@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -27,7 +27,7 @@ It seems that everyone appreciates the value of feedback. And it doesn’t matte
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/03/Feedbackreferstothesignalingmechanisminlivingsystemsincludingorganizationsbywhichtheydrawuponthecollectiveintelligenceofthewholeemergingfromthespecificlocalknow.png" width="600" height="200" />
+<img src="/uploads/2025/03/Feedbackreferstothesignalingmechanisminlivingsystemsincludingorganizationsbywhichtheydrawuponthecollectiveintelligenceofthewholeemergingfromthespecificlocalknow.png" width="600" height="200" />
 
 </div>
 

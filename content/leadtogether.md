@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -59,7 +59,7 @@ Author of *Reinventing Organizations.*
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/03/BrentLowe_F_3DBook_Sept21.png" width="750" height="750" />
+<img src="/uploads/2024/03/BrentLowe_F_3DBook_Sept21.png" width="750" height="750" />
 
 </div>
 
@@ -130,7 +130,7 @@ Meet The Authors
 <div class="hfw-cell">
 
 <figure>
-<a href="/lead-together-meet-the-authors/"><img src="/wp-content/uploads/2024/03/SusanBasterfieldheadshot.png" width="750" height="750" /></a>
+<a href="/lead-together-meet-the-authors/"><img src="/uploads/2024/03/SusanBasterfieldheadshot.png" width="750" height="750" /></a>
 <figcaption>Susan Basterfield</figcaption>
 </figure>
 
@@ -139,7 +139,7 @@ Meet The Authors
 <div class="hfw-cell">
 
 <figure>
-<a href="/lead-together-meet-the-authors/"><img src="/wp-content/uploads/2024/03/BrentLoweheadshot.png" width="750" height="750" /></a>
+<a href="/lead-together-meet-the-authors/"><img src="/uploads/2024/03/BrentLoweheadshot.png" width="750" height="750" /></a>
 <figcaption>Brent Lowe</figcaption>
 </figure>
 
@@ -148,7 +148,7 @@ Meet The Authors
 <div class="hfw-cell">
 
 <figure>
-<a href="/lead-together-meet-the-authors/"><img src="/wp-content/uploads/2024/03/TravisMarshallheadshot.png" width="750" height="750" /></a>
+<a href="/lead-together-meet-the-authors/"><img src="/uploads/2024/03/TravisMarshallheadshot.png" width="750" height="750" /></a>
 <figcaption>Travis Marsh</figcaption>
 </figure>
 

@@ -3,10 +3,10 @@ title: "The Master's Mark"
 url: /the-masters-mark/
 date: 2025-03-18
 draft: false
-hero_image: /wp-content/uploads/2025/03/08a553a5-0db5-4969-9dac-a74735e6188d.jpg
+hero_image: /uploads/2025/03/08a553a5-0db5-4969-9dac-a74735e6188d.jpg
 ---
 
-[<img src="/wp-content/uploads/2025/03/48e5a8cb-ea33-4f22-833a-a4c312725866.png" width="400" height="162" />](http://Humanfirstworks.com/The-Masters-Mark/)
+[<img src="/uploads/2025/03/48e5a8cb-ea33-4f22-833a-a4c312725866.png" width="400" height="162" />](http://Humanfirstworks.com/The-Masters-Mark/)
 
 **Coaching that helps Founders Scale**
 
@@ -28,7 +28,7 @@ Already experiencing great success? Still finding your way? Completely stuck in 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/03/travis-small.png" width="151" height="150" />
+<img src="/uploads/2025/03/travis-small.png" width="151" height="150" />
 
 **TRAVIS MARSH**  
 Founder
@@ -37,7 +37,7 @@ Founder
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/03/travis-signature.png" width="297" height="158" />
+<img src="/uploads/2025/03/travis-signature.png" width="297" height="158" />
 
 </div>
 
@@ -63,7 +63,7 @@ This book comes out of hundreds of conversations with leaders that I’ve had ar
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/03/Book_web.png" width="383" height="753" />
+<img src="/uploads/2025/03/Book_web.png" width="383" height="753" />
 
 </div>
 
@@ -101,7 +101,7 @@ Good, fast decision making is the lifeblood of any organization. In addition to 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/03/travis-large.png" width="518" height="522" />
+<img src="/uploads/2025/03/travis-large.png" width="518" height="522" />
 
 </div>
 

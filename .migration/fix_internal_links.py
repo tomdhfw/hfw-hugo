@@ -3,14 +3,14 @@
 
 The WP→Hugo migration left a number of links of the form `](/some-slug/)`
 that on the original WordPress site were landing pages redirecting to a
-PDF in /wp-content/uploads/. None of these slugs resolve to a Hugo page,
+PDF in /uploads/. None of these slugs resolve to a Hugo page,
 so they 404. The matching PDFs are usually still in static/.
 
 This script:
   1. Scans content/ for internal page-style links and classifies them
      as resolvable or dangling.
   2. For each dangling slug, looks for the best-matching PDF in
-     static/wp-content/uploads/ by Jaccard token similarity.
+     static/uploads/ by Jaccard token similarity.
   3. Prints a proposal split into confident matches, weak matches
      (below the threshold — review needed), and no-match.
   4. With --apply, rewrites the confident matches in place.
@@ -109,10 +109,10 @@ def main() -> int:
     all_links = collect_links()
     dangling = {s: locs for s, locs in all_links.items() if s not in valid}
 
-    pdfs = sorted(STATIC_DIR.glob("wp-content/uploads/**/*.pdf"))
+    pdfs = sorted(STATIC_DIR.glob("uploads/**/*.pdf"))
 
     print(f"Scanned {len(all_links)} unique internal slugs — {len(dangling)} dangling.", file=sys.stderr)
-    print(f"Indexed {len(pdfs)} PDFs in static/wp-content/uploads/.\n", file=sys.stderr)
+    print(f"Indexed {len(pdfs)} PDFs in static/uploads/.\n", file=sys.stderr)
 
     confident: list[tuple[str, Path, float, list[tuple[Path, int]]]] = []
     weak: list[tuple[str, list[tuple[Path, float]], list[tuple[Path, int]]]] = []

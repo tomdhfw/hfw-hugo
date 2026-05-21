@@ -3,7 +3,7 @@ title: "Resources: White Papers"
 url: /resources/
 date: 2021-05-31
 draft: false
-hero_image: /wp-content/uploads/2021/10/Values-3-1.png
+hero_image: /uploads/2021/10/Values-3-1.png
 ---
 
 # Resources
@@ -18,7 +18,7 @@ At [**Human First Works**](/), we want to offer different guides to help leaders
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/Chartering-a-Team-Blog-1024x683.jpg" width="800" height="534" />](/chartering-a-team/)
+[<img src="/uploads/2021/08/Chartering-a-Team-Blog-1024x683.jpg" width="800" height="534" />](/chartering-a-team/)
 
 </div>
 
@@ -48,7 +48,7 @@ At [**Human First Works**](/), we want to offer different guides to help leaders
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/Facilitating-Guide-Blog-1024x683.jpg" width="800" height="534" />](/facilitating-guide-and-check-in-questions/)
+[<img src="/uploads/2021/08/Facilitating-Guide-Blog-1024x683.jpg" width="800" height="534" />](/facilitating-guide-and-check-in-questions/)
 
 </div>
 
@@ -58,7 +58,7 @@ At [**Human First Works**](/), we want to offer different guides to help leaders
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/Co-Creating-Performance-Metrics-Blog-1024x737.jpg" width="800" height="576" />](/co-creating-performance-metrics/)
+[<img src="/uploads/2021/08/Co-Creating-Performance-Metrics-Blog-1024x737.jpg" width="800" height="576" />](/co-creating-performance-metrics/)
 
 </div>
 
@@ -88,7 +88,7 @@ At [**Human First Works**](/), we want to offer different guides to help leaders
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/07/leon-bzqU01v-G54-unsplash-1024x683.jpg" width="800" height="534" />](/generative-decision-making-and-creating-a-proposal/)
+[<img src="/uploads/2021/07/leon-bzqU01v-G54-unsplash-1024x683.jpg" width="800" height="534" />](/generative-decision-making-and-creating-a-proposal/)
 
 </div>
 
@@ -98,7 +98,7 @@ At [**Human First Works**](/), we want to offer different guides to help leaders
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/10/Values-6-1024x737.png" width="800" height="576" />](/handbooks-and-playbooks-guide/)
+[<img src="/uploads/2021/10/Values-6-1024x737.png" width="800" height="576" />](/handbooks-and-playbooks-guide/)
 
 </div>
 
@@ -128,7 +128,7 @@ At [**Human First Works**](/), we want to offer different guides to help leaders
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/03/10-1-1024x684.jpg" width="800" height="534" alt="The Role Advice Process" />](/the-role-advice-process-helping-individuals-find-their-optimum-role/)
+[<img src="/uploads/2022/03/10-1-1024x684.jpg" width="800" height="534" alt="The Role Advice Process" />](/the-role-advice-process-helping-individuals-find-their-optimum-role/)
 
 </div>
 
@@ -138,7 +138,7 @@ At [**Human First Works**](/), we want to offer different guides to help leaders
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/03/15-1024x683.jpg" width="800" height="534" />](/the-new-joiner-experience-onboarding-essentials/)
+[<img src="/uploads/2022/03/15-1024x683.jpg" width="800" height="534" />](/the-new-joiner-experience-onboarding-essentials/)
 
 </div>
 
@@ -168,7 +168,7 @@ At [**Human First Works**](/), we want to offer different guides to help leaders
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/06/Interview-1024x576.jpg" width="800" height="450" />](/job-scorecards-creating-a-roadmap-for-hiring-success/)
+[<img src="/uploads/2022/06/Interview-1024x576.jpg" width="800" height="450" />](/job-scorecards-creating-a-roadmap-for-hiring-success/)
 
 </div>
 

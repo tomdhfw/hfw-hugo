@@ -3,7 +3,7 @@ title: "Teal"
 url: /teal/
 date: 2024-11-14
 draft: false
-hero_image: /wp-content/uploads/2024/11/65df5a7454d0d4ec83708807_Employees-working-in-a-teal-organization-1.jpg
+hero_image: /uploads/2024/11/65df5a7454d0d4ec83708807_Employees-working-in-a-teal-organization-1.jpg
 ---
 
 # Intro to TEAL ​
@@ -12,7 +12,7 @@ hero_image: /wp-content/uploads/2024/11/65df5a7454d0d4ec83708807_Employees-worki
 
 ## What is Teal?
 
-Laloux’s Teal concept, outlined in his book “[Reinventing Organizations](/wp-content/uploads/2023/08/Reinventing-Organizations-Book-Summary.pdf)“, presents a groundbreaking & radical organizational paradigm. This paradigm emphasizes self-management, wholeness, and evolutionary purpose. (See Three Pillars below)
+Laloux’s Teal concept, outlined in his book “[Reinventing Organizations](/uploads/2023/08/Reinventing-Organizations-Book-Summary.pdf)“, presents a groundbreaking & radical organizational paradigm. This paradigm emphasizes self-management, wholeness, and evolutionary purpose. (See Three Pillars below)
 
 Teal organizations operate on principles vastly different from traditional hierarchical models. They promote a culture where employees are empowered to make decisions autonomously, replacing rigid top-down structures with self-organizing teams. Embracing individual purpose and personal growth, Teal encourages authentic and holistic expressions of self at work, fostering a sense of belonging and fulfillment. Moreover, these organizations focus on an evolutionary purpose that goes beyond profit, aiming to serve the greater good and adapt continuously to changing circumstances, enabling them to be agile and resilient in an ever-evolving world. Laloux’s Teal offers a transformative approach to organizational dynamics, fostering innovation, collaboration, and adaptability.
 
@@ -101,13 +101,13 @@ For a deeper explanation on each of the levels, [check out this video](https://w
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/02/image.png" width="1440" height="1440" />
+<img src="/uploads/2024/02/image.png" width="1440" height="1440" />
 
 </div>
 
 </div>
 
-<a href="/wp-content/uploads/2023/08/Reinventing-Organizations-Book-Summary.pdf" target="_blank">If you want to take a deeper dive into TEAL you can check our "Reinventing Organizations" Summary</a>
+<a href="/uploads/2023/08/Reinventing-Organizations-Book-Summary.pdf" target="_blank">If you want to take a deeper dive into TEAL you can check our "Reinventing Organizations" Summary</a>
 
 ## Examples of Teal Organizations​
 
@@ -173,25 +173,25 @@ Besides its evolutionary purpose, Patagonia incorporates other Teal practices. F
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/02/buurtzorg.png" width="420" height="120" />
+<img src="/uploads/2024/02/buurtzorg.png" width="420" height="120" />
 
 </div>
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/02/favi.png" width="386" height="131" />
+<img src="/uploads/2024/02/favi.png" width="386" height="131" />
 
 </div>
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/02/MorningStarOval-1024x526.png" width="800" height="411" />
+<img src="/uploads/2024/02/MorningStarOval-1024x526.png" width="800" height="411" />
 
 </div>
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/02/patagonia.png" width="300" height="168" />
+<img src="/uploads/2024/02/patagonia.png" width="300" height="168" />
 
 </div>
 
@@ -212,7 +212,7 @@ Besides its evolutionary purpose, Patagonia incorporates other Teal practices. F
 ### Additional Resources
 
 - **[Frederic Laloux shares a more powerful way to introduce teal or self-management in companies](https://www.youtube.com/watch?v=feThU87Hkmw)**
-- How to move from a traditional hierarchy to an adaptable network? Check our **[Team of Teams Summary](/wp-content/uploads/2023/08/Team-of-Teams-Book-Summary.pdf)**
+- How to move from a traditional hierarchy to an adaptable network? Check our **[Team of Teams Summary](/uploads/2023/08/Team-of-Teams-Book-Summary.pdf)**
 - [Insights on Reinventing **Organizations by Frederic Laloux**](https://www.youtube.com/watch?v=gcS04BI2sbk)
 - **[Check our project to map Teal Organizations Around the World](https://thetealteam.com/teal-landscape-landing-page)**
 
@@ -220,7 +220,7 @@ Besides its evolutionary purpose, Patagonia incorporates other Teal practices. F
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/12/priscilla-du-preez-XkKCui44iM0-unsplash-1536x1024.jpg" width="1536" height="1024" />
+<img src="/uploads/2024/12/priscilla-du-preez-XkKCui44iM0-unsplash-1536x1024.jpg" width="1536" height="1024" />
 
 </div>
 
@@ -237,6 +237,6 @@ Besides its evolutionary purpose, Patagonia incorporates other Teal practices. F
 ## Additional Resources
 
 - [**Frederic Laloux shares a more powerful way to introduce teal or self-management in companies**](https://www.youtube.com/watch?v=feThU87Hkmw) 
-- **How to move from a traditional hierarchy to an adaptable network? Check our** [**Team of Teams Summary**](/wp-content/uploads/2023/08/Team-of-Teams-Book-Summary.pdf)
+- **How to move from a traditional hierarchy to an adaptable network? Check our** [**Team of Teams Summary**](/uploads/2023/08/Team-of-Teams-Book-Summary.pdf)
 - [**Insights on Reinventing Organizations by Frederic Laloux**](https://www.youtube.com/watch?v=gcS04BI2sbk)
 - **[Check our project to map Teal Organizations Around the World](https://thetealteam.com/teal-landscape-landing-page)**

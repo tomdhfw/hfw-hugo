@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -33,7 +33,7 @@ Let’s start by defining the term “role” as used in lead together (self-man
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/03/Title-768x768.jpg" width="768" height="768" />
+<img src="/uploads/2025/03/Title-768x768.jpg" width="768" height="768" />
 
 </div>
 

@@ -61,5 +61,5 @@ Job descriptions are so familiar and tell us so little that we just skim them. I
 
 ***But scorecards are helpful beyond job posting. They can facilitate the interview and onboarding process and become a development plan for the newly hired. In these resources, we talk about how to create these documents, leverage them during an interview, and use the information gathered to help people onboard and succeed:***
 
-- [*****Job Scorecards**: How to Create a Roadmap for Hiring Success***](/wp-content/uploads/2022/06/Job-Scorecards-How-to-Create-a-Roadmap-for-Hiring-Success.pdf)
+- [*****Job Scorecards**: How to Create a Roadmap for Hiring Success***](/uploads/2022/06/Job-Scorecards-How-to-Create-a-Roadmap-for-Hiring-Success.pdf)
 - [***Job Scorecards: An Easy Onboarding and Development Plan for New Hires***](/job-scorecards-an-easy-onboarding-and-development-plan-for-new-hires/)

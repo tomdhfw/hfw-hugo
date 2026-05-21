@@ -3,14 +3,14 @@ title: "What We Do"
 url: /what-we-do/
 date: 2021-06-20
 draft: false
-hero_image: /wp-content/uploads/2021/07/cowomen-01-1.png
+hero_image: /uploads/2021/07/cowomen-01-1.png
 ---
 
 <div class="hfw-grid hfw-grid-2 hfw-service">
 
 <div class="hfw-cell hfw-service-img">
 
-<img src="/wp-content/uploads/2021/06/12.jpeg" alt="Two colleagues in conversation" />
+<img src="/uploads/2021/06/12.jpeg" alt="Two colleagues in conversation" />
 
 </div>
 
@@ -50,13 +50,13 @@ We use a proven process to evaluate the reality of your business and identify ga
 
 **The Result**
 
-By leveraging this comprehensive business assessment, [**you will get clarity on where to focus your attention, a fresh perspective on existing options, and a thoughtful process for making the choices that will move your business forward**](/wp-content/uploads/2022/05/HFW-What-to-Expect-With-a-Business-Check-up.pdf).
+By leveraging this comprehensive business assessment, [**you will get clarity on where to focus your attention, a fresh perspective on existing options, and a thoughtful process for making the choices that will move your business forward**](/uploads/2022/05/HFW-What-to-Expect-With-a-Business-Check-up.pdf).
 
 </div>
 
 <div class="hfw-cell hfw-service-img hfw-service-img--tall">
 
-<img src="/wp-content/uploads/2021/06/linkedin-sales-solutions-B_DJO2-K22M-unsplash-683x1024.jpg" alt="A focused conversation across a desk" />
+<img src="/uploads/2021/06/linkedin-sales-solutions-B_DJO2-K22M-unsplash-683x1024.jpg" alt="A focused conversation across a desk" />
 
 </div>
 
@@ -66,7 +66,7 @@ By leveraging this comprehensive business assessment, [**you will get clarity on
 
 <div class="hfw-cell hfw-service-img">
 
-<img src="/wp-content/uploads/2021/06/sigmund-YUuSAJkS3U4-unsplash-1024x737.jpg" alt="A team working through a strategy session" />
+<img src="/uploads/2021/06/sigmund-YUuSAJkS3U4-unsplash-1024x737.jpg" alt="A team working through a strategy session" />
 
 </div>
 
@@ -112,7 +112,7 @@ You and the team will have a clear, actionable, and energizing plan that aligns 
 
 <div class="hfw-cell hfw-service-img">
 
-<img src="/wp-content/uploads/2021/08/Values-Aligned-Strategy-1.jpg" alt="A strategy session in progress" />
+<img src="/uploads/2021/08/Values-Aligned-Strategy-1.jpg" alt="A strategy session in progress" />
 
 </div>
 
@@ -122,7 +122,7 @@ You and the team will have a clear, actionable, and energizing plan that aligns 
 
 <div class="hfw-cell hfw-service-img hfw-service-img--tall">
 
-<img src="/wp-content/uploads/2021/08/Team-Chartering-1-792x1024.jpg" alt="A team chartering session" />
+<img src="/uploads/2021/08/Team-Chartering-1-792x1024.jpg" alt="A team chartering session" />
 
 </div>
 
@@ -177,7 +177,7 @@ Rigid structures waste resources on practices with poor ROI, while no structure 
 
 <div class="hfw-cell hfw-service-img">
 
-<img src="/wp-content/uploads/2021/08/Organizational-Design-1.jpg" alt="A workshop on organizational design" />
+<img src="/uploads/2021/08/Organizational-Design-1.jpg" alt="A workshop on organizational design" />
 
 </div>
 
@@ -187,7 +187,7 @@ Rigid structures waste resources on practices with poor ROI, while no structure 
 
 <div class="hfw-cell hfw-service-img">
 
-<img src="/wp-content/uploads/2021/06/How-We-Help.png" alt="A facilitated team workshop" />
+<img src="/uploads/2021/06/How-We-Help.png" alt="A facilitated team workshop" />
 
 </div>
 

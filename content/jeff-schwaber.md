@@ -3,7 +3,7 @@ title: "Jeff Schwaber"
 url: /jeff-schwaber/
 date: 2021-11-04
 draft: false
-hero_image: /wp-content/uploads/2021/08/Co-Creating-Performance-Metrics-Blog.jpg
+hero_image: /uploads/2021/08/Co-Creating-Performance-Metrics-Blog.jpg
 ---
 
 ## Jeff Schwaber
@@ -12,7 +12,7 @@ hero_image: /wp-content/uploads/2021/08/Co-Creating-Performance-Metrics-Blog.jpg
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/jeff.png" width="600" height="600" />
+<img src="/uploads/2021/08/jeff.png" width="600" height="600" />
 
 </div>
 
@@ -40,7 +40,7 @@ Co-Creator of Human First Works, advisor, and insight finder. Jeff has worked as
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2023/11/meeting-1453895_1920.png" width="1920" height="1394" />](http://humanfirstworks.com/how-to-ensure-failure-manager-edition)
+[<img src="/uploads/2023/11/meeting-1453895_1920.png" width="1920" height="1394" />](http://humanfirstworks.com/how-to-ensure-failure-manager-edition)
 
 </div>
 
@@ -50,7 +50,7 @@ Co-Creator of Human First Works, advisor, and insight finder. Jeff has worked as
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/10/Values-7-1024x737.png" width="800" height="576" />](/when-do-vision-mission-and-values-boldly-fail/)
+[<img src="/uploads/2021/10/Values-7-1024x737.png" width="800" height="576" />](/when-do-vision-mission-and-values-boldly-fail/)
 
 </div>
 
@@ -80,7 +80,7 @@ Co-Creator of Human First Works, advisor, and insight finder. Jeff has worked as
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/10/Values-5-1024x737.png" width="800" height="576" />](/management-sailing-the-sea-of-context/)
+[<img src="/uploads/2021/10/Values-5-1024x737.png" width="800" height="576" />](/management-sailing-the-sea-of-context/)
 
 </div>
 
@@ -90,7 +90,7 @@ Co-Creator of Human First Works, advisor, and insight finder. Jeff has worked as
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/01/10-1024x678.jpeg" width="800" height="530" />](/hiring-a-player-coach-and-avoiding-disappointment/)
+[<img src="/uploads/2022/01/10-1024x678.jpeg" width="800" height="530" />](/hiring-a-player-coach-and-avoiding-disappointment/)
 
 </div>
 
@@ -120,7 +120,7 @@ Co-Creator of Human First Works, advisor, and insight finder. Jeff has worked as
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/02/1-1024x576.jpg" width="800" height="450" />](/leadership-storytelling-the-fine-line-between-motivation-and-manipulation/)
+[<img src="/uploads/2022/02/1-1024x576.jpg" width="800" height="450" />](/leadership-storytelling-the-fine-line-between-motivation-and-manipulation/)
 
 </div>
 
@@ -130,7 +130,7 @@ Co-Creator of Human First Works, advisor, and insight finder. Jeff has worked as
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/02/1-1-1024x683.jpg" width="800" height="534" />](/how-to-handle-departures-to-build-team-confidence/)
+[<img src="/uploads/2022/02/1-1-1024x683.jpg" width="800" height="534" />](/how-to-handle-departures-to-build-team-confidence/)
 
 </div>
 
@@ -160,7 +160,7 @@ Co-Creator of Human First Works, advisor, and insight finder. Jeff has worked as
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/02/6-1024x683.jpg" width="800" height="534" />](/culture-interviews-why-we-should-focus-on-work-personality/)
+[<img src="/uploads/2022/02/6-1024x683.jpg" width="800" height="534" />](/culture-interviews-why-we-should-focus-on-work-personality/)
 
 </div>
 
@@ -170,7 +170,7 @@ Co-Creator of Human First Works, advisor, and insight finder. Jeff has worked as
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/06/Docs-on-table-3-1024x576.jpg" width="800" height="450" />](/your-job-descriptions-suck-job-scorecards-are-a-way-to-fix-them/)
+[<img src="/uploads/2022/06/Docs-on-table-3-1024x576.jpg" width="800" height="450" />](/your-job-descriptions-suck-job-scorecards-are-a-way-to-fix-them/)
 
 </div>
 
@@ -200,7 +200,7 @@ Co-Creator of Human First Works, advisor, and insight finder. Jeff has worked as
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/hfw-1hfw-4-1024x681.jpg" width="800" height="532" />](/blame-the-losing-dance/)
+[<img src="/uploads/2021/08/hfw-1hfw-4-1024x681.jpg" width="800" height="532" />](/blame-the-losing-dance/)
 
 </div>
 

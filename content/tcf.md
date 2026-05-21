@@ -117,7 +117,7 @@ Travis is an author, facilitator, teacher, and coach. He founded the consulting 
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/travis.png" width="600" height="600" />](/travis-marsh/)
+[<img src="/uploads/2021/08/travis.png" width="600" height="600" />](/travis-marsh/)
 
 </div>
 
@@ -135,7 +135,7 @@ Rebecca is a veteran business executive and coach and is currently a principal a
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/rebecca.png" width="600" height="600" />](/rebecca-young)
+[<img src="/uploads/2021/08/rebecca.png" width="600" height="600" />](/rebecca-young)
 
 </div>
 
@@ -153,7 +153,7 @@ Ed is about reinventing masculinity, organizations, and society. And about conne
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2023/08/Ed-Frauenheim.png" width="497" height="500" />](/travis-marsh/)
+[<img src="/uploads/2023/08/Ed-Frauenheim.png" width="497" height="500" />](/travis-marsh/)
 
 </div>
 
@@ -171,7 +171,7 @@ Elizabeth is a certified Emotional Intelligence Coach, communications expert, a
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2023/08/Elizabeth-Solomon.png" width="498" height="494" />](/rebecca-young)
+[<img src="/uploads/2023/08/Elizabeth-Solomon.png" width="498" height="494" />](/rebecca-young)
 
 </div>
 
@@ -189,7 +189,7 @@ Matthew is a marketing and strategic communications professional with more than 
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2023/08/Matthew-Spaur.png" width="499" height="498" />](/travis-marsh/)
+[<img src="/uploads/2023/08/Matthew-Spaur.png" width="499" height="498" />](/travis-marsh/)
 
 </div>
 

@@ -3,7 +3,7 @@ title: "Certified B Corporation"
 url: /certified-b-corp/
 date: 2023-08-25
 draft: false
-hero_image: /wp-content/uploads/2023/08/360_F_519235917_ERt9PX6omN3zeob74QYH7INs9CPO01RS.jpg
+hero_image: /uploads/2023/08/360_F_519235917_ERt9PX6omN3zeob74QYH7INs9CPO01RS.jpg
 ---
 
 # Certified B Corporation
@@ -65,15 +65,15 @@ The customers impact area evaluates a company’s value to its direct customers 
 
  Here’s What We Think About
 
-- Our [Ethical Marketing Policy](/wp-content/uploads/2023/09/Ethical-Marketing-Policy.pdf)
-- Our [Customer Guarantee & Feedback Process](/wp-content/uploads/2023/10/Customer-Guarantee.pdf)
-- [Client Impact](/wp-content/uploads/2023/10/Client-Impact.pdf)
+- Our [Ethical Marketing Policy](/uploads/2023/09/Ethical-Marketing-Policy.pdf)
+- Our [Customer Guarantee & Feedback Process](/uploads/2023/10/Customer-Guarantee.pdf)
+- [Client Impact](/uploads/2023/10/Client-Impact.pdf)
 
 </div>
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2023/09/young-smiling-man-typing-computer-while-browsing-internet-drinking-coffee-bar-1536x1024.jpg" width="1536" height="1024" />
+<img src="/uploads/2023/09/young-smiling-man-typing-computer-while-browsing-internet-drinking-coffee-bar-1536x1024.jpg" width="1536" height="1024" />
 
 </div>
 
@@ -83,7 +83,7 @@ The customers impact area evaluates a company’s value to its direct customers 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2023/08/79681_00_2x.jpg" width="1184" height="789" />
+<img src="/uploads/2023/08/79681_00_2x.jpg" width="1184" height="789" />
 
 </div>
 
@@ -111,15 +111,15 @@ The workers impact area evaluates a company’s contribution to its employees’
 
  Here’s What We Think About
 
-- [Living Wage](/wp-content/uploads/2023/10/Living-Wage.pdf)
-- [Chronically or Structurally Underemployed & Underrepresented Populations](/wp-content/uploads/2023/10/Chronically-or-structurally-underemployed-underrepresented-populations.pdf)
-- [Performance and Improvement at Workforce Development ](/wp-content/uploads/2023/10/Development-Program.pdf)
+- [Living Wage](/uploads/2023/10/Living-Wage.pdf)
+- [Chronically or Structurally Underemployed & Underrepresented Populations](/uploads/2023/10/Chronically-or-structurally-underemployed-underrepresented-populations.pdf)
+- [Performance and Improvement at Workforce Development ](/uploads/2023/10/Development-Program.pdf)
 
 </div>
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2023/09/professional-business-partners-working-laptops-while-standing-against-white-wall-workplace-scaled-e1696027512763-1536x1264.jpg" width="1536" height="1264" />
+<img src="/uploads/2023/09/professional-business-partners-working-laptops-while-standing-against-white-wall-workplace-scaled-e1696027512763-1536x1264.jpg" width="1536" height="1264" />
 
 </div>
 
@@ -129,7 +129,7 @@ The workers impact area evaluates a company’s contribution to its employees’
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2023/08/istockphoto-496261146-612x612-1.jpg" width="612" height="409" />
+<img src="/uploads/2023/08/istockphoto-496261146-612x612-1.jpg" width="612" height="409" />
 
 </div>
 
@@ -141,8 +141,8 @@ The environment impact area evaluates a company’s overall environmental stewar
 
  Here’s What We Think About
 
-- Our [Social And Environmental Objectives](/wp-content/uploads/2023/10/Social-and-Environmental-Objectives.pdf)
-- Our [Home Office Policy](/wp-content/uploads/2023/09/Home-Office-Policy.pdf)
+- Our [Social And Environmental Objectives](/uploads/2023/10/Social-and-Environmental-Objectives.pdf)
+- Our [Home Office Policy](/uploads/2023/09/Home-Office-Policy.pdf)
 
 </div>
 
@@ -158,14 +158,14 @@ The governance impact area evaluates a company’s overall mission, ethics, acco
 
  Here’s What We Think About
 
-- Our [Code of Ethics](/wp-content/uploads/2023/09/Code-of-Ethics.pdf)
-- Our [Financial Transparency & Financial Review](/wp-content/uploads/2023/10/Financials.pdf)
+- Our [Code of Ethics](/uploads/2023/09/Code-of-Ethics.pdf)
+- Our [Financial Transparency & Financial Review](/uploads/2023/10/Financials.pdf)
 
 </div>
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2023/09/workers-looking-monthly-statistics-2048x1367.jpg" width="2048" height="1367" />
+<img src="/uploads/2023/09/workers-looking-monthly-statistics-2048x1367.jpg" width="2048" height="1367" />
 
 </div>
 

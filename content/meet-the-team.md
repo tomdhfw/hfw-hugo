@@ -3,7 +3,7 @@ title: "Meet the Team"
 url: /meet-the-team/
 date: 2021-06-20
 draft: false
-hero_image: /wp-content/uploads/2021/06/m-accelerator-zJYMJIrQYTE-unsplash.jpg
+hero_image: /uploads/2021/06/m-accelerator-zJYMJIrQYTE-unsplash.jpg
 ---
 
 # Meet the Team
@@ -12,7 +12,7 @@ hero_image: /wp-content/uploads/2021/06/m-accelerator-zJYMJIrQYTE-unsplash.jpg
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/06/eloise-ambursley-iRZqkdb8gK8-unsplash.jpg" width="1920" height="1280" />
+<img src="/uploads/2021/06/eloise-ambursley-iRZqkdb8gK8-unsplash.jpg" width="1920" height="1280" />
 
 </div>
 
@@ -56,7 +56,7 @@ We’re business people – we’ve been where you are right now. We’ve succes
 
 <div class="hfw-founder-photo">
 
-[<img src="/wp-content/uploads/2021/08/travis-team-page.png" width="797" height="983" alt="Travis Marsh" />](/travis-marsh/)
+[<img src="/uploads/2021/08/travis-team-page.png" width="797" height="983" alt="Travis Marsh" />](/travis-marsh/)
 
 </div>
 
@@ -90,7 +90,7 @@ We’re business people – we’ve been where you are right now. We’ve succes
 
 <div class="hfw-founder-photo">
 
-[<img src="/wp-content/uploads/2021/08/rebecca-team-page.png" width="797" height="983" alt="Rebecca Young" />](/rebecca-young)
+[<img src="/uploads/2021/08/rebecca-team-page.png" width="797" height="983" alt="Rebecca Young" />](/rebecca-young)
 
 </div>
 
@@ -124,7 +124,7 @@ We’re business people – we’ve been where you are right now. We’ve succes
 
 <div class="hfw-founder-photo">
 
-[<img src="/wp-content/uploads/2021/08/jeff_01-1.png" width="600" height="600" alt="Jeff Schwaber" />](/jeff-schwaber/)
+[<img src="/uploads/2021/08/jeff_01-1.png" width="600" height="600" alt="Jeff Schwaber" />](/jeff-schwaber/)
 
 </div>
 
@@ -145,7 +145,7 @@ We’re business people – we’ve been where you are right now. We’ve succes
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2023/06/Esther_01-e1687198573865.png" width="600" height="600" />
+<img src="/uploads/2023/06/Esther_01-e1687198573865.png" width="600" height="600" />
 Esther Kamau​
 Operations, Researcher, and  
 Content Creator
@@ -154,7 +154,7 @@ Content Creator
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/01/IMG_20240113_181454-e1705189825855-993x1024.png" width="800" height="825" />
+<img src="/uploads/2024/01/IMG_20240113_181454-e1705189825855-993x1024.png" width="800" height="825" />
 Anthony Monasterios​
 Operations, Researcher  
 Data Capturer
@@ -163,7 +163,7 @@ Data Capturer
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/stephanny_01.png" width="600" height="600" />
+<img src="/uploads/2021/08/stephanny_01.png" width="600" height="600" />
 Stephanny Peña
 Researcher, Admin Super Doer, Organizer, and Problem Solver
 
@@ -175,7 +175,7 @@ Researcher, Admin Super Doer, Organizer, and Problem Solver
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/01/IMG_20240113_181020-e1705186309737-817x1024.png" width="800" height="1003" />
+<img src="/uploads/2024/01/IMG_20240113_181020-e1705186309737-817x1024.png" width="800" height="1003" />
 Noralid Díaz
 Sales Representative,  
 Researcher, Dog-Mom
@@ -184,7 +184,7 @@ Researcher, Dog-Mom
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/01/sara-team-square.png" width="438" height="438" alt="Sara Gamboa" />
+<img src="/uploads/2025/01/sara-team-square.png" width="438" height="438" alt="Sara Gamboa" />
 Sara Gamboa
 Operations, Researcher, and  
 Content Creator
@@ -193,7 +193,7 @@ Content Creator
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2023/06/Iskael_01-e1687197038167.png" width="600" height="600" />
+<img src="/uploads/2023/06/Iskael_01-e1687197038167.png" width="600" height="600" />
 Iskael Meza
 Data Capturer, Content and  
 Website Editor

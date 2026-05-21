@@ -3,7 +3,7 @@ title: "Home"
 url: /home/
 date: 2021-05-30
 draft: false
-hero_image: /wp-content/uploads/2022/09/Website-Images-01.png
+hero_image: /uploads/2022/09/Website-Images-01.png
 ---
 
 # Helping Leaders
@@ -44,7 +44,7 @@ We pull from a wide range of established and emerging tools and practices that e
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/06/h-banner-1-933x1024.png" width="800" height="878" />
+<img src="/uploads/2021/06/h-banner-1-933x1024.png" width="800" height="878" />
 
 </div>
 
@@ -54,7 +54,7 @@ We pull from a wide range of established and emerging tools and practices that e
 
 <div class="hfw-cell">
 
-![doing-good-banner](/wp-content/uploads/elementor/thumbs/doing-good-banner-qzs2zjsugbhv66l2eflvk2gy52z1xhdz8ik4wqioik.png "doing-good-banner")
+![doing-good-banner](/uploads/elementor/thumbs/doing-good-banner-qzs2zjsugbhv66l2eflvk2gy52z1xhdz8ik4wqioik.png "doing-good-banner")
 
 </div>
 
@@ -62,27 +62,27 @@ We pull from a wide range of established and emerging tools and practices that e
 
 ## [Our RAISE philosophy invests in:](/raise/)
 
-<img src="/wp-content/uploads/2021/08/Communicate-Icon.png" width="1000" height="1000" />
+<img src="/uploads/2021/08/Communicate-Icon.png" width="1000" height="1000" />
 
 ### Resilient Leadership
 
 Great leadership is marked by acceptance of change, a thirst for tackling challenges, and a deep focus on the effectiveness of people.
-<img src="/wp-content/uploads/2021/08/Build-Icon.png" width="1000" height="1000" />
+<img src="/uploads/2021/08/Build-Icon.png" width="1000" height="1000" />
 
 ### Amplifying Individuals
 
 Great leaders and environments collaborate to bring out people’s best and help them grow into far more than they realized they could be.
-<img src="/wp-content/uploads/2021/08/Model-Icon.png" width="800" height="800" />
+<img src="/uploads/2021/08/Model-Icon.png" width="800" height="800" />
 
 ### Investing in Teams
 
 We need to build teams on a foundation of trust, accountability, and decision-making guidelines. Then give them the autonomy to do great things.
-<img src="/wp-content/uploads/2021/08/Establish-Icon.png" width="800" height="800" />
+<img src="/uploads/2021/08/Establish-Icon.png" width="800" height="800" />
 
 ### Striving for Greatness
 
 When staff feel empowered and understand their part in meeting a goal that is bigger than themselves, they are inspired to do their best.
-<img src="/wp-content/uploads/2021/08/Shift-Icon.png" width="800" height="800" />
+<img src="/uploads/2021/08/Shift-Icon.png" width="800" height="800" />
 
 ### Evolving Rapidly
 
@@ -100,7 +100,7 @@ We help purpose-driven leaders build better companies that can fully serve their
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/07/Support-Leaders_-Growth-Icon-1.png" width="800" height="704" />
+<img src="/uploads/2021/07/Support-Leaders_-Growth-Icon-1.png" width="800" height="704" />
 
 #### Support Leaders’ Growth
 
@@ -110,7 +110,7 @@ We work with leaders who understand what matters most and what they are here to 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/07/Team-Design-Icon.png" width="800" height="704" />
+<img src="/uploads/2021/07/Team-Design-Icon.png" width="800" height="704" />
 
 #### Team Design
 
@@ -120,7 +120,7 @@ We subscribe to the brilliant research of Ruth Wageman and Richard Hackman (Harv
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/07/Organizational-Design-ICon.png" width="800" height="624" />
+<img src="/uploads/2021/07/Organizational-Design-ICon.png" width="800" height="624" />
 
 #### Organizational Design
 
@@ -134,7 +134,7 @@ We bring the future of work into the present through a practical and minimalist 
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/Founder-Coaching-Icon.png" width="800" height="800" />](/what-we-do/#founder-coaching)
+[<img src="/uploads/2021/08/Founder-Coaching-Icon.png" width="800" height="800" />](/what-we-do/#founder-coaching)
 
 #### [Founder Coaching](/what-we-do/#founder-coaching)
 
@@ -144,7 +144,7 @@ We bring the future of work into the present through a practical and minimalist 
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/Business-Assessment-Icon.png" width="800" height="800" />](/what-we-do/#business-assessment)
+[<img src="/uploads/2021/08/Business-Assessment-Icon.png" width="800" height="800" />](/what-we-do/#business-assessment)
 
 #### [Business Assessment](/what-we-do/#business-assessment)
 
@@ -154,7 +154,7 @@ We bring the future of work into the present through a practical and minimalist 
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/Sales-Acceleration-Icon.png" width="800" height="800" />](/what-we-do/#sales-acceleration)
+[<img src="/uploads/2021/08/Sales-Acceleration-Icon.png" width="800" height="800" />](/what-we-do/#sales-acceleration)
 
 #### [Sales Acceleration](/what-we-do/#sales-acceleration)
 
@@ -168,7 +168,7 @@ We bring the future of work into the present through a practical and minimalist 
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/Values-Aligned-Strategy-Icon.png" width="800" height="800" />](/what-we-do/#values-aligned-strategy)
+[<img src="/uploads/2021/08/Values-Aligned-Strategy-Icon.png" width="800" height="800" />](/what-we-do/#values-aligned-strategy)
 
 #### [Values Aligned Strategy](/what-we-do/#values-aligned-strategy)
 
@@ -178,7 +178,7 @@ We bring the future of work into the present through a practical and minimalist 
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/Team-Chartering-Icon.png" width="800" height="800" />](/what-we-do/#team-chartering)
+[<img src="/uploads/2021/08/Team-Chartering-Icon.png" width="800" height="800" />](/what-we-do/#team-chartering)
 
 #### [Team Chartering](/what-we-do/#team-chartering)
 
@@ -188,7 +188,7 @@ We bring the future of work into the present through a practical and minimalist 
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/Organizational-Design-Icon.png" width="800" height="800" />](/what-we-do/#organizational-design)
+[<img src="/uploads/2021/08/Organizational-Design-Icon.png" width="800" height="800" />](/what-we-do/#organizational-design)
 
 #### [Organizational Design](/what-we-do/#organizational-design)
 
@@ -202,7 +202,7 @@ We bring the future of work into the present through a practical and minimalist 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/05/service1.png" width="140" height="140" />
+<img src="/uploads/2021/05/service1.png" width="140" height="140" />
 
 ### Creative
 
@@ -210,7 +210,7 @@ We bring the future of work into the present through a practical and minimalist 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/05/service2.png" width="140" height="140" />
+<img src="/uploads/2021/05/service2.png" width="140" height="140" />
 
 ### Content
 
@@ -218,7 +218,7 @@ We bring the future of work into the present through a practical and minimalist 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/05/service3.png" width="140" height="140" />
+<img src="/uploads/2021/05/service3.png" width="140" height="140" />
 
 ### Technology
 
@@ -230,7 +230,7 @@ We bring the future of work into the present through a practical and minimalist 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2023/08/BCorp-image-post.webp" width="1240" height="450" />
+<img src="/uploads/2023/08/BCorp-image-post.webp" width="1240" height="450" />
 
 </div>
 
@@ -260,7 +260,7 @@ Discover what B-Corps are all about, explore our documents filled with B-Corp th
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/travis.png" width="600" height="600" />](/travis-marsh/)
+[<img src="/uploads/2021/08/travis.png" width="600" height="600" />](/travis-marsh/)
 [Travis Marsh](/travis-marsh/)
 [Co-Founder, Author, Positive Force, and Application Advocate](/travis-marsh/)
 
@@ -268,7 +268,7 @@ Discover what B-Corps are all about, explore our documents filled with B-Corp th
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/rebecca.png" width="600" height="600" />](/rebecca-young)
+[<img src="/uploads/2021/08/rebecca.png" width="600" height="600" />](/rebecca-young)
 [Rebecca Young](/rebecca-young)
 [Co-Founder, Builder, Advocate and Optimist](/rebecca-young)
 
@@ -280,7 +280,7 @@ Discover what B-Corps are all about, explore our documents filled with B-Corp th
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/08/jeff.png" width="600" height="600" />](/jeff-schwaber/)
+[<img src="/uploads/2021/08/jeff.png" width="600" height="600" />](/jeff-schwaber/)
 [Jeff Schwaber](/jeff-schwaber/)
 [Co-Creator, Advisor, and  
 Insight Finder](/jeff-schwaber/)
@@ -289,7 +289,7 @@ Insight Finder](/jeff-schwaber/)
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/maggy.png" width="600" height="600" />
+<img src="/uploads/2021/08/maggy.png" width="600" height="600" />
 [Margaret ‘Maggy’ Wanjiru](/manuel-perez-gomez/)
 Organizer, Bookkeeper, and  
 New Mom
@@ -298,7 +298,7 @@ New Mom
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2023/06/esther_00.png" width="720" height="720" />
+<img src="/uploads/2023/06/esther_00.png" width="720" height="720" />
 Esther Kamau
 Operations, Researcher, and  
 Content Creator
@@ -311,7 +311,7 @@ Content Creator
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/stephanny.png" width="600" height="600" />
+<img src="/uploads/2021/08/stephanny.png" width="600" height="600" />
 Stephanny Pena
 Researcher, Admin Super Doer, Organizer, and Problem Solver
 
@@ -319,7 +319,7 @@ Researcher, Admin Super Doer, Organizer, and Problem Solver
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/01/IMG_20240113_180507-e1705190301261-898x1024.png" width="800" height="912" />
+<img src="/uploads/2024/01/IMG_20240113_180507-e1705190301261-898x1024.png" width="800" height="912" />
 Noralid Díaz
 Sales Representative,  
 Researcher, Dog-Mom
@@ -328,7 +328,7 @@ Researcher, Dog-Mom
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/01/849634961-IMG-20240304-WA01411-1-e1736216555160.jpg" width="2318" height="1790" />
+<img src="/uploads/2025/01/849634961-IMG-20240304-WA01411-1-e1736216555160.jpg" width="2318" height="1790" />
 Sara Gamboa
 Operations, Researcher, and  
 Content Creator
@@ -341,7 +341,7 @@ Content Creator
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2023/04/Iskael_000.png" width="696" height="694" />
+<img src="/uploads/2023/04/Iskael_000.png" width="696" height="694" />
 Iskael Meza
 Data Capturer, Content and  
 Website Editor
@@ -350,7 +350,7 @@ Website Editor
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/01/IMG_20231113_150807-scaled-e1705190616960-909x1024.jpg" width="800" height="901" />
+<img src="/uploads/2024/01/IMG_20231113_150807-scaled-e1705190616960-909x1024.jpg" width="800" height="901" />
 Anthony Monasterios
 Operations, Researcher  
 Data Capturer
@@ -359,7 +359,7 @@ Data Capturer
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/07/team24-1.png" width="520" height="560" />](/job-posting/)
+[<img src="/uploads/2021/07/team24-1.png" width="520" height="560" />](/job-posting/)
 This could be you!
 Contact to Inquire  
   
@@ -372,7 +372,7 @@ Contact to Inquire
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/07/Outline-1.png" width="140" height="140" />
+<img src="/uploads/2021/07/Outline-1.png" width="140" height="140" />
 Years of collective experience
 0
 +
@@ -381,7 +381,7 @@ Years of collective experience
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/07/3e455b.png" width="140" height="140" />
+<img src="/uploads/2021/07/3e455b.png" width="140" height="140" />
 Projects successfully handled
 0
 +
@@ -390,7 +390,7 @@ Projects successfully handled
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/07/Outline-1.png" width="140" height="140" />
+<img src="/uploads/2021/07/Outline-1.png" width="140" height="140" />
 People positively impacted
 0
 +

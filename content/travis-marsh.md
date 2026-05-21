@@ -3,7 +3,7 @@ title: "Travis Marsh"
 url: /travis-marsh/
 date: 2022-02-18
 draft: false
-hero_image: /wp-content/uploads/2021/08/Co-Creating-Performance-Metrics-Blog.jpg
+hero_image: /uploads/2021/08/Co-Creating-Performance-Metrics-Blog.jpg
 ---
 
 ## Travis Marsh
@@ -12,7 +12,7 @@ hero_image: /wp-content/uploads/2021/08/Co-Creating-Performance-Metrics-Blog.jpg
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/08/travis.png" width="600" height="600" />
+<img src="/uploads/2021/08/travis.png" width="600" height="600" />
 
 </div>
 
@@ -40,7 +40,7 @@ Travis is an author, facilitator, teacher, and coach focusing on challenging int
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2023/11/man-2562325_1920-1024x683.jpg" width="800" height="534" />](/navigating-the-journey-of-self-management)
+[<img src="/uploads/2023/11/man-2562325_1920-1024x683.jpg" width="800" height="534" />](/navigating-the-journey-of-self-management)
 
 </div>
 
@@ -50,7 +50,7 @@ Travis is an author, facilitator, teacher, and coach focusing on challenging int
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2021/10/Values-7-1024x737.png" width="800" height="576" />](/when-do-vision-mission-and-values-boldly-fail/)
+[<img src="/uploads/2021/10/Values-7-1024x737.png" width="800" height="576" />](/when-do-vision-mission-and-values-boldly-fail/)
 
 </div>
 
@@ -80,7 +80,7 @@ Travis is an author, facilitator, teacher, and coach focusing on challenging int
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2022/01/9-1-1024x683.jpeg" width="800" height="534" />](/diversity-and-inclusion-a-recruiting-conversation-sarah-noyes/)
+[<img src="/uploads/2022/01/9-1-1024x683.jpeg" width="800" height="534" />](/diversity-and-inclusion-a-recruiting-conversation-sarah-noyes/)
 
 </div>
 

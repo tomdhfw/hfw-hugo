@@ -3,7 +3,7 @@ title: "Our Methodology"
 url: /our-methodology/
 date: 2021-06-20
 draft: false
-hero_image: /wp-content/uploads/2021/06/thestandingdesk-com-r-06nwNK3JM-unsplash.jpg
+hero_image: /uploads/2021/06/thestandingdesk-com-r-06nwNK3JM-unsplash.jpg
 ---
 
 # Our
@@ -14,7 +14,7 @@ hero_image: /wp-content/uploads/2021/06/thestandingdesk-com-r-06nwNK3JM-unsplash
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/06/brooke-cagle-uHVRvDr7pg-unsplash.jpg" width="1920" height="1280" />
+<img src="/uploads/2021/06/brooke-cagle-uHVRvDr7pg-unsplash.jpg" width="1920" height="1280" />
 
 </div>
 
@@ -59,7 +59,7 @@ We commit to:
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/06/gemma-chua-tran-jNVgCpQ0LhQ-unsplash-1024x1024.jpg" width="800" height="800" />
+<img src="/uploads/2021/06/gemma-chua-tran-jNVgCpQ0LhQ-unsplash-1024x1024.jpg" width="800" height="800" />
 
 </div>
 

@@ -3,7 +3,7 @@ title: "Our Mission"
 url: /our-mission/
 date: 2022-05-11
 draft: false
-hero_image: /wp-content/uploads/2022/05/12-2-scaled.jpg
+hero_image: /uploads/2022/05/12-2-scaled.jpg
 ---
 
 ### Our Mission

@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -25,7 +25,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/1.png" width="500" height="500" />](/leadtogether-blog-team-emotional-intelligence-and-higher-performance-vanessa-druskat/)
+[<img src="/uploads/2025/02/1.png" width="500" height="500" />](/leadtogether-blog-team-emotional-intelligence-and-higher-performance-vanessa-druskat/)
 
 #### **[Vanessa Druskat’s Team Emotional Intelligence Model: A Guide to Team Connection and Higher Performance](/team-emotional-intelligence-and-higher-performance-vanessa-druskat/)**
 
@@ -37,7 +37,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/2.jpg" width="750" height="500" />](/leadtogether-blog-diversity-and-inclusion-applying-social-justice-lens-to-recruitment/)
+[<img src="/uploads/2025/02/2.jpg" width="750" height="500" />](/leadtogether-blog-diversity-and-inclusion-applying-social-justice-lens-to-recruitment/)
 
 #### **[Applying a Social Justice Lens and Limiting Bias: A Recruiting Conversation with Sarah Noyes](/leadtogether-blog-diversity-and-inclusion-applying-social-justice-lens-to-recruitment/)**
 
@@ -49,7 +49,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/3.png" width="500" height="500" />](/leadtogether-blog-role-advice-process-and-exiting-colleagues/)
+[<img src="/uploads/2025/02/3.png" width="500" height="500" />](/leadtogether-blog-role-advice-process-and-exiting-colleagues/)
 
 #### **[Role Advice Process (RAP): Helping People Find Their Place in the Organization](/leadtogether-blog-role-advice-process-and-exiting-colleagues/)**
 
@@ -65,7 +65,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/4.jpg" width="300" height="300" />](/leadtogether-blog-overcoming-personal-resistance-and-developing-curiosity/#)
+[<img src="/uploads/2025/02/4.jpg" width="300" height="300" />](/leadtogether-blog-overcoming-personal-resistance-and-developing-curiosity/#)
 
 #### **[Overcoming Personal Resistance and Developing Curiosity](/leadtogether-blog-overcoming-personal-resistance-and-developing-curiosity/#)**
 
@@ -77,7 +77,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/5.jpg" width="300" height="300" />](/leadtogether-blog-acknowledging-and-transforming-power-paradigms-in-organizations/)
+[<img src="/uploads/2025/02/5.jpg" width="300" height="300" />](/leadtogether-blog-acknowledging-and-transforming-power-paradigms-in-organizations/)
 
 #### **[Acknowledging and Transforming Power Paradigms in Organizations](/leadtogether-blog-acknowledging-and-transforming-power-paradigms-in-organizations/)**
 
@@ -89,7 +89,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/6.jpg" width="300" height="300" />](/leadtogether-blog-adopting-a-values-based-approach-to-legal-agreements/)
+[<img src="/uploads/2025/02/6.jpg" width="300" height="300" />](/leadtogether-blog-adopting-a-values-based-approach-to-legal-agreements/)
 
 #### **[Adopting a Values-Based Approach to Legal Agreements](/leadtogether-blog-adopting-a-values-based-approach-to-legal-agreements/)**
 
@@ -105,7 +105,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/7.jpg" width="300" height="300" />](/leadtogether-blog-using-conscious-language-to-build-safe-spaces/)
+[<img src="/uploads/2025/02/7.jpg" width="300" height="300" />](/leadtogether-blog-using-conscious-language-to-build-safe-spaces/)
 
 #### **[Using Conscious Language to Build Safe Spaces](/leadtogether-blog-using-conscious-language-to-build-safe-spaces/)**
 
@@ -117,7 +117,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/8.jpg" width="300" height="300" />](/leadtogether-blog-holacracy-wont-work-unless-we-make-it-human/)
+[<img src="/uploads/2025/02/8.jpg" width="300" height="300" />](/leadtogether-blog-holacracy-wont-work-unless-we-make-it-human/)
 
 #### **[Holacracy Won’t Work (Unless We Make It Human)](/leadtogether-blog-holacracy-wont-work-unless-we-make-it-human/)**
 
@@ -129,7 +129,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/9.jpg" width="300" height="300" />](/leadtogether-blog-diversity-and-inclusion-as-a-source-of-innovation-and-fresh-perspectives/)
+[<img src="/uploads/2025/02/9.jpg" width="300" height="300" />](/leadtogether-blog-diversity-and-inclusion-as-a-source-of-innovation-and-fresh-perspectives/)
 
 #### **[Diversity and Inclusion as a Source of Innovation and Fresh Perspectives](/leadtogether-blog-diversity-and-inclusion-as-a-source-of-innovation-and-fresh-perspectives/)**
 
@@ -145,7 +145,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/10.jpg" width="500" height="500" />](/leadtogether-blog-leadership-redefined-embracing-emerging-paradigms-and-re-examining-what-it-means-to-lead/)
+[<img src="/uploads/2025/02/10.jpg" width="500" height="500" />](/leadtogether-blog-leadership-redefined-embracing-emerging-paradigms-and-re-examining-what-it-means-to-lead/)
 
 #### **[Leadership Redefined: Embracing Emerging Paradigms and Re-examining What It Means To Lead](/leadtogether-blog-leadership-redefined-embracing-emerging-paradigms-and-re-examining-what-it-means-to-lead/)**
 
@@ -157,7 +157,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/11.jpg" width="500" height="500" />](/leadtogether-blog-how-self-managing-organizations-could-approach-exiting-colleagues/)
+[<img src="/uploads/2025/02/11.jpg" width="500" height="500" />](/leadtogether-blog-how-self-managing-organizations-could-approach-exiting-colleagues/)
 
 #### **[How Self-Managing Organizations Could Approach Exiting Colleagues](/leadtogether-blog-how-self-managing-organizations-could-approach-exiting-colleagues/)**
 
@@ -169,7 +169,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/12.jpg" width="500" height="500" />](/leadtogether-blog-how-self-managing-organizations-adopt-a-bold-approach-to-strategy/)
+[<img src="/uploads/2025/02/12.jpg" width="500" height="500" />](/leadtogether-blog-how-self-managing-organizations-adopt-a-bold-approach-to-strategy/)
 
 #### **[How Self-Managing Organizations Adopt a Bold Approach to Strategy](/leadtogether-blog-how-self-managing-organizations-adopt-a-bold-approach-to-strategy/)**
 
@@ -185,7 +185,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/13.jpg" width="500" height="500" />](/leadtogether-blogs-the-hidden-power-of-rituals-and-rhythms/)
+[<img src="/uploads/2025/02/13.jpg" width="500" height="500" />](/leadtogether-blogs-the-hidden-power-of-rituals-and-rhythms/)
 
 #### **[The Hidden Power of Rituals and Rhythms](/leadtogether-blogs-the-hidden-power-of-rituals-and-rhythms/)**
 
@@ -197,7 +197,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/14.jpg" width="500" height="500" />](/leadtogether-onboarding/)
+[<img src="/uploads/2025/02/14.jpg" width="500" height="500" />](/leadtogether-onboarding/)
 
 #### **[Using Co-Creation to Craft a Positive New Joiner Experience](/leadtogether-onboarding/)**
 
@@ -209,7 +209,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/15.png" width="500" height="500" />](/leadtogether-blog-5-ideas-that-challenge-the-traditional-recruiting-process/)
+[<img src="/uploads/2025/02/15.png" width="500" height="500" />](/leadtogether-blog-5-ideas-that-challenge-the-traditional-recruiting-process/)
 
 #### **[5 Ideas That Challenge the Traditional Recruiting Process](/leadtogether-blog-5-ideas-that-challenge-the-traditional-recruiting-process/)**
 
@@ -225,7 +225,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/16.jpg" width="500" height="500" />](/leadtogether-blog-want-to-build-a-culture-of-accountability-you-need-this-first/)
+[<img src="/uploads/2025/02/16.jpg" width="500" height="500" />](/leadtogether-blog-want-to-build-a-culture-of-accountability-you-need-this-first/)
 
 #### **[Want to Build a Culture of Accountability? You Need This First](/leadtogether-blog-want-to-build-a-culture-of-accountability-you-need-this-first/)**
 
@@ -237,7 +237,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/17.jpg" width="500" height="500" />](/leadtogether-blog-turning-training-into-personal-development/)
+[<img src="/uploads/2025/02/17.jpg" width="500" height="500" />](/leadtogether-blog-turning-training-into-personal-development/)
 
 #### **[Turning Training Into Personal Development](/leadtogether-blog-turning-training-into-personal-development/)**
 
@@ -249,7 +249,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/18.jpg" width="500" height="500" />](/leadtogether-blog-liberating-meetings/)
+[<img src="/uploads/2025/02/18.jpg" width="500" height="500" />](/leadtogether-blog-liberating-meetings/)
 
 #### **[Liberating Meetings](/leadtogether-blog-liberating-meetings/)**
 
@@ -265,7 +265,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/19.jpg" width="500" height="500" />](/leadtogether-blog-path-to-resolving-tension/)
+[<img src="/uploads/2025/02/19.jpg" width="500" height="500" />](/leadtogether-blog-path-to-resolving-tension/)
 
 #### **[The Path to Resolving Tension](/lead-together-blog-path-to-resolving-tension/)**
 
@@ -277,7 +277,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/20.jpg" width="750" height="500" />](/leadtogether-blog-creating-a-culture-of-feedback/)
+[<img src="/uploads/2025/02/20.jpg" width="750" height="500" />](/leadtogether-blog-creating-a-culture-of-feedback/)
 
 #### **[How to Build a Culture of Giving (And Receiving) Feedback](/leadtogether-blog-creating-a-culture-of-feedback/)**
 

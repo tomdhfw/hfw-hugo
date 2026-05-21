@@ -9,7 +9,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
+[<img src="/uploads/2024/03/LeadTogetherLogoblack.png" width="800" height="751" />](/LeadTogether)
 
 </div>
 
@@ -25,7 +25,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/21.jpg" width="750" height="500" />](/leadtogether-blog-decision-making/)
+[<img src="/uploads/2025/02/21.jpg" width="750" height="500" />](/leadtogether-blog-decision-making/)
 
 #### **[Decision Making](/lead-together-blog-decision-making/)**
 
@@ -37,7 +37,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/22.jpg" width="750" height="503" />](/leadtogether-blog-roles-vs-job-descriptions-whats-the-diff/)
+[<img src="/uploads/2025/02/22.jpg" width="750" height="503" />](/leadtogether-blog-roles-vs-job-descriptions-whats-the-diff/)
 
 #### **[Roles vs. Job Descriptions, What’s the Diff?](/leadtogether-blog-roles-vs-job-descriptions-whats-the-diff/)**
 
@@ -51,7 +51,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/23.jpg" width="750" height="500" />](/leadtogether-blog-accountability-as-a-team/)
+[<img src="/uploads/2025/02/23.jpg" width="750" height="500" />](/leadtogether-blog-accountability-as-a-team/)
 
 #### **[Accountability as a Team](/leadtogether-blog-roles-vs-job-descriptions-whats-the-diff/)**
 
@@ -67,7 +67,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/24.jpg" width="750" height="563" />](/leadtogether-blog-radical-responsibility-is-truly-a-team-sport/)
+[<img src="/uploads/2025/02/24.jpg" width="750" height="563" />](/leadtogether-blog-radical-responsibility-is-truly-a-team-sport/)
 
 #### **[Radical Responsibility Is Truly a Team Sport](/leadtogether-blog-radical-responsibility-is-truly-a-team-sport/)**
 
@@ -79,7 +79,7 @@ draft: false
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2025/02/25.jpg" width="500" height="749" />
+<img src="/uploads/2025/02/25.jpg" width="500" height="749" />
 
 #### **[Use These 10 Phrases to Strengthen Your Team’s Culture & Performance](/leadtogether-blog-use-these-10-phrases-to-strengthen-your-teams-culture-amp-performance/)**
 
@@ -91,7 +91,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/26.jpg" width="750" height="525" />](/leadtogether-blog-the-reality-of-values-vs-the-fantasy-of-aspirations/)
+[<img src="/uploads/2025/02/26.jpg" width="750" height="525" />](/leadtogether-blog-the-reality-of-values-vs-the-fantasy-of-aspirations/)
 
 #### **[The Reality of Values vs. The Fantasy of Aspirations](/leadtogether-blog-the-reality-of-values-vs-the-fantasy-of-aspirations/)**
 
@@ -107,7 +107,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/27.jpg" width="750" height="500" />](/leadtogether-blog-the-evolutionary-nature-of-purpose/)
+[<img src="/uploads/2025/02/27.jpg" width="750" height="500" />](/leadtogether-blog-the-evolutionary-nature-of-purpose/)
 
 #### **[The Evolutionary Nature of Purpose](/leadtogether-blog-the-evolutionary-nature-of-purpose/)**
 
@@ -119,7 +119,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/28.jpg" width="720" height="500" />](/leadtogether-blog-preparing-for-resistance-on-the-lead-together-journey/)
+[<img src="/uploads/2025/02/28.jpg" width="720" height="500" />](/leadtogether-blog-preparing-for-resistance-on-the-lead-together-journey/)
 
 #### **[Preparing for Resistance on the Lead Together Journey](/leadtogether-blog-preparing-for-resistance-on-the-lead-together-journey/)**
 
@@ -131,7 +131,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/29.jpg" width="750" height="563" />](/leadtogether-blog-how-were-trapped-by-our-vocabulary-and-what-to-do-about-it/)
+[<img src="/uploads/2025/02/29.jpg" width="750" height="563" />](/leadtogether-blog-how-were-trapped-by-our-vocabulary-and-what-to-do-about-it/)
 
 #### **[How We’re Trapped by Our Vocabulary and What to Do About It](/leadtogether-blog-how-were-trapped-by-our-vocabulary-and-what-to-do-about-it/)**
 
@@ -147,7 +147,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/30.jpg" width="600" height="400" />](/leadtogether-blog-creating-lasting-organizational-change-that-deals-with-both-shallow-and-deep-challenges/)
+[<img src="/uploads/2025/02/30.jpg" width="600" height="400" />](/leadtogether-blog-creating-lasting-organizational-change-that-deals-with-both-shallow-and-deep-challenges/)
 
 #### **[Creating Lasting Organizational Change That Deals With Both Shallow and Deep Challenges](https://susan-basterfield-769n.squarespace.com/news/overcoming-personal-resistance-and-developing-curiosity)**
 
@@ -159,7 +159,7 @@ draft: false
 
 <div class="hfw-cell">
 
-[<img src="/wp-content/uploads/2025/02/31.jpg" width="640" height="427" />](/leadtogether-blog-expressions-of-power-and-their-impact/)
+[<img src="/uploads/2025/02/31.jpg" width="640" height="427" />](/leadtogether-blog-expressions-of-power-and-their-impact/)
 
 #### **[Expressions of Power and Their Impact](/leadtogether-blog-expressions-of-power-and-their-impact/)**
 

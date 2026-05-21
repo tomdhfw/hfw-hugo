@@ -3,7 +3,7 @@ title: "Values"
 url: /our-values/
 date: 2024-11-05
 draft: false
-hero_image: /wp-content/uploads/2024/11/people-2569234_1920.jpg
+hero_image: /uploads/2024/11/people-2569234_1920.jpg
 ---
 
 # Values
@@ -16,7 +16,7 @@ hero_image: /wp-content/uploads/2024/11/people-2569234_1920.jpg
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/adults-1853483_1920.jpg" width="1920" height="1078" />
+<img src="/uploads/2024/11/adults-1853483_1920.jpg" width="1920" height="1078" />
 
 </div>
 
@@ -52,7 +52,7 @@ In our team, we seek and give feedback to improve our impact in our jobs. We asp
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/meeting-2284501_1920.jpg" width="1920" height="1200" />
+<img src="/uploads/2024/11/meeting-2284501_1920.jpg" width="1920" height="1200" />
 
 </div>
 
@@ -68,7 +68,7 @@ In our team, we seek and give feedback to improve our impact in our jobs. We asp
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/startup-593341_1920.jpg" width="1920" height="1280" />
+<img src="/uploads/2024/11/startup-593341_1920.jpg" width="1920" height="1280" />
 
 </div>
 
@@ -78,7 +78,7 @@ In our team, we seek and give feedback to improve our impact in our jobs. We asp
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/entrepreneur-593362_1920.jpg" width="1920" height="1272" />
+<img src="/uploads/2024/11/entrepreneur-593362_1920.jpg" width="1920" height="1272" />
 
 </div>
 
@@ -108,7 +108,7 @@ In our team, we seek and give feedback to improve our impact in our jobs. We asp
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/engineer-4941336_1920.jpg" width="1920" height="1281" />
+<img src="/uploads/2024/11/engineer-4941336_1920.jpg" width="1920" height="1281" />
 
 </div>
 
@@ -130,7 +130,7 @@ In our team, we seek and give feedback to improve our impact in our jobs. We asp
 
 ##### What is it?
 
-Our purpose is [Collective Willing Interdependence](/wp-content/uploads/2023/04/Vision-Mission.pdf), which to us means working with autonomy, trust, creativity, respect, passion, and a shared purpose. This translates to our default to working out loud so we can fill each other’s knowledge gaps, while supporting each other to seek the best possible outcome. Therefore, we are transparent when we lack the knowledge.
+Our purpose is [Collective Willing Interdependence](/uploads/2023/04/Vision-Mission.pdf), which to us means working with autonomy, trust, creativity, respect, passion, and a shared purpose. This translates to our default to working out loud so we can fill each other’s knowledge gaps, while supporting each other to seek the best possible outcome. Therefore, we are transparent when we lack the knowledge.
 
 ##### What We Do Not Do
 
@@ -145,7 +145,7 @@ Our purpose is [Collective Willing Interdependence](/wp-content/uploads/2023/04/
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/team-3393037_1920.jpg" width="1920" height="831" />
+<img src="/uploads/2024/11/team-3393037_1920.jpg" width="1920" height="831" />
 
 </div>
 
@@ -161,7 +161,7 @@ Our purpose is [Collective Willing Interdependence](/wp-content/uploads/2023/04/
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/man-7956041_1920.jpg" width="1920" height="1280" />
+<img src="/uploads/2024/11/man-7956041_1920.jpg" width="1920" height="1280" />
 
 </div>
 
@@ -171,7 +171,7 @@ Our purpose is [Collective Willing Interdependence](/wp-content/uploads/2023/04/
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/engineer-4941335_1920.jpg" width="1920" height="1281" />
+<img src="/uploads/2024/11/engineer-4941335_1920.jpg" width="1920" height="1281" />
 
 </div>
 
@@ -201,7 +201,7 @@ We strive to always be at our peak as a team, so we take into account client fee
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/black-forest-2568701_1920.jpg" width="1920" height="1277" />
+<img src="/uploads/2024/11/black-forest-2568701_1920.jpg" width="1920" height="1277" />
 
 </div>
 
@@ -237,7 +237,7 @@ We promote a great laboral environment, so within our team (and our clients) we 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2024/11/people-6027028_1920-1024x683.jpg" width="800" height="534" />
+<img src="/uploads/2024/11/people-6027028_1920-1024x683.jpg" width="800" height="534" />
 
 </div>
 
@@ -247,7 +247,7 @@ We promote a great laboral environment, so within our team (and our clients) we 
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/06/How-We-Help.png" width="1920" height="1388" />
+<img src="/uploads/2021/06/How-We-Help.png" width="1920" height="1388" />
 
 </div>
 
@@ -276,7 +276,7 @@ We uncover the right balance of structure vs. autonomy – too much structure wa
 
 <div class="hfw-cell">
 
-<img src="/wp-content/uploads/2021/06/sigmund-YUuSAJkS3U4-unsplash-1024x737.jpg" width="800" height="576" />
+<img src="/uploads/2021/06/sigmund-YUuSAJkS3U4-unsplash-1024x737.jpg" width="800" height="576" />
 
 </div>
 
