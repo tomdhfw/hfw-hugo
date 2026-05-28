@@ -26,15 +26,23 @@ There are no JS/TS tests, no linter, and no package.json — this is a pure Hugo
 
 ## Layering on top of PaperMod
 
-Files in `layouts/` **override** PaperMod files of the same path. Keep overrides minimal — most behavior should come from the upstream theme. Current overrides:
+Files in `layouts/` **override** PaperMod files of the same path. Keep overrides minimal — most behavior should come from the upstream theme.
+
+Substantive (HFW-specific) overrides:
 
 - `layouts/baseof.html` — adds a `has-hero` body class when a page declares `hero_image` (CSS uses this to switch the header into overlay mode), and a `page-<slug>` class for per-page CSS hooks.
 - `layouts/single.html` — renders an optional hero strip (`hfw-page-hero` + `hfw-page-title-block`) when front matter declares `hero_image`. **Date + reading-time meta are only shown on blog posts** (`Section == "hfw-blog"`); other pages suppress the meta block.
 - `layouts/home.html` — fully custom homepage (hero, three pillar cards, B-Corp strip). Hugo picks this over PaperMod's list template at `/`. The migrated `content/home.md` is preserved at `/home/` via its `url:` front matter so it's not lost.
+- `layouts/hfw-blog/list.html` — custom listing for `/hfw-blog/`: each post is a WP-style card (hero image on one side, slate-framed title + italic excerpt + READ MORE on the other), with sides alternating down the page. Posts without a `hero_image` get one cycled from a 3-image fallback set (most migrated posts lost their featured image). The page title/intro reuse the `hfw-page-hero` CSS so paginated pages keep the same look. Styled by `12-hfw-blog-list.css`.
 - `layouts/_partials/header.html`, `layouts/_partials/footer.html` — HFW-branded chrome.
 - `layouts/partials/extend_head.html` — load order for `assets/css/extended/*.css`.
 
-CSS layers in `assets/css/extended/` are numbered (`01-fonts.css` … `08-hfw-our-values.css`); the prefix controls load order. `02-hfw-theme.css` is the source of truth for the HFW palette and PaperMod token overrides (slate `#3E455B`, yellow `#FEB52D`, sky `#9CB7D1`, cream `#FAFAF6`, `--main-width: 1080px`).
+Minimal upstream patches (near-byte-identical to PaperMod, kept only for a one-line fix):
+
+- `layouts/list.html`, `layouts/_partials/post_nav_links.html` — swap upstream's `.Permalink` / `| absURL` for `.RelPermalink` / `| relURL` on internal nav + pagination links. The site's `baseURL = https://humanfirstworks.com/` (correct for canonical/OG/sitemap) was otherwise baked into post links, sending Vercel-preview clicks to the still-WP-hosted apex domain.
+- `layouts/_partials/templates/opengraph.html`, `layouts/rss.xml` — swap the deprecated `.Language.LanguageCode` for `.Language.Locale` (deprecated in Hugo 0.158).
+
+CSS layers in `assets/css/extended/` are numbered (`01-fonts.css` … `12-hfw-blog-list.css`); the prefix controls load order, and new sections get the next number. `02-hfw-theme.css` is the source of truth for the HFW palette and PaperMod token overrides (slate `#3E455B`, yellow `#FEB52D`, sky `#9CB7D1`, cream `#FAFAF6`, `--main-width: 1080px`).
 
 ## Content model
 
