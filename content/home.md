@@ -198,34 +198,6 @@ We bring the future of work into the present through a practical and minimalist 
 
 </div>
 
-<div class="hfw-grid hfw-grid-3">
-
-<div class="hfw-cell">
-
-<img src="/uploads/2021/05/service1.png" width="140" height="140" />
-
-### Creative
-
-</div>
-
-<div class="hfw-cell">
-
-<img src="/uploads/2021/05/service2.png" width="140" height="140" />
-
-### Content
-
-</div>
-
-<div class="hfw-cell">
-
-<img src="/uploads/2021/05/service3.png" width="140" height="140" />
-
-### Technology
-
-</div>
-
-</div>
-
 <div class="hfw-grid hfw-grid-2">
 
 <div class="hfw-cell">
