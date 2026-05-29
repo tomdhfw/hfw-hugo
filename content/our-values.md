@@ -130,7 +130,7 @@ In our team, we seek and give feedback to improve our impact in our jobs. We asp
 
 ##### What is it?
 
-Our purpose is [Collective Willing Interdependence](/uploads/2023/04/Vision-Mission.pdf), which to us means working with autonomy, trust, creativity, respect, passion, and a shared purpose. This translates to our default to working out loud so we can fill each other’s knowledge gaps, while supporting each other to seek the best possible outcome. Therefore, we are transparent when we lack the knowledge.
+Our purpose is [Collective Willing Interdependence](/uploads/2022/06/Human-First-Works-Guide-to-Vision-Mission-and-Values.pdf), which to us means working with autonomy, trust, creativity, respect, passion, and a shared purpose. This translates to our default to working out loud so we can fill each other’s knowledge gaps, while supporting each other to seek the best possible outcome. Therefore, we are transparent when we lack the knowledge.
 
 ##### What We Do Not Do
 
