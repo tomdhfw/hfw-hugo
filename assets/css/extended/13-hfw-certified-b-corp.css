@@ -1,0 +1,81 @@
+/* HFW /certified-b-corp/ page styling.
+   Scoped to the `page-certified-b-corp` body class (added by baseof.html).
+   Each impact-area / About row sits on its own sky-blue plate, with white
+   cards (slate border + slate offset shadow) and framed images — matching the
+   live WP layout. The sky-blue is confined to the grid rows, not the page. */
+
+/* ---- Sky-blue plate behind each grid row -------------------------------- */
+.page-certified-b-corp .hfw-grid-2 {
+    background: var(--hfw-sky);
+    padding: 40px;
+    margin: 32px 0;
+    gap: 40px;
+}
+
+/* ---- Cards -------------------------------------------------------------- */
+.page-certified-b-corp .hfw-grid-2 > .hfw-cell {
+    background: #fff;
+    border: 1.5px solid var(--hfw-slate);
+    padding: 28px 32px;
+    box-shadow: 12px 12px 0 0 var(--hfw-slate);
+}
+
+/* Image-only cells: no white card — slate offset frame on the photo itself. */
+.page-certified-b-corp .hfw-grid-2 > .hfw-cell:has(> img) {
+    background: none;
+    border: 0;
+    padding: 0;
+    box-shadow: none;
+}
+.page-certified-b-corp .hfw-grid-2 > .hfw-cell:has(> img) > img {
+    border: 1.5px solid var(--hfw-slate);
+    box-shadow: 12px 12px 0 0 var(--hfw-slate);
+    margin-bottom: 0;
+}
+
+/* ---- B Corp Beliefs: yellow check-circle bullets ------------------------ */
+/* The beliefs list is the only list living under an <h4> ("B Corp Beliefs"). */
+.page-certified-b-corp .hfw-cell:has(> h4) ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 1.1em;
+}
+.page-certified-b-corp .hfw-cell:has(> h4) ul li {
+    position: relative;
+    padding-left: 2.2em;
+    margin-bottom: 0.9em;
+    line-height: 1.5;
+}
+.page-certified-b-corp .hfw-cell:has(> h4) ul li::before {
+    content: "\2713"; /* ✓ */
+    position: absolute;
+    left: 0;
+    top: 0.15em;
+    width: 1.5em;
+    height: 1.5em;
+    background: var(--hfw-yellow);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8em;
+    font-weight: 700;
+}
+
+/* ---- Video: centered, readable width ------------------------------------ */
+.page-certified-b-corp .hfw-video {
+    max-width: 720px;
+    margin: 36px auto;
+}
+
+/* ---- Mobile: tighter plates + smaller offsets --------------------------- */
+@media (max-width: 800px) {
+    .page-certified-b-corp .hfw-grid-2 {
+        padding: 24px;
+    }
+    .page-certified-b-corp .hfw-grid-2 > .hfw-cell,
+    .page-certified-b-corp .hfw-grid-2 > .hfw-cell:has(> img) > img {
+        box-shadow: 7px 7px 0 0 var(--hfw-slate);
+    }
+}

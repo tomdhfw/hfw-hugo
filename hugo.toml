@@ -19,6 +19,7 @@ buildExpired = false
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = false
   ShowToc = false
+  disableAnchoredHeadings = true
 
 [params.homeInfoParams]
   Title = 'Human First Works'

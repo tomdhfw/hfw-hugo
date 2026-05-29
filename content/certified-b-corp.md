@@ -37,7 +37,11 @@ Certified B corporations help make positive changes by working to reduce inequal
 
 </div>
 
+<div class="hfw-video">
+
 {{< youtube V-VFZUFJwt4 >}}
+
+</div>
 
 ##### **Transcript**
 
