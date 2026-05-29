@@ -28,11 +28,16 @@ Certified B corporations help make positive changes by working to reduce inequal
 
 #### B Corp Beliefs
 
-</div>
+- We must be the change we seek in the world.
+- All business ought to be conducted as if people and place matter.
+- Through their products, practices, and profits, businesses should aspire to do no harm and benefit all.
+- We must act with the understanding that we are each dependent upon another and thus responsible for each other and future generations.
 
 </div>
 
-Expand to Read Video Transcript
+</div>
+
+{{< youtube V-VFZUFJwt4 >}}
 
 ##### **Transcript**
 
@@ -49,11 +54,11 @@ Now more than 900 companies from 29 countries are turning our community into a g
 
  
 
-B-corp is a certification that helps consumers identifythese change-makers. And investors make money and make a difference. As a community, we are passing laws across the country, creating a new kind of company that serves society and shareholders. We are leading a global movement of people using business as a force for good. Join us- “B” the change.
+B-corp is a certification that helps consumers identify these change-makers. And investors make money and make a difference. As a community, we are passing laws across the country, creating a new kind of company that serves society and shareholders. We are leading a global movement of people using business as a force for good. Join us- “B” the change.
 
-Our B Corp CertificationB Corporation certification is not a simple review of a product or service. It is a thorough screening of a company and the positive impact that it makes. In order to be certified as a B Corporation, a company must receive a score of 80 points or higher on the B Impact Assessment- a rigorous assessment of five impact areas: governance, workers, community, environment, and customers. B Corp Certification is a months-long process that involves thorough documentation of business practices in these impact areas.
-Previous
-Next
+### Our B Corp Certification
+
+B Corporation certification is not a simple review of a product or service. It is a thorough screening of a company and the positive impact that it makes. In order to be certified as a B Corporation, a company must receive a score of 80 points or higher on the B Impact Assessment — a rigorous assessment of five impact areas: governance, workers, community, environment, and customers. B Corp Certification is a months-long process that involves thorough documentation of business practices in these impact areas.
 
 <div class="hfw-grid hfw-grid-2">
 
@@ -61,7 +66,7 @@ Next
 
 ### Customers
 
-The customers impact area evaluates a company’s value to its direct customers and the consumers of its products or services, including ethical and positive marketing, warranty and quality assurance of products and services, data privacy, data security, and more. Our products are specifically geared to helping underserved populations have equal access to information and tools on the web, and nearly 40% of our services are provided to nonprofit or other purpose drive organizations.
+The customers impact area evaluates a company’s value to its direct customers and the consumers of its products or services, including ethical and positive marketing, warranty and quality assurance of products and services, data privacy, data security, and more. Our coaching, facilitation, and leadership-development services are designed to help purpose-driven leaders and their teams thrive, and a significant share of our work is provided to nonprofits and other mission-driven organizations.
 
  Here’s What We Think About
 
@@ -95,7 +100,7 @@ The community impact area evaluates a company’s positive impact on the communi
 
 See Also
 
-- Our [Justice, Equity, Diversity & Inclusion (JEDI) Policy](/jedi)
+- Our thinking on [Justice, Equity, Diversity & Inclusion](/diversity-and-inclusion-as-a-source-of-innovation-and-fresh-perspectives/)
 
 </div>
 
@@ -107,7 +112,7 @@ See Also
 
 ### Workers
 
-The workers impact area evaluates a company’s contribution to its employees’ financial, physical, professional, and social well-being. We strive to create a positive and engaging work environment for our team members which places emphasis on quality of life. We create jobs for American workers and all employees are paid a living wage as well as receiving equal access to benefits (flexible schedules, health insurance, career development, education stipends) regardless of if they are full- or part-time. Facilitators play a vital role in advancing their teams’ purpose as they allow every member to contribute to the decision-making process.
+The workers impact area evaluates a company’s contribution to its employees’ financial, physical, professional, and social well-being. We strive to create a positive and engaging work environment for our team members which places emphasis on quality of life. We create meaningful jobs for our globally distributed team, and all team members are paid a living wage and receive equal access to benefits (flexible schedules, career development, and education stipends) regardless of whether they work full- or part-time. Facilitators play a vital role in advancing their teams’ purpose as they allow every member to contribute to the decision-making process.
 
  Here’s What We Think About
 
@@ -154,7 +159,7 @@ The environment impact area evaluates a company’s overall environmental stewar
 
 ### Governance
 
-The governance impact area evaluates a company’s overall mission, ethics, accountability, and transparency. Equalize Digital is a mission-locked organization that has written into its bylaws provisions for considering community and stakeholder interests regardless of company ownership. We practice open-book management with our team members and are values-driven.
+The governance impact area evaluates a company’s overall mission, ethics, accountability, and transparency. Human First Works is a mission-locked organization that has written into its governing documents provisions for considering community and stakeholder interests regardless of company ownership. We practice open-book management with our team members and are values-driven.
 
  Here’s What We Think About
 
