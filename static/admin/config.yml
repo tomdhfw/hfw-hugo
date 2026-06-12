@@ -1,0 +1,66 @@
+backend:
+  name: github
+  repo: tomdhfw/hfw-hugo
+  branch: main
+  # OAuth proxy lives in this same deployment (api/auth.js + api/callback.js).
+  # After the apex domain cutover, change base_url to https://humanfirstworks.com
+  # and update the GitHub OAuth App's callback URL to match.
+  base_url: https://hfw-hugo.vercel.app
+  auth_endpoint: api/auth
+  squash_merges: true
+
+# Every save creates a draft on a cms/** branch + a PR; merging the PR publishes.
+publish_mode: editorial_workflow
+
+media_folder: static/uploads
+public_folder: /uploads
+
+site_url: https://hfw-hugo.vercel.app
+display_url: https://hfw-hugo.vercel.app
+
+collections:
+  - name: blog
+    label: "Blog Posts"
+    folder: content/hfw-blog
+    create: true
+    slug: "{{slug}}"
+    preview_path: "hfw-blog/{{slug}}/"
+    fields:
+      - { label: "Title", name: title, widget: string }
+      - { label: "URL path", name: url, widget: string, required: false,
+          hint: "Leave empty for new posts. Existing posts keep their original permalink here — do not change it." }
+      - { label: "Publish date", name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false }
+      - { label: "Draft", name: draft, widget: boolean, default: false }
+      - { label: "Hero image", name: hero_image, widget: image, required: false }
+      - { label: "Body", name: body, widget: markdown }
+
+  # Whitelist of simple pages that are safe to edit in the CMS.
+  # Most migrated pages contain raw hfw-grid/hfw-cell HTML that the rich-text
+  # editor would mangle — only add a page here after checking it is grid-free
+  # (grep -L 'hfw-grid' content/<page>.md).
+  - name: pages
+    label: "Pages"
+    files:
+      - file: content/our-mission.md
+        label: "Our Mission"
+        name: our-mission
+        fields: &page_fields
+          - { label: "Title", name: title, widget: string }
+          - { label: "URL path", name: url, widget: string,
+              hint: "Original permalink — do not change." }
+          - { label: "Date", name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false }
+          - { label: "Draft", name: draft, widget: boolean, default: false }
+          - { label: "Hero image", name: hero_image, widget: image, required: false }
+          - { label: "Body", name: body, widget: markdown }
+      - file: content/our-approach.md
+        label: "Our Approach"
+        name: our-approach
+        fields: *page_fields
+      - file: content/what-they-say.md
+        label: "What They Say"
+        name: what-they-say
+        fields: *page_fields
+      - file: content/lets-work-together.md
+        label: "Let's Work Together"
+        name: lets-work-together
+        fields: *page_fields
