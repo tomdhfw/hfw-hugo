@@ -53,10 +53,10 @@ CSS layers in `assets/css/extended/` are numbered (`01-fonts.css` … `12-hfw-bl
 Front matter conventions worth knowing:
 
 - `url:` is used liberally to preserve original WP permalinks; do not rename slugs without checking `url:` first.
-- `hero_image:` (path under `/wp-content/uploads/...`) drives the hero strip in `layouts/single.html` and the `has-hero` body class in `layouts/baseof.html`. Optional `hero_eyebrow:` adds a kicker line above the title.
+- `hero_image:` (path under `/uploads/...`) drives the hero strip in `layouts/single.html` and the `has-hero` body class in `layouts/baseof.html`. Optional `hero_eyebrow:` adds a kicker line above the title.
 - Body Markdown may contain raw HTML wrappers `<div class="hfw-grid hfw-grid-N">` + `<div class="hfw-cell">`; these are emitted by the migration pipeline to recreate Elementor multi-column layouts. `markup.goldmark.renderer.unsafe = true` in `hugo.toml` is what lets these render. **Do not strip these classes** — `assets/css/extended/07-hfw-grid.css` styles them as a responsive CSS Grid.
 
-Media lives at `static/wp-content/uploads/` and is copied as-is so existing `<img src="/wp-content/uploads/...">` references from migrated content keep resolving.
+Media lives at `static/uploads/` and is copied as-is so existing `<img src="/uploads/...">` references from migrated content keep resolving.
 
 ## The `.migration/` pipeline
 
