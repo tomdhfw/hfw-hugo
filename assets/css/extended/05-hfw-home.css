@@ -133,7 +133,7 @@
 
 /* B-Corp strip --------------------------------------------------- */
 .hfw-bcorp-strip {
-    background: var(--hfw-cream);
+    background: #E8F5E9;
     padding: 64px 24px;
     border-top: 1px solid #EEEEEE;
 }
@@ -164,6 +164,12 @@
     color: var(--hfw-yellow-hover) !important;
     font-weight: 600;
 }
+
+/* On the homepage, the footer's 80px top-margin gap shows the grey page
+   background between the green B-Corp strip and the white footer. Remove that
+   gap and fold the spacing into the green strip so it reads as one block. */
+body.home .hfw-footer { margin-top: 0; }
+body.home .hfw-bcorp-strip { padding-bottom: 144px; }
 
 /* Mobile --------------------------------------------------------- */
 @media (max-width: 800px) {

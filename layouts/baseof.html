@@ -22,6 +22,9 @@
 {{- if or .Params.hero_image .IsHome }}
     {{- $bodyClasses = $bodyClasses | append "has-hero" }}
 {{- end }}
+{{- if .IsHome }}
+    {{- $bodyClasses = $bodyClasses | append "home" }}
+{{- end }}
 {{- with .File }}
     {{- $slug := .BaseFileName }}
     {{- if and (ne $slug "_index") (ne $slug "") }}
